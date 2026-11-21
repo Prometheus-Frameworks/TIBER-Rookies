@@ -9,12 +9,14 @@ to by these tests.
 import json
 import os
 import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
 
 from unittest import mock
 
+from scripts.frozen_prospect_context import CONTEXT_PATH
 from scripts.validate_promoted_integrity import (
     DECLARED_FAMILIES,
     EXPECTED_MANIFEST_CHECKS,
@@ -131,7 +133,12 @@ class PromotedIntegrityMutationTests(unittest.TestCase):
         self.mirror = Path(self._tmp.name)
         # Mirror the repository layout so the delegated manifest validators
         # resolve their declared input paths exactly as they do in CI.
-        (self.mirror / ".git").mkdir()
+        # Give the mirror read access to the pinned Git object, not a second
+        # copy of the frozen context. Mutations stay in the temporary tree.
+        git_dir = subprocess.check_output(
+            ["git", "rev-parse", "--absolute-git-dir"], cwd=REPO_ROOT, text=True
+        ).strip()
+        os.symlink(git_dir, self.mirror / ".git")
         os.symlink(REPO_ROOT / "data", self.mirror / "data")
         (self.mirror / "exports").mkdir()
         self.promoted = self.mirror / "exports/promoted"
@@ -178,6 +185,46 @@ class PromotedIntegrityMutationTests(unittest.TestCase):
 
     def assert_baseline_clean(self) -> None:
         self.assertEqual(self.run_validator(), [], "mirror should validate before mutation")
+
+    def test_wrong_frozen_context_bytes_fail_both_manifest_contracts(self) -> None:
+        self.assert_baseline_clean()
+        # A valid JSON snapshot with the right row count is still wrong if
+        # its bytes do not match the manifest digest.
+        wrong_bytes = json.dumps([{}] * 100).encode()
+        with mock.patch(
+            "scripts.frozen_prospect_context.subprocess.run",
+            return_value=subprocess.CompletedProcess(args=[], returncode=0, stdout=wrong_bytes),
+        ):
+            errors = self.run_validator()
+        self.assertEqual(len(errors), 2, errors)
+        for family in ("rookie-alpha", "rookie-transition-profile"):
+            self.assertTrue(
+                any(f"[{family}]" in err and f"Input hash mismatch for {CONTEXT_PATH}" in err for err in errors),
+                errors,
+            )
+
+    def test_missing_frozen_context_commit_fails_both_manifest_contracts(self) -> None:
+        with mock.patch("scripts.frozen_prospect_context.CONTEXT_COMMIT", "0" * 40):
+            errors = self.run_validator()
+        self.assertEqual(len(errors), 2, errors)
+        for family in ("rookie-alpha", "rookie-transition-profile"):
+            self.assertTrue(
+                any(f"[{family}]" in err and f"Frozen input {CONTEXT_PATH} is unavailable" in err for err in errors),
+                errors,
+            )
+
+    def test_frozen_context_row_count_is_still_enforced(self) -> None:
+        self.assert_baseline_clean()
+        for family in ("rookie-alpha", "rookie-transition-profile"):
+            manifest_path = self.promoted / family / "2026_manifest.json"
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            context = next(entry for entry in manifest["input_files"] if entry["path"] == CONTEXT_PATH)
+            context["row_count"] += 1
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            self.reregister(family, manifest_path.name)
+        errors = self.run_validator()
+        self.assertEqual(len(errors), 2, errors)
+        self.assertTrue(all(f"Input row_count mismatch for {CONTEXT_PATH}" in err for err in errors), errors)
 
     # --- Mutation class 1: modified artifact bytes / digest mismatch --------
 

@@ -9,6 +9,11 @@ import json
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .frozen_prospect_context import frozen_context_bytes
+else:
+    from frozen_prospect_context import frozen_context_bytes
+
 
 REQUIRED_EXPORT_TOP_LEVEL = {
     "model",
@@ -192,17 +197,28 @@ def validate_export_manifest(
                 if not path_str or not expected_hash:
                     errors.append(f"Invalid input_files entry: {input_file}")
                     continue
+                try:
+                    frozen_bytes = frozen_context_bytes(
+                        find_repo_root(manifest_path.parent),
+                        export_path, manifest_path, export_payload.get("run_id"), path_str,
+                    )
+                except ValueError as exc:
+                    errors.append(str(exc))
+                    continue
                 resolved = resolve_path(path_str, manifest_path)
-                if not resolved.exists():
+                if frozen_bytes is None and not resolved.exists():
                     errors.append(f"Input file listed in manifest is missing: {path_str}")
                     continue
-                actual_hash = sha256_file(resolved)
+                actual_hash = (
+                    hashlib.sha256(frozen_bytes).hexdigest()
+                    if frozen_bytes is not None else sha256_file(resolved)
+                )
                 if actual_hash != expected_hash:
                     errors.append(
                         f"Input hash mismatch for {path_str}: expected {expected_hash}, got {actual_hash}"
                     )
                 try:
-                    rows = load_json(resolved)
+                    rows = json.loads(frozen_bytes) if frozen_bytes is not None else load_json(resolved)
                     if isinstance(rows, list) and expected_rows is not None and len(rows) != expected_rows:
                         errors.append(
                             f"Input row_count mismatch for {path_str}: expected {expected_rows}, got {len(rows)}"

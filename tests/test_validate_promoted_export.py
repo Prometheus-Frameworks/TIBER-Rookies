@@ -3,11 +3,14 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from scripts.frozen_prospect_context import CONTEXT_PATH
 from scripts.validate_promoted_export import sha256_file, validate_export_manifest
 
 
 class ValidatePromotedExportTests(unittest.TestCase):
     def _write_contract_files(self, root: Path) -> tuple[Path, Path]:
+        (root / ".git").mkdir()
+        context = root / CONTEXT_PATH
         combine = root / "data/raw/2026_combine_results.json"
         production = root / "data/processed/2026_college_production.json"
         draft = root / "data/processed/2026_draft_capital_proxy.json"
@@ -18,6 +21,7 @@ class ValidatePromotedExportTests(unittest.TestCase):
         combine.write_text(json.dumps([{"player_id": "p1"}], indent=2) + "\n", encoding="utf-8")
         production.write_text(json.dumps([{"player_id": "p1"}], indent=2) + "\n", encoding="utf-8")
         draft.write_text(json.dumps([{"player_id": "p1"}], indent=2) + "\n", encoding="utf-8")
+        context.write_text("[]\n", encoding="utf-8")
 
         export_path = root / "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json"
         csv_path = root / "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.csv"
@@ -38,6 +42,7 @@ class ValidatePromotedExportTests(unittest.TestCase):
                 "data/raw/2026_combine_results.json",
                 "data/processed/2026_college_production.json",
                 "data/processed/2026_draft_capital_proxy.json",
+                CONTEXT_PATH,
             ],
             "players": [],
         }
@@ -67,6 +72,11 @@ class ValidatePromotedExportTests(unittest.TestCase):
                     "path": "data/processed/2026_draft_capital_proxy.json",
                     "sha256": sha256_file(draft),
                     "row_count": 1,
+                },
+                {
+                    "path": CONTEXT_PATH,
+                    "sha256": sha256_file(context),
+                    "row_count": 0,
                 },
             ],
             "coverage_summary": {
@@ -98,6 +108,7 @@ class ValidatePromotedExportTests(unittest.TestCase):
                     "data/raw/2026_combine_results.json",
                     "data/processed/2026_college_production.json",
                     "data/processed/2026_draft_capital_proxy.json",
+                    CONTEXT_PATH,
                 ],
             },
         }
@@ -110,6 +121,14 @@ class ValidatePromotedExportTests(unittest.TestCase):
             export_path, manifest_path = self._write_contract_files(root)
             errors = validate_export_manifest(export_path, manifest_path)
             self.assertEqual(errors, [])
+
+    def test_nonfrozen_2026_run_checks_current_context_bytes(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            export_path, manifest_path = self._write_contract_files(root)
+            (root / CONTEXT_PATH).write_text("[{}]\n", encoding="utf-8")
+            errors = validate_export_manifest(export_path, manifest_path)
+            self.assertTrue(any(f"Input hash mismatch for {CONTEXT_PATH}" in err for err in errors))
 
     def test_validate_export_manifest_detects_metadata_mismatch(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
