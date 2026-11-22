@@ -131,7 +131,7 @@ Implemented formula (unchanged):
 - **Draft capital proxy 20%**
 - **Age-at-entry not implemented yet**
 
-This is explicitly labeled `pre-draft v0` in export metadata. Current model version `rookie-alpha-predraft-v0.2.0` adds additive deterministic `context`/`evidence` player fields only; Rookie Alpha weights and ranking formula are unchanged.
+The promoted exports are labeled `pre-draft v0` and carry `model_version: rookie-alpha-predraft-v0.5.0`. This version reports both raw and evidence-capped positional consensus deltas. See the [promoted export contract](docs/export-contract.md) for the JSON fields, ordered CSV header, and manifest.
 
 ## 2026 temporary pre-draft draft-capital proxy conversion
 
