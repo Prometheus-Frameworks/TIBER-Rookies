@@ -30,7 +30,7 @@ Top-level fields:
   - `name`: `tiber-rookie-alpha`
   - `stage`: `pre-draft`
   - `label`: `pre-draft v0`
-  - `model_version`: semantic version for handoff safety (`rookie-alpha-predraft-v0.2.0` adds optional context/evidence fields only)
+  - `model_version`: current producer version is `rookie-alpha-predraft-v0.5.0`. The `pre-draft v0` label and promoted filenames identify the artifact family, not the model version.
   - `formula`
     - `ras_weight` (0.35)
     - `production_weight` (0.45)
@@ -44,6 +44,7 @@ Top-level fields:
   - `players_with_any_missing_input`
   - `players_with_full_inputs`
   - `players_with_context_fields` (additive count of players with deterministic context rows attached)
+  - `input_alignment`: pre-scoring alignment diagnostics. Includes `duplicate_rows_skipped`, `identity_conflicts_skipped`, `missing_combine`, `missing_production`, `missing_draft_proxy`, and `total_excluded`. Missing-source counts can overlap; `total_excluded` counts distinct excluded player IDs, including cross-source identity conflicts. `missing_combine` counts IDs without a computed RAS score; those players may still be included through resolved athletic inputs, so this counter does not itself count exclusions.
 - `source_files_used`: list of artifact file paths used for the run
 - `players`: ordered list, highest `rookie_alpha_0_100` first
 
@@ -51,22 +52,41 @@ Player fields:
 
 - `rookie_alpha_rank`
 - `talent_rank`: rank within the promoted cohort by talent_score_0_100 descending; ties broken by player_id ascending
-- `draft_proxy_delta`: talent_rank minus rookie_alpha_rank; positive = draft capital suppressing score (potential value); negative = draft capital boosting score; zero = no ranking movement
+- `draft_proxy_delta`: `talent_rank − rookie_alpha_rank`; positive means the player ranks better under Rookie Alpha than under the talent score, negative means worse, and zero means no ranking movement. This compares the two rankings; it does not isolate the effect of draft capital from other Alpha-specific adjustments.
 - `player_id`
 - `player_name`
 - `position`
 - `scores`
   - `ras_0_100`
+  - `athletic_score_0_100`: resolved 0–100 athletic input, which can differ from raw RAS.
+  - `athletic_source`: label for the athletic input or fallback used.
+  - `athletic_confidence`: 0–1 confidence assigned to the athletic input, not a player-outcome probability.
+  - `athletic_explainer`: explanation of the athletic input selection.
   - `production_0_100`
+  - `age_adjusted_production_0_100`: separate production signal derived from age-related context; `null` when unavailable. It is not a standalone age-at-entry input.
   - `draft_capital_proxy_0_100`: **market investment context only** — normalized from overall NFL draft pick or pre-draft big board rank (all positions). Not suitable as a positional consensus comparison target because overall boards include defenders, OL, and QBs that crowd skill-position slots. Kept as a market-investment signal.
-  - `talent_score_0_100`: RAS and production blended without draft capital proxy (RAS weight 0.4375, production weight 0.5625); null inputs default to 50.0
+  - `talent_score_0_100`: resolved athletic input and production blended without draft capital proxy (athletic weight 0.4375, production weight 0.5625), clamped to 0–100. The athletic input falls back to raw RAS, then 50.0; missing production defaults to 50.0.
   - `rookie_alpha_0_100`
+  - `ceiling_bonus`: positive adjustment from eligible exceptional metrics; `null` when no positive adjustment applies.
+  - `market_conviction_ras_override`: qualifying low-RAS adjustment; `null` when not applied.
+  - `market_conviction_reason`: explanatory text for that adjustment, or `null`.
+  - `wr_translation_penalty`: applied WR translation penalty, or `null`.
+  - `wr_translation_signals`: text describing the WR translation signals, or `null`.
   - `consensus_position_rank_blended`: blended positional rank from all available positional consensus sources (integer; `null` when no source data). E.g. `1` = consensus WR1/RB1/etc. for this class.
   - `consensus_position_rank_sources_count`: number of consensus sources contributing to the blended rank (`null` when no data).
   - `consensus_score_positional_0_100`: expected score on the 0-100 alpha scale for a player at their blended positional consensus rank, derived from per-position rank curves. **This is the correct comparison target for model vs. consensus.** `null` when no positional source data.
-  - `consensus_delta_positional`: `rookie_alpha_0_100 − consensus_score_positional_0_100`. Positive = model more bullish than positional consensus; negative = model more bearish. `null` when no positional source data. **This replaces `consensus_delta` as the canonical model-vs-consensus signal.**
+  - `evidence_completeness_score`: 0–1 completeness measure used to determine the display cap; not a calibrated probability.
+  - `consensus_delta_positional_raw`: Rookie Alpha minus positional consensus score, rounded to one decimal before the cap.
+  - `consensus_delta_positional_cap_limit`: maximum absolute display delta for the completeness band.
+  - `consensus_delta_positional_cap_tier`: label of the completeness band used for the cap.
+  - `consensus_delta_positional`: evidence-capped display delta. The cap preserves direction: positive = model more bullish than positional consensus; negative = more bearish. Use the raw field when the uncapped difference is needed. Both deltas and the cap fields are `null` when positional consensus is unavailable.
+  - `evidence_tier`: qualitative classification based on evidence and disagreement.
+  - `evidence_tier_reason`: why the classification was assigned.
+  - `is_capped_disagreement`: `true` when the cap reduces the absolute delta by at least 1 point; `false` when it does not or when positional consensus is unavailable.
   - `market_investment_delta_legacy`: **(deprecated)** formerly `consensus_delta`. `rookie_alpha_0_100 − draft_capital_proxy_0_100`. Structurally misleading for positional interpretation — overall draft capital compresses skill-player slots against defenders and QBs. Retained for backward compatibility only; consumers should migrate to `consensus_delta_positional`.
-- `model_inputs_missing`: list of missing components (`ras`, `production`, `draft_capital_proxy`)
+  - `score_caveats`: optional list of explanatory strings, omitted when there are no caveats.
+- `model_inputs_missing`: list of missing components (`athletic`, `production`, `draft_capital_proxy`)
+- `exceptional_metrics`: optional list of exceptional metrics from combine or prospect context.
 - `context` (optional additive block with deterministic translation/context fields; unavailable values stay `null`)
 - `evidence` (optional additive block)
   - `evidence_tags` (fixed vocabulary)
@@ -83,19 +103,19 @@ These are two different concepts and must not be conflated:
 |---|---|---|
 | `draft_capital_proxy_0_100` | Market investment / overall board slot | Overall NFL draft pick or big-board rank (all positions) |
 | `consensus_score_positional_0_100` | Positional consensus quality expectation | Positional rank (WR1, RB1…) mapped through per-position score curves |
-| `consensus_delta_positional` | TIBER vs. positional consensus | `alpha − consensus_score_positional` |
+| `consensus_delta_positional_raw` | Uncapped difference from positional consensus | `alpha − consensus_score_positional` |
+| `consensus_delta_positional` | Evidence-capped display difference | Raw delta limited by the evidence-completeness band |
 | `market_investment_delta_legacy` | (deprecated) alpha vs. overall draft capital | `alpha − draft_capital_proxy` — structurally biased for skill players |
 
-Additive compatibility note:
+Compatibility notes:
 
-- Existing score fields and rank behavior are unchanged.
-- Rookie Alpha formula/weights are unchanged.
-- Consumers may ignore `context` and `evidence` without breaking ingest.
-- `consensus_delta_positional` is `null` for players without positional consensus source data.
+- The completeness cap applies to the displayed disagreement, not the Rookie Alpha score or ranking.
+- Consumers may ignore the optional `context` and `evidence` blocks.
+- This documents current promoted pre-draft output; it does not revise frozen artifacts or authorize a new downstream integration.
 
 ## CSV contract
 
-Columns:
+Columns (27, in emitted order):
 
 1. `rookie_alpha_rank`
 2. `player_id`
@@ -110,13 +130,20 @@ Columns:
 11. `rookie_alpha_0_100`
 12. `consensus_position_rank_blended`
 13. `consensus_score_positional_0_100`
-14. `consensus_delta_positional`
-15. `market_investment_delta_legacy` *(deprecated; formerly `consensus_delta`)*
-16. `talent_rank`
-17. `draft_proxy_delta`
-18. `model_inputs_missing`
-19. `market_conviction_ras_override`
-20. `wr_translation_penalty`
+14. `evidence_completeness_score`
+15. `consensus_delta_positional_raw`
+16. `consensus_delta_positional_cap_limit`
+17. `consensus_delta_positional_cap_tier`
+18. `consensus_delta_positional`
+19. `evidence_tier`
+20. `evidence_tier_reason`
+21. `is_capped_disagreement`
+22. `market_investment_delta_legacy` *(deprecated; formerly `consensus_delta`)*
+23. `talent_rank`
+24. `draft_proxy_delta`
+25. `model_inputs_missing`
+26. `market_conviction_ras_override`
+27. `wr_translation_penalty`
 
 CSV is a flattened companion artifact for row-oriented ingestion.
 
@@ -132,10 +159,7 @@ Top-level fields:
   - `path`
   - `sha256`
   - `row_count`
-- `coverage_summary`
-  - `players_total`
-  - `players_with_any_missing_input`
-  - `players_with_full_inputs`
+- `coverage_summary`: same object as in the export JSON, including `players_with_context_fields` and `input_alignment`.
 - `output_files`: list of
   - `path`
   - `sha256`
@@ -153,7 +177,7 @@ Top-level fields:
 
 For the real 2026 seed pool, `draft_capital_proxy_0_100` is a temporary pre-draft conversion from seeded `big_board_rank` values. It is explicitly not equivalent to realized NFL draft capital.
 
-Optional deterministic context artifact (additive only):
+Optional deterministic scoring/context artifact:
 
 - `data/processed/2026_prospect_context.json`
 
@@ -188,7 +212,7 @@ python3 scripts/validate_promoted_export.py \
   --manifest exports/promoted/rookie-alpha/2026_manifest.json
 ```
 
-The `--positional-consensus-input` flag defaults to `data/processed/{season}_positional_consensus.json` when omitted. When the file is absent, all positional consensus fields (`consensus_position_rank_blended`, `consensus_score_positional_0_100`, `consensus_delta_positional`) are `null` in the export.
+The `--positional-consensus-input` flag defaults to `data/processed/{season}_positional_consensus.json` when omitted. When the file is absent, blended rank, source count, consensus score, both deltas, and cap limit/tier are `null`. Completeness is still reported, `evidence_tier` is `insufficient_evidence`, and `is_capped_disagreement` is `false`.
 
 ### Positional consensus input format
 
