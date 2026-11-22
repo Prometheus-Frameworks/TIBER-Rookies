@@ -124,12 +124,14 @@ This repo has two intentionally separated layers:
 
 ## Current model implementation (pre-draft v0)
 
-Implemented formula (unchanged):
+Base score weights:
 
-- **RAS 35%**
+- **Resolved athletic input 35%**
 - **Production 45%**
 - **Draft capital proxy 20%**
-- **Age-at-entry not implemented yet**
+- **No standalone age-at-entry term**; age-adjusted production can contribute through the production input.
+
+The final score also reflects the producer's existing production transformations, fallback rules, and post-score bonuses.
 
 The promoted exports are labeled `pre-draft v0` and carry `model_version: rookie-alpha-predraft-v0.5.0`. This version reports both raw and evidence-capped positional consensus deltas. See the [promoted export contract](docs/export-contract.md) for the JSON fields, ordered CSV header, and manifest.
 

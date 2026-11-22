@@ -44,7 +44,7 @@ Top-level fields:
   - `players_with_any_missing_input`
   - `players_with_full_inputs`
   - `players_with_context_fields` (additive count of players with deterministic context rows attached)
-  - `input_alignment`: pre-scoring alignment diagnostics. Includes `duplicate_rows_skipped`, `identity_conflicts_skipped`, `missing_combine`, `missing_production`, `missing_draft_proxy`, and `total_excluded`. Missing-source counts can overlap; `total_excluded` counts distinct excluded player IDs, including identity conflicts.
+  - `input_alignment`: pre-scoring alignment diagnostics. Includes `duplicate_rows_skipped`, `identity_conflicts_skipped`, `missing_combine`, `missing_production`, `missing_draft_proxy`, and `total_excluded`. Missing-source counts can overlap; `total_excluded` counts distinct excluded player IDs, including cross-source identity conflicts. `missing_combine` counts IDs without a computed RAS score; those players may still be included through resolved athletic inputs, so this counter does not itself count exclusions.
 - `source_files_used`: list of artifact file paths used for the run
 - `players`: ordered list, highest `rookie_alpha_0_100` first
 
@@ -52,7 +52,7 @@ Player fields:
 
 - `rookie_alpha_rank`
 - `talent_rank`: rank within the promoted cohort by talent_score_0_100 descending; ties broken by player_id ascending
-- `draft_proxy_delta`: talent_rank minus rookie_alpha_rank; positive = draft capital suppressing score (potential value); negative = draft capital boosting score; zero = no ranking movement
+- `draft_proxy_delta`: `talent_rank − rookie_alpha_rank`; positive means the player ranks better under Rookie Alpha than under the talent score, negative means worse, and zero means no ranking movement. This compares the two rankings; it does not isolate the effect of draft capital from other Alpha-specific adjustments.
 - `player_id`
 - `player_name`
 - `position`
@@ -65,7 +65,7 @@ Player fields:
   - `production_0_100`
   - `age_adjusted_production_0_100`: separate production signal derived from age-related context; `null` when unavailable. It is not a standalone age-at-entry input.
   - `draft_capital_proxy_0_100`: **market investment context only** — normalized from overall NFL draft pick or pre-draft big board rank (all positions). Not suitable as a positional consensus comparison target because overall boards include defenders, OL, and QBs that crowd skill-position slots. Kept as a market-investment signal.
-  - `talent_score_0_100`: RAS and production blended without draft capital proxy (RAS weight 0.4375, production weight 0.5625); null inputs default to 50.0
+  - `talent_score_0_100`: resolved athletic input and production blended without draft capital proxy (athletic weight 0.4375, production weight 0.5625), clamped to 0–100. The athletic input falls back to raw RAS, then 50.0; missing production defaults to 50.0.
   - `rookie_alpha_0_100`
   - `ceiling_bonus`: positive adjustment from eligible exceptional metrics; `null` when no positive adjustment applies.
   - `market_conviction_ras_override`: qualifying low-RAS adjustment; `null` when not applied.
@@ -76,7 +76,7 @@ Player fields:
   - `consensus_position_rank_sources_count`: number of consensus sources contributing to the blended rank (`null` when no data).
   - `consensus_score_positional_0_100`: expected score on the 0-100 alpha scale for a player at their blended positional consensus rank, derived from per-position rank curves. **This is the correct comparison target for model vs. consensus.** `null` when no positional source data.
   - `evidence_completeness_score`: 0–1 completeness measure used to determine the display cap; not a calibrated probability.
-  - `consensus_delta_positional_raw`: Rookie Alpha minus positional consensus score, before the cap.
+  - `consensus_delta_positional_raw`: Rookie Alpha minus positional consensus score, rounded to one decimal before the cap.
   - `consensus_delta_positional_cap_limit`: maximum absolute display delta for the completeness band.
   - `consensus_delta_positional_cap_tier`: label of the completeness band used for the cap.
   - `consensus_delta_positional`: evidence-capped display delta. The cap preserves direction: positive = model more bullish than positional consensus; negative = more bearish. Use the raw field when the uncapped difference is needed. Both deltas and the cap fields are `null` when positional consensus is unavailable.
@@ -177,7 +177,7 @@ Top-level fields:
 
 For the real 2026 seed pool, `draft_capital_proxy_0_100` is a temporary pre-draft conversion from seeded `big_board_rank` values. It is explicitly not equivalent to realized NFL draft capital.
 
-Optional deterministic context artifact (additive only):
+Optional deterministic scoring/context artifact:
 
 - `data/processed/2026_prospect_context.json`
 
