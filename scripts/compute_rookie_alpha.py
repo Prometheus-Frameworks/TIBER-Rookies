@@ -646,11 +646,16 @@ def compute_ras_scores(
 #   "preferred"   — use SPORQ as primary when RAS unavailable (TE)
 #   "supplemental" — log it but don't substitute for RAS (WR)
 #   "ignore"      — do not use SPORQ at all (RB, QB)
+#
+# SPORQ values in this repository came from FantasyPoints.com, which TIBER is not
+# licensed to use in models (see AGENTS.md, "Fantasy Points Data"). Every position
+# is set to "ignore" and resolve_athletic_input no longer reads SPORQ, so the
+# grade falls back to RAS, partial combine data or the neutral default.
 SPORQ_TRUST: dict[str, str] = {
-    "TE": "preferred",
-    "WR": "supplemental",
-    "RB": "supplemental",   # SPORQ blends when per-class RAS diverges >= SPORQ_RB_DIVERGENCE_THRESHOLD
-    "QB": "ignore",         # No SPORQ coverage for QBs in sporq_historical
+    "TE": "ignore",
+    "WR": "ignore",
+    "RB": "ignore",
+    "QB": "ignore",
 }
 
 # Minimum delta (SPORQ - RAS) required to trigger the cohort-stability blend for RB.
@@ -849,15 +854,17 @@ def resolve_athletic_input(
       3. COMBINE_FALLBACK (partial combine data, low confidence)
       4. None (no athletic data)
     """
-    sporq_val, sporq_ctx = _extract_sporq(context)
+    # SPORQ is not read: it came from FantasyPoints.com (see SPORQ_TRUST above).
+    sporq_val: float | None = None
     trust = SPORQ_TRUST.get(position, "ignore")
 
     # WR-specific honesty logic: partial RAS and SPORQ-aware blending/default.
     if position == "WR":
         return resolve_wr_athletic_input(ras_score, ras_metric_count, sporq_val)
 
-    # RB: cohort-stability correction — blend when SPORQ diverges significantly from RAS.
-    if position == "RB" and trust == "supplemental":
+    # RB keeps its own resolver so partial combine data stays labelled RAS_PARTIAL.
+    # With sporq_val None, no SPORQ branch in it can fire.
+    if position == "RB":
         return resolve_rb_athletic_input(ras_score, ras_metric_count, sporq_val)
 
     # 1. RAS is the primary source
@@ -1553,6 +1560,9 @@ def write_outputs(
         ceiling_bonus = 0.0
         for em in ctx_exc:
             if em.get("alpha_bonus_eligible", False):
+                if em.get("metric") == "sporq_percentile":
+                    # Fantasy Points-sourced; never adjusts the grade.
+                    continue
                 if sporq_used and em.get("metric") == "sporq_percentile":
                     logging.info(
                         "Suppressing SPORQ ceiling bonus for %s — already used as athletic_score",

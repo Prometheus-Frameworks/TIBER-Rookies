@@ -402,16 +402,16 @@ class ResolveAthleticInputTests(unittest.TestCase):
         self.assertAlmostEqual(conf, 1.0)
         self.assertFalse(sporq_used)
 
-    def test_sporq_used_for_te_when_no_ras(self) -> None:
+    def test_sporq_ignored_for_te_when_no_ras(self) -> None:
+        # SPORQ came from FantasyPoints.com and no longer feeds the grade.
         context = {"exceptional_metrics": [{"metric": "sporq_percentile", "value": 95.0, "context": "Top SPORQ"}]}
         score, source, conf, explainer, sporq_used = resolve_athletic_input(
             "p1", "TE", ras_score=None, ras_metric_count=0,
             combine_fallback_entry=None, context=context,
         )
-        self.assertAlmostEqual(score, 95.0)
-        self.assertEqual(source, "SPORQ")
-        self.assertAlmostEqual(conf, 0.75)
-        self.assertTrue(sporq_used)
+        self.assertIsNone(score)
+        self.assertIsNone(source)
+        self.assertFalse(sporq_used)
 
     def test_wr_full_ras_uses_ras_with_normal_confidence(self) -> None:
         context = {"exceptional_metrics": [{"metric": "sporq_percentile", "value": 95.0}]}
@@ -424,16 +424,15 @@ class ResolveAthleticInputTests(unittest.TestCase):
         self.assertAlmostEqual(conf, 1.0)
         self.assertFalse(sporq_used)
 
-    def test_wr_partial_ras_with_sporq_blends_and_reduces_confidence(self) -> None:
+    def test_wr_partial_ras_ignores_sporq(self) -> None:
         context = {"exceptional_metrics": [{"metric": "sporq_percentile", "value": 95.0}]}
         score, source, conf, explainer, sporq_used = resolve_athletic_input(
             "p1", "WR", ras_score=70.0, ras_metric_count=4,
             combine_fallback_entry=None, context=context,
         )
-        self.assertAlmostEqual(score, 81.25)
-        self.assertEqual(source, "RAS_SPORQ_BLEND")
-        self.assertAlmostEqual(conf, 0.75)
-        self.assertTrue(sporq_used)
+        self.assertAlmostEqual(score, 70.0)
+        self.assertEqual(source, "RAS_PARTIAL")
+        self.assertFalse(sporq_used)
 
     def test_wr_partial_ras_without_sporq_uses_partial_ras_with_lower_confidence(self) -> None:
         score, source, conf, explainer, sporq_used = resolve_athletic_input(
@@ -445,26 +444,36 @@ class ResolveAthleticInputTests(unittest.TestCase):
         self.assertAlmostEqual(conf, 0.70)
         self.assertFalse(sporq_used)
 
-    def test_sporq_used_for_rb(self) -> None:
+    def test_sporq_ignored_for_rb(self) -> None:
         context = {"exceptional_metrics": [{"metric": "sporq_percentile", "value": 95.0}]}
         score, source, conf, _, sporq_used = resolve_athletic_input(
             "p1", "RB", ras_score=None, ras_metric_count=0,
             combine_fallback_entry=None, context=context,
         )
-        self.assertAlmostEqual(score, 95.0)
-        self.assertEqual(source, "SPORQ")
-        self.assertTrue(sporq_used)
+        self.assertAlmostEqual(score, 50.0)
+        self.assertEqual(source, "NEUTRAL_DEFAULT")
+        self.assertFalse(sporq_used)
 
-    def test_wr_sporq_only_is_used_with_moderate_confidence(self) -> None:
+    def test_rb_partial_ras_stays_partial_without_sporq(self) -> None:
+        # Removing SPORQ must keep the RB partial-data label and confidence.
+        score, source, conf, _, sporq_used = resolve_athletic_input(
+            "p1", "RB", ras_score=33.1, ras_metric_count=4,
+            combine_fallback_entry=None, context=None,
+        )
+        self.assertAlmostEqual(score, 33.1)
+        self.assertEqual(source, "RAS_PARTIAL")
+        self.assertAlmostEqual(conf, 0.70)
+        self.assertFalse(sporq_used)
+
+    def test_wr_sporq_only_falls_back_to_neutral_default(self) -> None:
         context = {"exceptional_metrics": [{"metric": "sporq_percentile", "value": 92.0}]}
         score, source, conf, explainer, sporq_used = resolve_athletic_input(
             "p1", "WR", ras_score=None, ras_metric_count=0,
             combine_fallback_entry=None, context=context,
         )
-        self.assertAlmostEqual(score, 92.0)
-        self.assertEqual(source, "SPORQ")
-        self.assertAlmostEqual(conf, 0.65)
-        self.assertTrue(sporq_used)
+        self.assertAlmostEqual(score, 50.0)
+        self.assertEqual(source, "NEUTRAL_DEFAULT")
+        self.assertFalse(sporq_used)
 
     def test_combine_fallback_used_when_no_ras_or_sporq_for_non_wr(self) -> None:
         score, source, conf, explainer, sporq_used = resolve_athletic_input(
@@ -507,17 +516,15 @@ class ResolveAthleticInputTests(unittest.TestCase):
         self.assertIsNotNone(explainer)
         self.assertFalse(sporq_used)
 
-    def test_wr_two_metric_ras_with_sporq_uses_sporq_only_path_not_ras(self) -> None:
+    def test_wr_two_metric_ras_with_sporq_defaults_neutral(self) -> None:
         context = {"exceptional_metrics": [{"metric": "sporq_percentile", "value": 91.0}]}
         score, source, conf, explainer, sporq_used = resolve_athletic_input(
             "p1", "WR", ras_score=68.0, ras_metric_count=2,
             combine_fallback_entry=None, context=context,
         )
-        self.assertAlmostEqual(score, 91.0)
-        self.assertEqual(source, "SPORQ")
-        self.assertAlmostEqual(conf, 0.65)
-        self.assertIsNotNone(explainer)
-        self.assertTrue(sporq_used)
+        self.assertAlmostEqual(score, 50.0)
+        self.assertEqual(source, "NEUTRAL_DEFAULT")
+        self.assertFalse(sporq_used)
 
     def test_ras_confidence_varies_by_metric_count(self) -> None:
         _, _, conf5, _, _ = resolve_athletic_input(
@@ -565,15 +572,10 @@ class AthleticScoreInAlphaTests(unittest.TestCase):
 
 
 class SporqTrustConfigTests(unittest.TestCase):
-    def test_te_is_preferred(self) -> None:
-        self.assertEqual(SPORQ_TRUST["TE"], "preferred")
-
-    def test_wr_is_supplemental(self) -> None:
-        self.assertEqual(SPORQ_TRUST["WR"], "supplemental")
-
-    def test_rb_is_supplemental_and_qb_is_ignore(self) -> None:
-        self.assertEqual(SPORQ_TRUST["RB"], "supplemental")
-        self.assertEqual(SPORQ_TRUST["QB"], "ignore")
+    def test_every_position_ignores_sporq(self) -> None:
+        # SPORQ came from FantasyPoints.com, which TIBER may not use in models.
+        for position in ("TE", "WR", "RB", "QB"):
+            self.assertEqual(SPORQ_TRUST[position], "ignore")
 
 
 class ConsensusEvidenceGuardrailTests(unittest.TestCase):
