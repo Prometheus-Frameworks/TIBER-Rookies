@@ -862,8 +862,9 @@ def resolve_athletic_input(
     if position == "WR":
         return resolve_wr_athletic_input(ras_score, ras_metric_count, sporq_val)
 
-    # RB: cohort-stability correction — blend when SPORQ diverges significantly from RAS.
-    if position == "RB" and trust == "supplemental":
+    # RB keeps its own resolver so partial combine data stays labelled RAS_PARTIAL.
+    # With sporq_val None, no SPORQ branch in it can fire.
+    if position == "RB":
         return resolve_rb_athletic_input(ras_score, ras_metric_count, sporq_val)
 
     # 1. RAS is the primary source

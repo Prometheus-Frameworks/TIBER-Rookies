@@ -450,8 +450,19 @@ class ResolveAthleticInputTests(unittest.TestCase):
             "p1", "RB", ras_score=None, ras_metric_count=0,
             combine_fallback_entry=None, context=context,
         )
-        self.assertIsNone(score)
-        self.assertIsNone(source)
+        self.assertAlmostEqual(score, 50.0)
+        self.assertEqual(source, "NEUTRAL_DEFAULT")
+        self.assertFalse(sporq_used)
+
+    def test_rb_partial_ras_stays_partial_without_sporq(self) -> None:
+        # Removing SPORQ must keep the RB partial-data label and confidence.
+        score, source, conf, _, sporq_used = resolve_athletic_input(
+            "p1", "RB", ras_score=33.1, ras_metric_count=4,
+            combine_fallback_entry=None, context=None,
+        )
+        self.assertAlmostEqual(score, 33.1)
+        self.assertEqual(source, "RAS_PARTIAL")
+        self.assertAlmostEqual(conf, 0.70)
         self.assertFalse(sporq_used)
 
     def test_wr_sporq_only_falls_back_to_neutral_default(self) -> None:
