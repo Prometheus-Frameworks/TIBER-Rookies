@@ -26,7 +26,7 @@ The earlier numbers are not republished here, because they were computed with in
 | `data/processed/2026_age_adjusted_production.json` | Rebuilt with `scripts/compute_age_adjusted_production.py` from the cleaned context. It had last been built in May and still applied a teammate breakout adjustment for KC Concepcion and Carnell Tate from the removed research, along with the research breakout values above. 26 of 100 rows change. |
 | `data/raw/2026_combine_results.json` | Denzel Boston's three-cone time and its source removed. It came from an X post citing Scott Barrett. |
 | `data/processed/2026_draft_capital_proxy.json` | Antonio Williams's `big_board_rank` removed (it came from a Fantasy Points-linked X post). His draft-capital proxy comes from his actual pick and did not change. |
-| `data/processed/2026_positional_consensus.json` | The Brett Whitefield big board removed. He is a Fantasy Points analyst. This board feeds only the consensus comparison fields, never the grade. |
+| `data/processed/2026_positional_consensus.json` | The Brett Whitefield big board removed. He is a Fantasy Points analyst. Antonio Williams also removed from the combined big board, which is derived from the draft proxy's big-board ranks and still carried his removed rank (Codex review); the WRs ranked after him move up one positional rank. This file feeds only the consensus comparison fields, never the grade. |
 | `data/processed/te_production_profiles/te-kenyon-sadiq_career.json` | Deleted. The whole file came from the same X research batch, and nothing reads it. |
 | `scripts/compute_rookie_transition_profile.py` | Label text only: "RAS/SPORQ" now reads "RAS" in two athletic labels. No logic changed. |
 
@@ -97,7 +97,7 @@ The team and role context catch-up is a side effect: those builders had not run 
 - The frozen-context mechanism from #311 (`scripts/frozen_prospect_context.py`) pinned the old 2026 context bytes for the earlier runs. Both runs it covered are now regenerated against the current context, so the module, its use in two validators, its tests and the CI full-history fetch were removed. The validators now check the current context file's hash, as they do for other seasons.
 - `tests/test_validate_rookie_transition_profile.py`: the reviewed-snapshot hashes are re-pinned to this regeneration.
 - `exports/promoted_integrity_registry_v0.json`: rebuilt with `scripts/validate_promoted_integrity.py --update` (32 artifacts, 4 families).
-- New `tests/test_rookie_alpha_2026_regrade.py`: no restricted source name in the 2026 inputs or exports outside the removal notes, the 38 stripped rows (the 37 plus Wright) keep only breakout fields and no stored rating, the single removed values stay removed, the age-adjusted production file reproduces from the cleaned context, and the pre-draft export reproduces from its bound inputs.
+- New `tests/test_rookie_alpha_2026_regrade.py`: the combined big board matches the cleaned big-board ranks, no restricted source name in the 2026 inputs or exports outside the removal notes, the 38 stripped rows (the 37 plus Wright) keep only breakout fields and no stored rating, the single removed values stay removed, the age-adjusted production file reproduces from the cleaned context, and the pre-draft export reproduces from its bound inputs.
 - `tests/test_build_post_draft_alpha.py`: Jordyn Tyson's pinned pre- and post-draft Alpha follow his regrade; his post-draft delta is unchanged.
 - `docs/reports/2026-07-10-rookie-transition-profile-v0-2-promotion-review.md` gains a dated note that its locked hashes describe the reviewed artifact, not the current file.
 
@@ -118,7 +118,7 @@ Still open on #317:
 | Command | Result |
 | --- | --- |
 | `python3 -m py_compile scripts/*.py` | exit 0 |
-| `python3 -m pytest tests -q` | 753 passed, 742 subtests passed |
+| `python3 -m pytest tests -q` | 754 passed, 742 subtests passed |
 | `python3 scripts/validate_promoted_export.py` for 2022-2026 | VALIDATION PASSED for each |
 | `python3 scripts/validate_rookie_transition_profile.py` (promoted and candidate) | PASSED |
 | `python3 scripts/validate_promoted_integrity.py` | PASSED, 32 artifacts across 4 families |

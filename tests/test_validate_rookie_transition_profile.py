@@ -408,7 +408,7 @@ class PromotedArtifactMatchesReviewedSnapshotTests(unittest.TestCase):
     # First pinned from docs/reports/2026-07-10-rookie-transition-profile-v0-2-promotion-review.md;
     # re-pinned to the 2026 regrade without Fantasy Points-linked inputs, recorded in
     # docs/reports/2026-12-15-rookie-alpha-2026-regrade.md (Rookies #317).
-    REVIEWED_JSON_SHA256 = "867510a19e91583d4f1610a805c48f0469f2dc6618cc657eec5923a009c1b8a3"
+    REVIEWED_JSON_SHA256 = "b510f4a6357bed53c67edcdbb2d1684deb0566690fdbdd3a31c8b9b4aea8eb2e"
     REVIEWED_CSV_SHA256 = "0018c5758694e4113572e4d8d8fcb4d0f09bb85fc6a091d95078d1d075e994a9"
 
     def test_promoted_json_matches_reviewed_snapshot_hash(self) -> None:

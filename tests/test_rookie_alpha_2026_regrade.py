@@ -91,6 +91,22 @@ class Regrade2026RestrictedSourceTests(unittest.TestCase):
         names = [source["source"] for source in load(INPUTS[3])["sources"]]
         self.assertNotIn("brett_whitefield_big_board_2026", names)
 
+    def test_combined_board_matches_the_cleaned_big_board_ranks(self):
+        # combined_big_board_2026 is derived from the draft proxy's big_board_rank,
+        # so a rank removed there must not survive here.
+        proxy = {row["player_id"]: row for row in load(INPUTS[2])}
+        board = next(s for s in load(INPUTS[3])["sources"] if s["source"] == "combined_big_board_2026")
+        ids = {entry["player_id"] for entry in board["entries"]}
+        self.assertNotIn("wr-antonio-williams", ids)
+        for entry in board["entries"]:
+            self.assertEqual(entry["overall_rank"], proxy[entry["player_id"]]["big_board_rank"], entry["player_id"])
+        for position in {entry["position"] for entry in board["entries"]}:
+            ranks = sorted(entry["overall_rank"] for entry in board["entries"] if entry["position"] == position)
+            dense = {rank: i + 1 for i, rank in enumerate(sorted(set(ranks)))}
+            for entry in board["entries"]:
+                if entry["position"] == position:
+                    self.assertEqual(entry["positional_rank"], dense[entry["overall_rank"]], entry["player_id"])
+
     def test_sadiq_te_production_profile_is_gone(self):
         self.assertFalse((ROOT / "data/processed/te_production_profiles/te-kenyon-sadiq_career.json").exists())
 

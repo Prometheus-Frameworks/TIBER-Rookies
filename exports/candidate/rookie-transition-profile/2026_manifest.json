@@ -1,12 +1,12 @@
 {
   "season": 2026,
   "schema_version": "rookie-transition-profile-v0.2.0",
-  "generated_at": "2026-12-15T21:16:26+00:00",
-  "run_id": "rookie-transition-profile-2026-2026-12-15T21:16:26+00:00",
+  "generated_at": "2026-12-15T21:21:22+00:00",
+  "run_id": "rookie-transition-profile-2026-2026-12-15T21:21:22+00:00",
   "input_files": [
     {
       "path": "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
-      "sha256": "5d76595cdfcfb617dd4b25596d31b8f3f6499600ded0bf7d085f2d8eea83097a"
+      "sha256": "8edeb2382438a77c09ecfa36389390f98133d9cbee2645156648b51631e7a0d0"
     },
     {
       "path": "data/processed/2026_draft_capital_proxy.json",
@@ -46,7 +46,7 @@
   "output_files": [
     {
       "path": "exports/candidate/rookie-transition-profile/2026_rookie_transition_profile_v0.json",
-      "sha256": "867510a19e91583d4f1610a805c48f0469f2dc6618cc657eec5923a009c1b8a3"
+      "sha256": "b510f4a6357bed53c67edcdbb2d1684deb0566690fdbdd3a31c8b9b4aea8eb2e"
     },
     {
       "path": "exports/candidate/rookie-transition-profile/2026_rookie_transition_profile_v0.csv",
@@ -56,8 +56,8 @@
   "export_metadata": {
     "season": 2026,
     "schema_version": "rookie-transition-profile-v0.2.0",
-    "generated_at": "2026-12-15T21:16:26+00:00",
-    "run_id": "rookie-transition-profile-2026-2026-12-15T21:16:26+00:00",
+    "generated_at": "2026-12-15T21:21:22+00:00",
+    "run_id": "rookie-transition-profile-2026-2026-12-15T21:21:22+00:00",
     "coverage_summary": {
       "players_total": 48,
       "players_with_draft_capital": 48,

@@ -676,7 +676,9 @@
         "scores.consensus_delta_positional_cap_limit",
         "scores.consensus_delta_positional_cap_tier",
         "scores.consensus_delta_positional_raw",
+        "scores.consensus_position_rank_blended",
         "scores.consensus_position_rank_sources_count",
+        "scores.consensus_score_positional_0_100",
         "scores.evidence_completeness_score",
         "scores.market_investment_delta_legacy",
         "scores.production_0_100",
@@ -693,8 +695,8 @@
         "ras_0_100": null,
         "production_0_100": 62.92,
         "evidence_completeness_score": 0.45,
-        "consensus_position_rank_sources_count": 2,
-        "consensus_delta_positional": 7.8,
+        "consensus_position_rank_sources_count": 1,
+        "consensus_delta_positional": 9.8,
         "rookie_alpha_rank": 15,
         "talent_rank": 14
       },
@@ -770,7 +772,7 @@
         "production_0_100": 55.66,
         "evidence_completeness_score": 0.6,
         "consensus_position_rank_sources_count": 2,
-        "consensus_delta_positional": 12.2,
+        "consensus_delta_positional": 10.2,
         "rookie_alpha_rank": 17,
         "talent_rank": 12
       },
@@ -1361,7 +1363,7 @@
         "production_0_100": 45.38,
         "evidence_completeness_score": 0.45,
         "consensus_position_rank_sources_count": 2,
-        "consensus_delta_positional": 4.9,
+        "consensus_delta_positional": 4.4,
         "rookie_alpha_rank": 34,
         "talent_rank": 31
       },

@@ -2,8 +2,8 @@
   "schema_version": "rookie-transition-profile-v0.2.0",
   "artifact_type": "rookie_transition_profile",
   "season": 2026,
-  "generated_at": "2026-12-15T21:16:26+00:00",
-  "run_id": "rookie-transition-profile-2026-2026-12-15T21:16:26+00:00",
+  "generated_at": "2026-12-15T21:21:22+00:00",
+  "run_id": "rookie-transition-profile-2026-2026-12-15T21:21:22+00:00",
   "disclaimer": "This artifact is an evidence consolidation layer. It contains no scores, no rankings, and no predictive claims. It is not Rookie Alpha and does not replace it. See docs/rookie-transition-profile-v0-design.md and docs/rookie-transition-profile-contract.md.",
   "source_files_used": [
     "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",

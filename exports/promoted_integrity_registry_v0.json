@@ -6,7 +6,7 @@
       "artifacts": [
         {
           "path": "2026_historical_comps_v0.json",
-          "sha256": "0d315b7b611db22110b573223a67db1495bc09e2e06689ab5f1284fe01f09066",
+          "sha256": "c0bb74d552b39266b8bc5964c9135afd34fd12a990e43dd480b0ba478f8a5fdb",
           "bytes": 128090
         }
       ]
@@ -101,7 +101,7 @@
         },
         {
           "path": "2026_manifest.json",
-          "sha256": "906031454e17060fe7c8370c0a32389938797057136acc9281df8e51b9dba7b7",
+          "sha256": "cd3c4eaf39ca34fb7634611f1dcecccdc97fcd7b28ddbf8bb7ec101396fcb6e0",
           "bytes": 2793
         },
         {
@@ -141,12 +141,12 @@
         },
         {
           "path": "2026_rookie_alpha_predraft_v0.csv",
-          "sha256": "5c6f606312920353ab9a9f420d71c5a7f193c5c6934b60aa1725c278d680ffd2",
+          "sha256": "aa54799a1c8aa8a9f6fb2f88b863cfb6f412ef5841cb666464b54dd1743ab589",
           "bytes": 10833
         },
         {
           "path": "2026_rookie_alpha_predraft_v0.json",
-          "sha256": "5d76595cdfcfb617dd4b25596d31b8f3f6499600ded0bf7d085f2d8eea83097a",
+          "sha256": "8edeb2382438a77c09ecfa36389390f98133d9cbee2645156648b51631e7a0d0",
           "bytes": 170552
         },
         {
@@ -166,7 +166,7 @@
       "artifacts": [
         {
           "path": "2026_manifest.json",
-          "sha256": "bd5af696790adbd739cf0b6674f88392bf19f8a786e50d457053f276dd8b22bc",
+          "sha256": "7111d454c92ce9b4f7d19007a4ec03ea5759b6d13a9b89b9c190130dc8e28843",
           "bytes": 2943
         },
         {
@@ -176,7 +176,7 @@
         },
         {
           "path": "2026_rookie_transition_profile_v0.json",
-          "sha256": "867510a19e91583d4f1610a805c48f0469f2dc6618cc657eec5923a009c1b8a3",
+          "sha256": "b510f4a6357bed53c67edcdbb2d1684deb0566690fdbdd3a31c8b9b4aea8eb2e",
           "bytes": 155030
         }
       ]
