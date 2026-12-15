@@ -1,8 +1,8 @@
 {
   "season": 2024,
   "model_version": "rookie-alpha-predraft-v0.5.0",
-  "generated_at": "2026-05-11T16:44:35+00:00",
-  "run_id": "rookie-alpha-2024-2026-05-11T16:44:35+00:00",
+  "generated_at": "2026-12-15T17:50:17+00:00",
+  "run_id": "rookie-alpha-2024-2026-12-15T17:50:17+00:00",
   "input_files": [
     {
       "path": "data/raw/2024_combine_results.json",
@@ -21,7 +21,7 @@
     },
     {
       "path": "data/processed/2024_prospect_context.json",
-      "sha256": "a3ff0c423b262e29395afb0b463325c16eb7259c6f36f49d5bcbf5a3a1b6465a",
+      "sha256": "4499a03ead5f37f87cdbec5b75815da99a2fca612b436a57d40bf58b7e143b73",
       "row_count": 15
     },
     {
@@ -47,18 +47,18 @@
   "output_files": [
     {
       "path": "exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.json",
-      "sha256": "2dffd50acbf9d6a63ec83a529b6102d2d01ef4324f97c77ad4c255a55a3d162c"
+      "sha256": "974594a860a99efb543e46ae1067cfeeecbab02410df506c39b3598412775f05"
     },
     {
       "path": "exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.csv",
-      "sha256": "aec0923fcc56715d13a4ed67f7d919d9d24ba08761872eb400889268aad69c86"
+      "sha256": "44648c25105cebe6e2f9aa3d73552ae1fcf87c7dde0c19bd824e1ba13d56f402"
     }
   ],
   "export_metadata": {
     "season": 2024,
     "model_version": "rookie-alpha-predraft-v0.5.0",
-    "generated_at": "2026-05-11T16:44:35+00:00",
-    "run_id": "rookie-alpha-2024-2026-05-11T16:44:35+00:00",
+    "generated_at": "2026-12-15T17:50:17+00:00",
+    "run_id": "rookie-alpha-2024-2026-12-15T17:50:17+00:00",
     "coverage_summary": {
       "players_total": 15,
       "players_with_any_missing_input": 0,
