@@ -41,19 +41,19 @@
     },
     {
       "path": "data/processed/2023_prospect_context.json",
-      "sha256": "8e2406b690c79c04a7d5d30078d877edf8f6f35fb79d7636a089d66805e8acad"
+      "sha256": "652ec316467fd90aaab6756bdff4a53bf6fea0ea973a292ce14421c4fa8e7880"
     },
     {
       "path": "exports/promoted/rookie-alpha/2023_manifest.json",
-      "sha256": "761ae24780aab0a165d7c0027893d75c731f97788e738f44747c4228e8beec8c"
+      "sha256": "54a8b7801bcaf8a9337e9a6a1b7a6647ba54a4e5fd3c04e933f063f5f4dd8ae1"
     },
     {
       "path": "exports/promoted/rookie-alpha/2023_rookie_alpha_predraft_v0.csv",
-      "sha256": "51c4cf4a388819a233778cc749f0578e426bdd6bd74ed1ea58748065c8d157fc"
+      "sha256": "d3a0318c5433ff2d6be1f7e6504c9aa390079c941cd967eb91fd163691bd18b1"
     },
     {
       "path": "exports/promoted/rookie-alpha/2023_rookie_alpha_predraft_v0.json",
-      "sha256": "a37d5ca72409b0c18b1fd28d315d5192068df6702be28b392409e848a06590b6"
+      "sha256": "3bbba57f205971cf4d3c7d7ae7772380ece7ae89dd6fc3df3fd90dd63be42fb1"
     },
     {
       "path": "exports/promoted/nfl-fantasy-outcomes/player_year_ppr_outcomes_v1.csv",
@@ -62,6 +62,35 @@
     {
       "path": "exports/promoted/nfl-fantasy-outcomes/player_year_ppr_outcomes_v1.json",
       "sha256": "eaf5044e89738eb0ea7300c1e313f4978d22fa956627bf19c460febec01a6d54"
+    }
+  ],
+  "source_rebinds": [
+    {
+      "rebound_on": "2026-12-15",
+      "issue": "Prometheus-Frameworks/TIBER-Rookies#317",
+      "note": "Re-pinned on 2026-12-15 for TIBER-Rookies#317: the 2022-2025 regrade removed an athletic input this repository no longer admits from the 2023 prospect context and regenerated the 2023 promoted export. The earlier bytes remain in git at the commit pinned above.",
+      "files": [
+        {
+          "path": "data/processed/2023_prospect_context.json",
+          "previous_sha256": "8e2406b690c79c04a7d5d30078d877edf8f6f35fb79d7636a089d66805e8acad",
+          "sha256": "652ec316467fd90aaab6756bdff4a53bf6fea0ea973a292ce14421c4fa8e7880"
+        },
+        {
+          "path": "exports/promoted/rookie-alpha/2023_manifest.json",
+          "previous_sha256": "761ae24780aab0a165d7c0027893d75c731f97788e738f44747c4228e8beec8c",
+          "sha256": "54a8b7801bcaf8a9337e9a6a1b7a6647ba54a4e5fd3c04e933f063f5f4dd8ae1"
+        },
+        {
+          "path": "exports/promoted/rookie-alpha/2023_rookie_alpha_predraft_v0.csv",
+          "previous_sha256": "51c4cf4a388819a233778cc749f0578e426bdd6bd74ed1ea58748065c8d157fc",
+          "sha256": "d3a0318c5433ff2d6be1f7e6504c9aa390079c941cd967eb91fd163691bd18b1"
+        },
+        {
+          "path": "exports/promoted/rookie-alpha/2023_rookie_alpha_predraft_v0.json",
+          "previous_sha256": "a37d5ca72409b0c18b1fd28d315d5192068df6702be28b392409e848a06590b6",
+          "sha256": "3bbba57f205971cf4d3c7d7ae7772380ece7ae89dd6fc3df3fd90dd63be42fb1"
+        }
+      ]
     }
   ],
   "migration_boundary": {

@@ -22,7 +22,21 @@
     },
     {
       "path": "data/processed/2023_prospect_context.json",
-      "sha256": "8e2406b690c79c04a7d5d30078d877edf8f6f35fb79d7636a089d66805e8acad"
+      "sha256": "652ec316467fd90aaab6756bdff4a53bf6fea0ea973a292ce14421c4fa8e7880"
+    }
+  ],
+  "source_rebinds": [
+    {
+      "rebound_on": "2026-12-15",
+      "issue": "Prometheus-Frameworks/TIBER-Rookies#317",
+      "note": "Re-pinned on 2026-12-15 for TIBER-Rookies#317: the 2022-2025 regrade removed an athletic input this repository no longer admits from the 2023 prospect context and regenerated the 2023 promoted export. The earlier bytes remain in git at the commit pinned above.",
+      "files": [
+        {
+          "path": "data/processed/2023_prospect_context.json",
+          "previous_sha256": "8e2406b690c79c04a7d5d30078d877edf8f6f35fb79d7636a089d66805e8acad",
+          "sha256": "652ec316467fd90aaab6756bdff4a53bf6fea0ea973a292ce14421c4fa8e7880"
+        }
+      ]
     }
   ],
   "archived_rows": {

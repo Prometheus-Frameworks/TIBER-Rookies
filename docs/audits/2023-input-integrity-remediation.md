@@ -152,6 +152,14 @@ files. Candidate files are overlays for review, not drop-in governed inputs.
 They cannot be promoted or used to overwrite the existing seeds under this
 authority.
 
+Update, 2026-12-15: the 2022-2025 regrade for
+[TIBER-Rookies #317](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/317)
+removed a no-longer-admitted athletic input from the 2023 prospect context and
+regenerated the 2023 promoted export. It did not touch the five findings, the
+archived rows or the candidate overlays. The manifest and archive now pin the
+current bytes, and each records the earlier hashes under `source_rebinds`. See
+`docs/reports/2026-12-15-rookie-alpha-2022-2025-regrade.md`.
+
 ## Affected-artifact inventory
 
 | Artifact family | Relationship | This PR |

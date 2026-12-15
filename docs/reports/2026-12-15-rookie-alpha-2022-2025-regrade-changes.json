@@ -1,0 +1,2421 @@
+{
+  "artifact": "rookie_alpha_2022_2025_regrade_change_log_v0",
+  "issue": "Prometheus-Frameworks/TIBER-Rookies#317",
+  "generated_on": "2026-12-15",
+  "note": "Every row whose promoted 2022-2025 Rookie Alpha export changed in this regrade, with the fields that changed and their current values. Earlier values are not republished here because they were computed with an athletic input this repository no longer admits; they remain in git at previous_bytes.",
+  "seasons": [
+    {
+      "season": 2022,
+      "export": "exports/promoted/rookie-alpha/2022_rookie_alpha_predraft_v0.json",
+      "previous_bytes": {
+        "git_commit": "b2a3e6009a7358fd0ff29a46f81b77ab49e23db6",
+        "path": "exports/promoted/rookie-alpha/2022_rookie_alpha_predraft_v0.json"
+      },
+      "counts": {
+        "regraded": 1,
+        "restricted_metadata_removed": 0,
+        "rank_only": 1,
+        "rank_and_explainer_text": 11,
+        "other": 0
+      },
+      "players": [
+        {
+          "player_id": "wr-garrett-wilson",
+          "name": "Garrett Wilson",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 76.57,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -13.4,
+            "rookie_alpha_rank": 1,
+            "talent_rank": 2
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-jameson-williams",
+          "name": "Jameson Williams",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 74.7,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -13.3,
+            "rookie_alpha_rank": 2,
+            "talent_rank": 4
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-chris-olave",
+          "name": "Chris Olave",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 73.394,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -14.6,
+            "rookie_alpha_rank": 3,
+            "talent_rank": 5
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-breece-hall",
+          "name": "Breece Hall",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 71.2,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 9.2,
+            "rookie_alpha_rank": 4,
+            "talent_rank": 1
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-drake-london",
+          "name": "Drake London",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 70.4973,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -21.5,
+            "rookie_alpha_rank": 5,
+            "talent_rank": 9
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-kenneth-walker-iii",
+          "name": "Kenneth Walker III",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 69.4,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 12.4,
+            "rookie_alpha_rank": 6,
+            "talent_rank": 3
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-wandale-robinson",
+          "name": "Wan'Dale Robinson",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 65.4,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 10.4,
+            "rookie_alpha_rank": 7,
+            "talent_rank": 6
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-treylon-burks",
+          "name": "Treylon Burks",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 63.2863,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -18.7,
+            "rookie_alpha_rank": 8,
+            "talent_rank": 12
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-alec-pierce",
+          "name": "Alec Pierce",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 55.75,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 10.8,
+            "rookie_alpha_rank": 10,
+            "talent_rank": 13
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-james-cook",
+          "name": "James Cook",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 51.5,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 16.5,
+            "rookie_alpha_rank": 12,
+            "talent_rank": 14
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-kyren-williams",
+          "name": "Kyren Williams",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 49.6,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 37.6,
+            "rookie_alpha_rank": 13,
+            "talent_rank": 11
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-jaylen-warren",
+          "name": "Jaylen Warren",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 48.8,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 40.8,
+            "rookie_alpha_rank": 14,
+            "talent_rank": 10
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-george-pickens",
+          "name": "George Pickens",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 46.95,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 1.0,
+            "rookie_alpha_rank": 15,
+            "talent_rank": 15
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        }
+      ]
+    },
+    {
+      "season": 2023,
+      "export": "exports/promoted/rookie-alpha/2023_rookie_alpha_predraft_v0.json",
+      "previous_bytes": {
+        "git_commit": "b2a3e6009a7358fd0ff29a46f81b77ab49e23db6",
+        "path": "exports/promoted/rookie-alpha/2023_rookie_alpha_predraft_v0.json"
+      },
+      "counts": {
+        "regraded": 2,
+        "restricted_metadata_removed": 0,
+        "rank_only": 0,
+        "rank_and_explainer_text": 11,
+        "other": 0
+      },
+      "players": [
+        {
+          "player_id": "rb-bijan-robinson",
+          "name": "Bijan Robinson",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 74.5685,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -17.4,
+            "rookie_alpha_rank": 1,
+            "talent_rank": 1
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-jahmyr-gibbs",
+          "name": "Jahmyr Gibbs",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 73.0224,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -15.0,
+            "rookie_alpha_rank": 2,
+            "talent_rank": 2
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-zay-flowers",
+          "name": "Zay Flowers",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 71.2714,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -9.7,
+            "rookie_alpha_rank": 3,
+            "talent_rank": 3
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-quentin-johnston",
+          "name": "Quentin Johnston",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 68.2208,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -13.8,
+            "rookie_alpha_rank": 4,
+            "talent_rank": 5
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-jaxon-smith-njigba",
+          "name": "Jaxon Smith-Njigba",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 66.1325,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -16.9,
+            "rookie_alpha_rank": 5,
+            "talent_rank": 6
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-jordan-addison",
+          "name": "Jordan Addison",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 62.1327,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": -17.9,
+            "rookie_alpha_rank": 6,
+            "talent_rank": 9
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-chase-brown",
+          "name": "Chase Brown",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 56.9,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 39.9,
+            "rookie_alpha_rank": 7,
+            "talent_rank": 4
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-rashee-rice",
+          "name": "Rashee Rice",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 56.7,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 13.7,
+            "rookie_alpha_rank": 8,
+            "talent_rank": 8
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-devon-achane",
+          "name": "De'Von Achane",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 55.8,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 21.8,
+            "rookie_alpha_rank": 9,
+            "talent_rank": 7
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-tank-dell",
+          "name": "Tank Dell",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 51.3538,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 11.4,
+            "rookie_alpha_rank": 10,
+            "talent_rank": 11
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-parker-washington",
+          "name": "Parker Washington",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 46.6,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 31.6,
+            "rookie_alpha_rank": 11,
+            "talent_rank": 10
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-puka-nacua",
+          "name": "Puka Nacua",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 46.1608,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 19.2,
+            "rookie_alpha_rank": 12,
+            "talent_rank": 12
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-michael-wilson",
+          "name": "Michael Wilson",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 45.1,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": null,
+            "consensus_delta_positional_raw": null,
+            "market_investment_delta_legacy": 15.1,
+            "rookie_alpha_rank": 13,
+            "talent_rank": 13
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        }
+      ]
+    },
+    {
+      "season": 2024,
+      "export": "exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.json",
+      "previous_bytes": {
+        "git_commit": "b2a3e6009a7358fd0ff29a46f81b77ab49e23db6",
+        "path": "exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.json"
+      },
+      "counts": {
+        "regraded": 3,
+        "restricted_metadata_removed": 0,
+        "rank_only": 3,
+        "rank_and_explainer_text": 8,
+        "other": 0
+      },
+      "players": [
+        {
+          "player_id": "wr-rome-odunze",
+          "name": "Rome Odunze",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 78.5406,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 3.5,
+            "consensus_delta_positional_raw": 3.5,
+            "market_investment_delta_legacy": -11.5,
+            "rookie_alpha_rank": 2,
+            "talent_rank": 4
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-malik-nabers",
+          "name": "Malik Nabers",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 78.5182,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -1.5,
+            "consensus_delta_positional_raw": -1.5,
+            "market_investment_delta_legacy": -11.5,
+            "rookie_alpha_rank": 3,
+            "talent_rank": 2
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "te-brock-bowers",
+          "name": "Brock Bowers",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 77.25,
+            "athletic_confidence": 0.95,
+            "consensus_delta_positional": -1.8,
+            "consensus_delta_positional_raw": -1.8,
+            "market_investment_delta_legacy": -7.8,
+            "rookie_alpha_rank": 4,
+            "talent_rank": 3
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "qb-caleb-williams",
+          "name": "Caleb Williams",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 73.5837,
+            "athletic_confidence": 0.4,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -8.4,
+            "market_investment_delta_legacy": -24.4,
+            "rookie_alpha_rank": 5,
+            "talent_rank": 8
+          },
+          "current_athletic_source": "COMBINE_FALLBACK"
+        },
+        {
+          "player_id": "wr-brian-thomas-jr",
+          "name": "Brian Thomas Jr.",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 71.7615,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 0.8,
+            "consensus_delta_positional_raw": 0.8,
+            "market_investment_delta_legacy": -6.2,
+            "rookie_alpha_rank": 6,
+            "talent_rank": 6
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-adonai-mitchell",
+          "name": "Adonai Mitchell",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 69.0571,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 9.1,
+            "market_investment_delta_legacy": 1.1,
+            "rookie_alpha_rank": 7,
+            "talent_rank": 7
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "qb-drake-maye",
+          "name": "Drake Maye",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 69.0207,
+            "athletic_confidence": 0.95,
+            "consensus_delta_positional": -3.0,
+            "consensus_delta_positional_raw": -3.0,
+            "market_investment_delta_legacy": -26.0,
+            "rookie_alpha_rank": 8,
+            "talent_rank": 11
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "rb-trey-benson",
+          "name": "Trey Benson",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.is_capped_disagreement",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 67.8852,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -6.1,
+            "market_investment_delta_legacy": 9.9,
+            "rookie_alpha_rank": 9,
+            "talent_rank": 5
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-xavier-worthy",
+          "name": "Xavier Worthy",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 65.3897,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -1.6,
+            "consensus_delta_positional_raw": -1.6,
+            "market_investment_delta_legacy": -12.6,
+            "rookie_alpha_rank": 10,
+            "talent_rank": 12
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-jonathon-brooks",
+          "name": "Jonathon Brooks",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 64.5499,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -14.5,
+            "market_investment_delta_legacy": -3.5,
+            "rookie_alpha_rank": 11,
+            "talent_rank": 10
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-marshawn-lloyd",
+          "name": "MarShawn Lloyd",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 63.0358,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -2.0,
+            "consensus_delta_positional_raw": -2.0,
+            "market_investment_delta_legacy": 15.0,
+            "rookie_alpha_rank": 12,
+            "talent_rank": 9
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-ladd-mcconkey",
+          "name": "Ladd McConkey",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 59.7579,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -3.2,
+            "consensus_delta_positional_raw": -3.2,
+            "market_investment_delta_legacy": -8.2,
+            "rookie_alpha_rank": 13,
+            "talent_rank": 15
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-blake-corum",
+          "name": "Blake Corum",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 53.7203,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -15.3,
+            "market_investment_delta_legacy": 5.7,
+            "rookie_alpha_rank": 14,
+            "talent_rank": 14
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-braelon-allen",
+          "name": "Braelon Allen",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 52.0837,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -8.9,
+            "market_investment_delta_legacy": 14.1,
+            "rookie_alpha_rank": 15,
+            "talent_rank": 13
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        }
+      ]
+    },
+    {
+      "season": 2025,
+      "export": "exports/promoted/rookie-alpha/2025_rookie_alpha_predraft_v0.json",
+      "previous_bytes": {
+        "git_commit": "b2a3e6009a7358fd0ff29a46f81b77ab49e23db6",
+        "path": "exports/promoted/rookie-alpha/2025_rookie_alpha_predraft_v0.json"
+      },
+      "counts": {
+        "regraded": 16,
+        "restricted_metadata_removed": 1,
+        "rank_only": 22,
+        "rank_and_explainer_text": 23,
+        "other": 0
+      },
+      "players": [
+        {
+          "player_id": "qb-cam-ward",
+          "name": "Cam Ward",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 81.1459,
+            "athletic_confidence": 0.85,
+            "consensus_delta_positional": -0.9,
+            "consensus_delta_positional_raw": -0.9,
+            "market_investment_delta_legacy": -15.9,
+            "rookie_alpha_rank": 1,
+            "talent_rank": 3
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "rb-ashton-jeanty",
+          "name": "Ashton Jeanty",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 79.518,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 0.5,
+            "consensus_delta_positional_raw": 0.5,
+            "market_investment_delta_legacy": -10.5,
+            "rookie_alpha_rank": 2,
+            "talent_rank": 4
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "te-tyler-warren",
+          "name": "Tyler Warren",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 79.0459,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 6.0,
+            "market_investment_delta_legacy": -6.0,
+            "rookie_alpha_rank": 3,
+            "talent_rank": 2
+          },
+          "current_athletic_source": "COMBINE_FALLBACK"
+        },
+        {
+          "player_id": "te-harold-fannin-jr",
+          "name": "Harold Fannin Jr.",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 76.1063,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 9.1,
+            "market_investment_delta_legacy": 6.1,
+            "rookie_alpha_rank": 4,
+            "talent_rank": 1
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-tetairoa-mcmillan",
+          "name": "Tetairoa McMillan",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 74.875,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": -0.1,
+            "consensus_delta_positional_raw": -0.1,
+            "market_investment_delta_legacy": -15.1,
+            "rookie_alpha_rank": 5,
+            "talent_rank": 14
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-travis-hunter",
+          "name": "Travis Hunter",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 74.525,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -5.5,
+            "market_investment_delta_legacy": -20.5,
+            "rookie_alpha_rank": 6,
+            "talent_rank": 20
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-rj-harvey",
+          "name": "RJ Harvey",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 72.9635,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 12.0,
+            "market_investment_delta_legacy": 15.0,
+            "rookie_alpha_rank": 7,
+            "talent_rank": 5
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "qb-jaxson-dart",
+          "name": "Jaxson Dart",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 71.7899,
+            "athletic_confidence": 0.85,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -5.2,
+            "market_investment_delta_legacy": -8.2,
+            "rookie_alpha_rank": 8,
+            "talent_rank": 17
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "te-elijah-arroyo",
+          "name": "Elijah Arroyo",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 69.3954,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 13.4,
+            "market_investment_delta_legacy": 11.4,
+            "rookie_alpha_rank": 9,
+            "talent_rank": 8
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "te-mason-taylor",
+          "name": "Mason Taylor",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 68.9988,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 6.0,
+            "market_investment_delta_legacy": -1.0,
+            "rookie_alpha_rank": 10,
+            "talent_rank": 22
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "te-oronde-gadsden-ii",
+          "name": "Oronde Gadsden II",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 68.6918,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 15.7,
+            "market_investment_delta_legacy": 23.7,
+            "rookie_alpha_rank": 11,
+            "talent_rank": 6
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "qb-will-howard",
+          "name": "Will Howard",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 68.4208,
+            "athletic_confidence": 0.85,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 6.4,
+            "market_investment_delta_legacy": 10.4,
+            "rookie_alpha_rank": 12,
+            "talent_rank": 15
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "rb-omarion-hampton",
+          "name": "Omarion Hampton",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional",
+            "scores.consensus_delta_positional_raw",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 67.75,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -6.2,
+            "market_investment_delta_legacy": -10.2,
+            "rookie_alpha_rank": 13,
+            "talent_rank": 30
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT",
+          "previous_athletic_source_label": "SPORQ"
+        },
+        {
+          "player_id": "wr-jayden-higgins",
+          "name": "Jayden Higgins",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 67.3655,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 0.4,
+            "consensus_delta_positional_raw": 0.4,
+            "market_investment_delta_legacy": -2.6,
+            "rookie_alpha_rank": 14,
+            "talent_rank": 26
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-luther-burden-iii",
+          "name": "Luther Burden III",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 67.1,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 4.1,
+            "consensus_delta_positional_raw": 4.1,
+            "market_investment_delta_legacy": -0.9,
+            "rookie_alpha_rank": 15,
+            "talent_rank": 25
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-cam-skattebo",
+          "name": "Cam Skattebo",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 66.475,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 11.5,
+            "market_investment_delta_legacy": 18.5,
+            "rookie_alpha_rank": 16,
+            "talent_rank": 13
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-jaylin-noel",
+          "name": "Jaylin Noel",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 66.2455,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 19.2,
+            "market_investment_delta_legacy": 21.2,
+            "rookie_alpha_rank": 17,
+            "talent_rank": 11
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-tai-felton",
+          "name": "Tai Felton",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 66.1587,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 23.2,
+            "market_investment_delta_legacy": 21.2,
+            "rookie_alpha_rank": 18,
+            "talent_rank": 12
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-quinshon-judkins",
+          "name": "Quinshon Judkins",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 66.082,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -2.9,
+            "consensus_delta_positional_raw": -2.9,
+            "market_investment_delta_legacy": -1.9,
+            "rookie_alpha_rank": 19,
+            "talent_rank": 28
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-kaleb-johnson",
+          "name": "Kaleb Johnson",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 65.1,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 7.1,
+            "market_investment_delta_legacy": 7.1,
+            "rookie_alpha_rank": 20,
+            "talent_rank": 24
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT",
+          "previous_athletic_source_label": "SPORQ"
+        },
+        {
+          "player_id": "qb-tyler-shough",
+          "name": "Tyler Shough",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 64.9206,
+            "athletic_confidence": 0.85,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -7.1,
+            "market_investment_delta_legacy": -5.1,
+            "rookie_alpha_rank": 21,
+            "talent_rank": 33
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "rb-dylan-sampson",
+          "name": "Dylan Sampson",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 64.5264,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 18.5,
+            "market_investment_delta_legacy": 29.5,
+            "rookie_alpha_rank": 22,
+            "talent_rank": 9
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-trevon-henderson",
+          "name": "TreVeyon Henderson",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 64.2159,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": -0.8,
+            "consensus_delta_positional_raw": -0.8,
+            "market_investment_delta_legacy": -3.8,
+            "rookie_alpha_rank": 23,
+            "talent_rank": 34
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "qb-jalen-milroe",
+          "name": "Jalen Milroe",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 64.1889,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 6.2,
+            "market_investment_delta_legacy": 19.2,
+            "rookie_alpha_rank": 24,
+            "talent_rank": 21
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "te-colston-loveland",
+          "name": "Colston Loveland",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 64.0439,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -15.0,
+            "market_investment_delta_legacy": -26.0,
+            "rookie_alpha_rank": 25,
+            "talent_rank": 49
+          },
+          "current_athletic_source": "COMBINE_FALLBACK"
+        },
+        {
+          "player_id": "te-terrance-ferguson",
+          "name": "Terrance Ferguson",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 63.983,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 5.0,
+            "market_investment_delta_legacy": 6.0,
+            "rookie_alpha_rank": 26,
+            "talent_rank": 29
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-emeka-egbuka",
+          "name": "Emeka Egbuka",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 63.95,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -7.0,
+            "market_investment_delta_legacy": -4.0,
+            "rookie_alpha_rank": 27,
+            "talent_rank": 36
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "rb-dj-giddens",
+          "name": "DJ Giddens",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 63.2095,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 21.2,
+            "market_investment_delta_legacy": 36.2,
+            "rookie_alpha_rank": 28,
+            "talent_rank": 7
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-bhayshul-tuten",
+          "name": "Bhayshul Tuten",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 62.6869,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 10.7,
+            "market_investment_delta_legacy": 27.7,
+            "rookie_alpha_rank": 29,
+            "talent_rank": 18
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-matthew-golden",
+          "name": "Matthew Golden",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 62.375,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": -4.6,
+            "consensus_delta_positional_raw": -4.6,
+            "market_investment_delta_legacy": -5.6,
+            "rookie_alpha_rank": 30,
+            "talent_rank": 41
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "qb-shedeur-sanders",
+          "name": "Shedeur Sanders",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 62.2603,
+            "athletic_confidence": 0.4,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 11.3,
+            "market_investment_delta_legacy": 24.3,
+            "rookie_alpha_rank": 31,
+            "talent_rank": 23
+          },
+          "current_athletic_source": "COMBINE_FALLBACK"
+        },
+        {
+          "player_id": "wr-tre-harris",
+          "name": "Tre Harris",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 61.7367,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 1.7,
+            "consensus_delta_positional_raw": 1.7,
+            "market_investment_delta_legacy": 3.7,
+            "rookie_alpha_rank": 32,
+            "talent_rank": 37
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-tahj-brooks",
+          "name": "Tahj Brooks",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 61.5841,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 22.1,
+            "market_investment_delta_legacy": 34.6,
+            "rookie_alpha_rank": 33,
+            "talent_rank": 16
+          },
+          "current_athletic_source": "RAS",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-brashard-smith",
+          "name": "Brashard Smith",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 61.3104,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 22.8,
+            "market_investment_delta_legacy": 41.3,
+            "rookie_alpha_rank": 34,
+            "talent_rank": 10
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-kyle-williams",
+          "name": "Kyle Williams",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 60.402,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 6.4,
+            "market_investment_delta_legacy": 2.4,
+            "rookie_alpha_rank": 35,
+            "talent_rank": 40
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-lequint-allen",
+          "name": "Lequint Allen",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 59.6,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 22.1,
+            "market_investment_delta_legacy": 39.6,
+            "rookie_alpha_rank": 36,
+            "talent_rank": 19
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-devin-neal",
+          "name": "Devin Neal",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 58.5043,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 18.0,
+            "market_investment_delta_legacy": 31.5,
+            "rookie_alpha_rank": 37,
+            "talent_rank": 27
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-woody-marks",
+          "name": "Woody Marks",
+          "change_kind": "restricted_metadata_removed",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 58.4104,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 10.4,
+            "market_investment_delta_legacy": 23.4,
+            "rookie_alpha_rank": 38,
+            "talent_rank": 32
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-jack-bech",
+          "name": "Jack Bech",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 57.478,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 0.5,
+            "consensus_delta_positional_raw": 0.5,
+            "market_investment_delta_legacy": -0.5,
+            "rookie_alpha_rank": 39,
+            "talent_rank": 50
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-elic-ayomanor",
+          "name": "Elic Ayomanor",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 56.8506,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 17.9,
+            "market_investment_delta_legacy": 21.9,
+            "rookie_alpha_rank": 40,
+            "talent_rank": 38
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-jordan-james",
+          "name": "Jordan James",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 56.0499,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 12.0,
+            "market_investment_delta_legacy": 21.0,
+            "rookie_alpha_rank": 41,
+            "talent_rank": 39
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-damien-martinez",
+          "name": "Damien Martinez",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 55.6898,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 16.7,
+            "market_investment_delta_legacy": 35.7,
+            "rookie_alpha_rank": 42,
+            "talent_rank": 31
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "te-gunnar-helm",
+          "name": "Gunnar Helm",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 55.4116,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 8.4,
+            "market_investment_delta_legacy": 20.4,
+            "rookie_alpha_rank": 43,
+            "talent_rank": 42
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-pat-bryant",
+          "name": "Pat Bryant",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 55.0439,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 6.0,
+            "market_investment_delta_legacy": -3.0,
+            "rookie_alpha_rank": 44,
+            "talent_rank": 58
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-jaydon-blue",
+          "name": "Jaydon Blue",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 54.8003,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 11.8,
+            "market_investment_delta_legacy": 19.8,
+            "rookie_alpha_rank": 45,
+            "talent_rank": 44
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-phil-mafah",
+          "name": "Phil Mafah",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 54.35,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 17.4,
+            "market_investment_delta_legacy": 34.4,
+            "rookie_alpha_rank": 46,
+            "talent_rank": 35
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "wr-jalen-royals",
+          "name": "Jalen Royals",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 53.75,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 14.2,
+            "market_investment_delta_legacy": 18.8,
+            "rookie_alpha_rank": 47,
+            "talent_rank": 46
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "qb-riley-leonard",
+          "name": "Riley Leonard",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 53.7312,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": -0.3,
+            "consensus_delta_positional_raw": -0.3,
+            "market_investment_delta_legacy": 18.7,
+            "rookie_alpha_rank": 48,
+            "talent_rank": 47
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-chimere-dike",
+          "name": "Chimere Dike",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 52.3598,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 10.4,
+            "market_investment_delta_legacy": 17.4,
+            "rookie_alpha_rank": 49,
+            "talent_rank": 54
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "rb-trevor-etienne",
+          "name": "Trevor Etienne",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.is_capped_disagreement",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 52.2864,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 2.3,
+            "consensus_delta_positional_raw": 2.3,
+            "market_investment_delta_legacy": 17.3,
+            "rookie_alpha_rank": 50,
+            "talent_rank": 55
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-tez-johnson",
+          "name": "Tez Johnson",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 52.2091,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 14.2,
+            "market_investment_delta_legacy": 32.2,
+            "rookie_alpha_rank": 51,
+            "talent_rank": 43
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "qb-dillon-gabriel",
+          "name": "Dillon Gabriel",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 51.8416,
+            "athletic_confidence": 0.4,
+            "consensus_delta_positional": -5.0,
+            "consensus_delta_positional_raw": -15.2,
+            "market_investment_delta_legacy": -6.2,
+            "rookie_alpha_rank": 52,
+            "talent_rank": 64
+          },
+          "current_athletic_source": "COMBINE_FALLBACK"
+        },
+        {
+          "player_id": "rb-kalel-mullings",
+          "name": "Kalel Mullings",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 51.7,
+            "athletic_confidence": 0.5,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 11.7,
+            "market_investment_delta_legacy": 24.7,
+            "rookie_alpha_rank": 53,
+            "talent_rank": 48
+          },
+          "current_athletic_source": "NEUTRAL_DEFAULT"
+        },
+        {
+          "player_id": "qb-kyle-mccord",
+          "name": "Kyle McCord",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "rookie_alpha_rank",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 51.132,
+            "athletic_confidence": 0.85,
+            "consensus_delta_positional": 3.1,
+            "consensus_delta_positional_raw": 3.1,
+            "market_investment_delta_legacy": 24.1,
+            "rookie_alpha_rank": 54,
+            "talent_rank": 51
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "rb-kyle-monangai",
+          "name": "Kyle Monangai",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 51.1041,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 13.1,
+            "market_investment_delta_legacy": 31.1,
+            "rookie_alpha_rank": 55,
+            "talent_rank": 45
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "rb-ollie-gordon-ii",
+          "name": "Ollie Gordon II",
+          "change_kind": "regraded",
+          "changed_fields": [
+            "exceptional_metrics[].alpha_bonus_eligible",
+            "exceptional_metrics[].context",
+            "exceptional_metrics[].metric",
+            "exceptional_metrics[].percentile_tier",
+            "exceptional_metrics[].source",
+            "exceptional_metrics[].value",
+            "rookie_alpha_rank",
+            "scores.athletic_confidence",
+            "scores.athletic_explainer",
+            "scores.athletic_score_0_100",
+            "scores.athletic_source",
+            "scores.consensus_delta_positional_raw",
+            "scores.evidence_completeness_score",
+            "scores.market_investment_delta_legacy",
+            "scores.rookie_alpha_0_100",
+            "scores.talent_score_0_100",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 50.9237,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 9.9,
+            "market_investment_delta_legacy": 23.9,
+            "rookie_alpha_rank": 56,
+            "talent_rank": 52
+          },
+          "current_athletic_source": "RAS_PARTIAL",
+          "previous_athletic_source_label": "RAS_SPORQ_BLEND"
+        },
+        {
+          "player_id": "wr-tory-horton",
+          "name": "Tory Horton",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer",
+            "talent_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 50.784,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 12.3,
+            "market_investment_delta_legacy": 23.8,
+            "rookie_alpha_rank": 57,
+            "talent_rank": 53
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-arian-smith",
+          "name": "Arian Smith",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 50.6837,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 10.2,
+            "market_investment_delta_legacy": 15.7,
+            "rookie_alpha_rank": 58,
+            "talent_rank": 57
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-isaac-teslaa",
+          "name": "Isaac TeSlaa",
+          "change_kind": "rank_only",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 50.6728,
+            "athletic_confidence": 1.0,
+            "consensus_delta_positional": -0.3,
+            "consensus_delta_positional_raw": -0.3,
+            "market_investment_delta_legacy": -7.3,
+            "rookie_alpha_rank": 59,
+            "talent_rank": 65
+          },
+          "current_athletic_source": "RAS"
+        },
+        {
+          "player_id": "wr-donte-thornton-jr",
+          "name": "Dont'e Thornton Jr.",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 49.6332,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 8.6,
+            "market_investment_delta_legacy": 14.6,
+            "rookie_alpha_rank": 60,
+            "talent_rank": 59
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "wr-savion-williams",
+          "name": "Savion Williams",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "draft_proxy_delta",
+            "rookie_alpha_rank",
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 49.6315,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 4.6,
+            "consensus_delta_positional_raw": 4.6,
+            "market_investment_delta_legacy": 4.6,
+            "rookie_alpha_rank": 61,
+            "talent_rank": 63
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        },
+        {
+          "player_id": "rb-jacory-croskey-merritt",
+          "name": "Jacory Croskey-Merritt",
+          "change_kind": "rank_and_explainer_text",
+          "changed_fields": [
+            "scores.athletic_explainer"
+          ],
+          "current": {
+            "rookie_alpha_0_100": 41.712,
+            "athletic_confidence": 0.7,
+            "consensus_delta_positional": 5.0,
+            "consensus_delta_positional_raw": 5.2,
+            "market_investment_delta_legacy": 21.7,
+            "rookie_alpha_rank": 66,
+            "talent_rank": 66
+          },
+          "current_athletic_source": "RAS_PARTIAL"
+        }
+      ]
+    }
+  ]
+}

@@ -741,7 +741,7 @@ def resolve_wr_athletic_input(
             float(ras_score),
             "RAS_PARTIAL",
             0.70,
-            f"Partial RAS {ras_score:.1f} from {ras_metric_count} combine metrics (no SPORQ supplement)",
+            f"Partial RAS {ras_score:.1f} from {ras_metric_count} combine metrics",
             False,
         )
 
@@ -754,7 +754,7 @@ def resolve_wr_athletic_input(
             True,
         )
 
-    return (50.0, "NEUTRAL_DEFAULT", 0.50, "No usable RAS/SPORQ; neutral athletic default", False)
+    return (50.0, "NEUTRAL_DEFAULT", 0.50, "No usable RAS; neutral athletic default", False)
 
 
 def resolve_rb_athletic_input(
@@ -820,7 +820,7 @@ def resolve_rb_athletic_input(
             float(ras_score),
             "RAS_PARTIAL",
             0.70,
-            f"Partial RAS {ras_score:.1f} from {ras_metric_count} combine metrics (no SPORQ supplement)",
+            f"Partial RAS {ras_score:.1f} from {ras_metric_count} combine metrics",
             False,
         )
 
@@ -833,7 +833,7 @@ def resolve_rb_athletic_input(
             True,
         )
 
-    return (50.0, "NEUTRAL_DEFAULT", 0.50, "No usable RAS/SPORQ; neutral athletic default", False)
+    return (50.0, "NEUTRAL_DEFAULT", 0.50, "No usable RAS; neutral athletic default", False)
 
 
 def resolve_athletic_input(

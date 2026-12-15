@@ -26,7 +26,7 @@ LEDGER_FIELDS = LEDGER_METADATA_FIELDS | {
     'source_ledger', 'draft_day_records', 'identity_resolutions',
     'college_observations', 'mhj_college_seasons',
 }
-LEDGER_METADATA_BINDING_SHA256 = '52f1ee78cbdeb476d329d18160d09810e77ab95d9082f4f232b6227a38941c5d'
+LEDGER_METADATA_BINDING_SHA256 = 'b9acffaebc89d4ca1ea646f08dc2a5b2ee5e6b656cf025531af17e0eb8a13663'
 DRAFT_HANDOFF = {
     'status': 'unavailable',
     'note': ('Data has no inspected canonical 2024 draft-results handoff. '
@@ -49,6 +49,12 @@ REPO_FILE_BINDING_PATHS = frozenset({
 RESTRICTED_ATHLETIC_SOURCES = frozenset({'SPORQ', 'RAS_SPORQ_BLEND'})
 LEGACY_ALPHA_WITHHELD_REASON = ('Legacy Alpha grade withheld: its athletic score used an input this '
                                 'repository no longer admits. Missing until a clean re-promotion is approved.')
+# Legacy Alpha grades regraded on permitted inputs on 2026-12-15 (#317). Their earlier
+# promoted grades used the retired athletic input; the matrix shows the regraded value
+# and says so, and does not republish the earlier number.
+REGRADED_LEGACY_ALPHA_IDS = frozenset({'rb-trey-benson', 'rb-marshawn-lloyd', 'rb-blake-corum'})
+LEGACY_ALPHA_REGRADE_NOTE = ('Regraded on 2026-12-15 on permitted inputs only. The earlier promoted grade used '
+                             'an athletic input this repository no longer admits and is not republished here.')
 MHJ_DRAFT_IDENTITY = {
     'player_name': 'Marvin Harrison Jr.',
     'position': 'WR',
@@ -468,7 +474,8 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
     alpha_path = 'exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.json'
     seed = {x['player_id']: x for x in json.loads((root / seed_path).read_text())}
     legacy_stats = {x['player_id']: x for x in json.loads((root / stats_path).read_text())}
-    alpha = {x['player_id']: x for x in json.loads((root / alpha_path).read_text())['players']}
+    alpha_payload = json.loads((root / alpha_path).read_text())
+    alpha = {x['player_id']: x for x in alpha_payload['players']}
     observations = {x['player_id']: x for x in facts['college_observations']}
     observation_indices = {x['player_id']: i for i, x in enumerate(facts['college_observations'])}
     census_ids = {x['player_id'] for x in facts['draft_day_records']}
@@ -524,6 +531,9 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
                                                              else 'withheld_restricted_athletic_input' if pid in withheld
                                                              else 'unqualified_existing_output_preserved'),
                               'legacy_alpha_withheld_reason': LEGACY_ALPHA_WITHHELD_REASON if pid in withheld else None,
+                              'legacy_alpha_regrade_note': (LEGACY_ALPHA_REGRADE_NOTE
+                                                            if pid in REGRADED_LEGACY_ALPHA_IDS and pid in alpha and pid not in withheld
+                                                            else None),
                               'source_refs': row['source_refs']})
     conflicts_total = sum(x['raw_operand_status'] == 'contradicted' for x in audit_rows)
     coverage = {**shared, 'artifact': '2024_coverage_matrix_v0', 'cohort': cohort,
@@ -533,6 +543,7 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
                 'model': {'producer_path': 'scripts/compute_rookie_alpha.py',
                           'producer_sha256': facts['repo_file_bindings']['scripts/compute_rookie_alpha.py'],
                           'existing_export_version': 'rookie-alpha-predraft-v0.5.0',
+                          'existing_export_run_id': alpha_payload['run_id'],
                           'base_weight_formula': {'athletic': 0.35, 'production': 0.45, 'expected_draft_capital': 0.20},
                           'qualification_note': 'Current producer also has contextual adjustments and neutral defaults. No Alpha pass executed: defaults would manufacture completeness without qualified operands.',
                           'normalization_status': {key: facts['normalization_population'][key]
