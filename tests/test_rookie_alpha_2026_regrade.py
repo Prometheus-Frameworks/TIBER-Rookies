@@ -54,7 +54,7 @@ KEPT_CONTEXT_FIELDS = {
     "breakout_strength", "breakout_confidence", "seasons_available", "breakout_age_rating_0_100",
     "breakout_label", "evidence_tags", "context_flags", "evidence_summary", "context_source",
 }
-STRIPPED_CONTEXT_ROWS = 37
+STRIPPED_CONTEXT_ROWS = 38
 
 
 def load(path: str):

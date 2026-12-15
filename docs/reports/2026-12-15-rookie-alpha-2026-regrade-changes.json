@@ -15,8 +15,8 @@
     "consensus_and_rank": 11,
     "context_text_or_consensus": 8,
     "other": 5,
-    "rank_only": 2,
-    "regraded": 20
+    "rank_only": 1,
+    "regraded": 21
   },
   "players": [
     {
@@ -1105,32 +1105,11 @@
       }
     },
     {
-      "player_id": "te-daequan-wright",
-      "name": "Dae'Quan Wright",
-      "change_kind": "rank_only",
-      "changed_fields": [
-        "draft_proxy_delta",
-        "talent_rank"
-      ],
-      "current": {
-        "rookie_alpha_0_100": 50.3425,
-        "talent_score_0_100": 52.9282,
-        "athletic_score_0_100": 45.8929,
-        "athletic_source": "COMBINE_FALLBACK",
-        "ras_0_100": null,
-        "production_0_100": 58.4,
-        "evidence_completeness_score": 0.6,
-        "consensus_position_rank_sources_count": 1,
-        "consensus_delta_positional": 12.8,
-        "rookie_alpha_rank": 27,
-        "talent_rank": 21
-      }
-    },
-    {
       "player_id": "rb-jadarian-price",
       "name": "Jadarian Price",
       "change_kind": "regraded",
       "changed_fields": [
+        "draft_proxy_delta",
         "evidence.context_flags",
         "evidence.context_flags[]",
         "evidence.context_source",
@@ -1156,7 +1135,7 @@
         "evidence_completeness_score": 0.6,
         "consensus_position_rank_sources_count": 2,
         "consensus_delta_positional": -18.0,
-        "rookie_alpha_rank": 28,
+        "rookie_alpha_rank": 27,
         "talent_rank": 32
       },
       "direction": "up"
@@ -1166,7 +1145,7 @@
       "name": "Eli Raridon",
       "change_kind": "rank_only",
       "changed_fields": [
-        "rookie_alpha_rank",
+        "draft_proxy_delta",
         "talent_rank"
       ],
       "current": {
@@ -1179,7 +1158,7 @@
         "evidence_completeness_score": 0.5,
         "consensus_position_rank_sources_count": 2,
         "consensus_delta_positional": -0.9,
-        "rookie_alpha_rank": 29,
+        "rookie_alpha_rank": 28,
         "talent_rank": 28
       }
     },
@@ -1222,7 +1201,7 @@
         "evidence_completeness_score": 0.6,
         "consensus_position_rank_sources_count": 1,
         "consensus_delta_positional": 5.0,
-        "rookie_alpha_rank": 30,
+        "rookie_alpha_rank": 29,
         "talent_rank": 33
       },
       "direction": "up"
@@ -1232,7 +1211,7 @@
       "name": "Justin Joly",
       "change_kind": "consensus_and_rank",
       "changed_fields": [
-        "rookie_alpha_rank",
+        "draft_proxy_delta",
         "scores.consensus_position_rank_sources_count",
         "talent_rank"
       ],
@@ -1246,7 +1225,7 @@
         "evidence_completeness_score": 0.35,
         "consensus_position_rank_sources_count": 2,
         "consensus_delta_positional": -5.0,
-        "rookie_alpha_rank": 31,
+        "rookie_alpha_rank": 30,
         "talent_rank": 25
       }
     },
@@ -1256,7 +1235,6 @@
       "change_kind": "other",
       "changed_fields": [
         "draft_proxy_delta",
-        "rookie_alpha_rank",
         "scores.athletic_explainer",
         "talent_rank"
       ],
@@ -1270,9 +1248,54 @@
         "evidence_completeness_score": 0.1,
         "consensus_position_rank_sources_count": null,
         "consensus_delta_positional": null,
-        "rookie_alpha_rank": 32,
+        "rookie_alpha_rank": 31,
         "talent_rank": 22
       }
+    },
+    {
+      "player_id": "te-daequan-wright",
+      "name": "Dae'Quan Wright",
+      "change_kind": "regraded",
+      "changed_fields": [
+        "context.career_yards_per_route_run",
+        "draft_proxy_delta",
+        "evidence.context_source",
+        "evidence.evidence_summary",
+        "evidence.evidence_tags",
+        "evidence.evidence_tags[]",
+        "evidence.translation_flags",
+        "evidence.translation_flags[]",
+        "exceptional_metrics[].alpha_bonus_eligible",
+        "exceptional_metrics[].context",
+        "exceptional_metrics[].metric",
+        "exceptional_metrics[].percentile_tier",
+        "exceptional_metrics[].source",
+        "exceptional_metrics[].value",
+        "rookie_alpha_rank",
+        "scores.ceiling_bonus",
+        "scores.consensus_delta_positional",
+        "scores.consensus_delta_positional_cap_limit",
+        "scores.consensus_delta_positional_cap_tier",
+        "scores.consensus_delta_positional_raw",
+        "scores.evidence_completeness_score",
+        "scores.market_investment_delta_legacy",
+        "scores.rookie_alpha_0_100",
+        "talent_rank"
+      ],
+      "current": {
+        "rookie_alpha_0_100": 47.3425,
+        "talent_score_0_100": 52.9282,
+        "athletic_score_0_100": 45.8929,
+        "athletic_source": "COMBINE_FALLBACK",
+        "ras_0_100": null,
+        "production_0_100": 58.4,
+        "evidence_completeness_score": 0.45,
+        "consensus_position_rank_sources_count": 1,
+        "consensus_delta_positional": 9.8,
+        "rookie_alpha_rank": 32,
+        "talent_rank": 21
+      },
+      "direction": "down"
     },
     {
       "player_id": "qb-carson-beck",

@@ -2,8 +2,8 @@
   "schema_version": "rookie-transition-profile-v0.2.0",
   "artifact_type": "rookie_transition_profile",
   "season": 2026,
-  "generated_at": "2026-12-15T21:13:15+00:00",
-  "run_id": "rookie-transition-profile-2026-2026-12-15T21:13:15+00:00",
+  "generated_at": "2026-12-15T21:16:26+00:00",
+  "run_id": "rookie-transition-profile-2026-2026-12-15T21:16:26+00:00",
   "disclaimer": "This artifact is an evidence consolidation layer. It contains no scores, no rankings, and no predictive claims. It is not Rookie Alpha and does not replace it. See docs/rookie-transition-profile-v0-design.md and docs/rookie-transition-profile-contract.md.",
   "source_files_used": [
     "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
@@ -2152,89 +2152,6 @@
       }
     },
     {
-      "player_id": "te-daequan-wright",
-      "player_name": "Dae'Quan Wright",
-      "position": "TE",
-      "school": "Mississippi",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": null,
-          "draft_capital_proxy_0_100": 25.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy score with no recorded big_board_rank on file (rank unknown); score reflects a manual pre-draft classification, not a specific big-board band mapping.",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-12-15",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 22,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-12-15",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 45.8929,
-          "athletic_source": "COMBINE_FALLBACK"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 0.4,
-          "confidence_band": "LOW",
-          "last_verified_at": "2026-12-15",
-          "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 58.4
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-12-15",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "udfa_signed",
-          "nfl_team": "PHI",
-          "draft_round": null,
-          "overall_pick": null,
-          "is_udfa": true,
-          "source_status": "external_verified",
-          "upstream_provenance_status": null
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "Eagles announced Wright among their signed undrafted free agents.",
-          "source_url": "https://www.philadelphiaeagles.com/news/eagles-sign-eight-undrafted-free-agents",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": null,
-          "notes": "last_verified_at is null: no per-row source verification timestamp exists in data/processed/{season}_day3_udfa_draft_result_profiles.json, and the artifact's own generation date is not a substitute for one."
-        }
-      }
-    },
-    {
       "player_id": "rb-jadarian-price",
       "player_name": "Jadarian Price",
       "position": "RB",
@@ -2643,6 +2560,89 @@
           "confidence_band": "HIGH",
           "last_verified_at": "2026-05-17",
           "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "te-daequan-wright",
+      "player_name": "Dae'Quan Wright",
+      "position": "TE",
+      "school": "Mississippi",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": null,
+          "draft_capital_proxy_0_100": 25.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy score with no recorded big_board_rank on file (rank unknown); score reflects a manual pre-draft classification, not a specific big-board band mapping.",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 22,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": {
+          "athletic_score_0_100": 45.8929,
+          "athletic_source": "COMBINE_FALLBACK"
+        },
+        "provenance": {
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
+          "source_url": null,
+          "confidence": 0.4,
+          "confidence_band": "LOW",
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 58.4
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "udfa_signed",
+          "nfl_team": "PHI",
+          "draft_round": null,
+          "overall_pick": null,
+          "is_udfa": true,
+          "source_status": "external_verified",
+          "upstream_provenance_status": null
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "Eagles announced Wright among their signed undrafted free agents.",
+          "source_url": "https://www.philadelphiaeagles.com/news/eagles-sign-eight-undrafted-free-agents",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": null,
+          "notes": "last_verified_at is null: no per-row source verification timestamp exists in data/processed/{season}_day3_udfa_draft_result_profiles.json, and the artifact's own generation date is not a substitute for one."
         }
       }
     },

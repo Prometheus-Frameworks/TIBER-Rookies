@@ -2506,65 +2506,17 @@
     "breakout_age": 21,
     "age_at_first_impact_season": 21,
     "young_breakout_flag": false,
-    "evidence_tags": [
-      "strong_production",
-      "receiving_threat",
-      "move_te",
-      "elite_efficiency_tier",
-      "injury_history"
-    ],
-    "context_flags": [
-      "pending_cfbd_verification",
-      "no_combine_athleticism_data",
-      "blocking_weakness",
-      "injury_history_2025"
-    ],
-    "evidence_summary": "Two seasons at Ole Miss: Year 1 YPTPA 0.60 (90th pctile among 145 TE prospects since 2017), Year 2 YPTPA 1.03 (81st pctile) \u2014 year 2 figure is strong for the position (named comparisons unverified). Year 2: 39 catches for 635 yards and 5 TDs (16.3 YPC); 2025 was an injury-affected season. MTF/Rec 0.26 (92nd pctile), YAC/Rec 8.4 (94th pctile), career YPRR 1.80 (74th pctile). Aligned all over the formation with big-play ability. Skipped combine drills (no athleticism profile). Blocking is a notable weakness.",
-    "context_source": "manual_seed_2026; notes_2026-04-22 (TIBER review batch)",
-    "exceptional_metrics": [
-      {
-        "metric": "yac_per_reception",
-        "value": 8.4,
-        "context": "94th percentile among 145 TE prospects since 2017. Comparable to Brock Bowers (9.30) and Mark Andrews (9.80) tier in YAC production.",
-        "percentile_tier": "elite",
-        "alpha_bonus_eligible": true,
-        "source": "notes_2026-04-22"
-      },
-      {
-        "metric": "mtf_per_reception",
-        "value": 0.26,
-        "context": "92nd percentile among 145 TE prospects since 2017. Matches Kenyon Sadiq career MTF/Rec (0.246) \u2014 elite open-field elusiveness tier.",
-        "percentile_tier": "elite",
-        "alpha_bonus_eligible": true,
-        "source": "notes_2026-04-22"
-      },
-      {
-        "metric": "year2_yptpa",
-        "value": 1.03,
-        "context": "81st percentile among 145 TE prospects since 2017. Exceeds Sadiq career YPTPA (0.67); on par with Pitts (1.07) and Warren (1.06) R1 peer group.",
-        "percentile_tier": "strong",
-        "alpha_bonus_eligible": false,
-        "source": "notes_2026-04-22"
-      }
-    ],
     "dob": "2003-09-21",
+    "dob_seeded": null,
     "breakout_strength": 0.6,
     "breakout_confidence": 0.8,
-    "seasons_available": 2,
-    "advanced_receiving_stats": {
-      "source": "notes_2026-04-22 (TIBER review batch; CFBD verification pending)",
-      "year1_yptpa": 0.6,
-      "year1_yptpa_percentile_145te_since2017": 90,
-      "year2_yptpa": 1.03,
-      "year2_yptpa_percentile_145te_since2017": 81,
-      "career_yprr": 1.8,
-      "career_yprr_percentile_145te_since2017": 74,
-      "mtf_per_reception": 0.26,
-      "mtf_per_reception_percentile_145te_since2017": 92,
-      "yac_per_reception": 8.4,
-      "yac_per_reception_percentile_145te_since2017": 94
-    },
-    "career_yards_per_route_run": 1.8
+    "seasons_available": 1,
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null,
+    "evidence_tags": [],
+    "context_flags": [],
+    "evidence_summary": null,
+    "context_source": "compute_breakout_age.py; research notes removed 2026-12-15 because they may draw on Fantasy Points-linked sources (they cite values from the removed research batch; Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production"
   },
   {
     "player_id": "wr-cameron-dorner",
