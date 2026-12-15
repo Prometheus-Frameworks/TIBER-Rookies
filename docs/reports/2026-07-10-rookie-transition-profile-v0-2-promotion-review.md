@@ -5,6 +5,8 @@
 **Reviews the artifact implemented in:** [#267](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/267) /
 PR [#268](https://github.com/Prometheus-Frameworks/TIBER-Rookies/pull/268) (squash-merged to `main`)
 
+> **Update 2026-12-15:** the promoted 2026 transition profile was regenerated after Fantasy Points-linked sources were removed from the 2026 inputs ([#317](https://github.com/Prometheus-Frameworks/TIBER-Rookies/issues/317)). The hashes locked below describe the artifact as reviewed here, not the current file. See [`2026-12-15-rookie-alpha-2026-regrade.md`](2026-12-15-rookie-alpha-2026-regrade.md).
+
 ## Review source lock
 
 - **Source commit on `main`:** `0bf363aab85b5e7489e6c55a0e87e680f7060750`

@@ -117,7 +117,7 @@ Per-row shape — every non-identity field is a `{value, provenance}` pair, neve
     "value": { "athletic_score_0_100": 82.8, "athletic_source": "RAS_SPORQ_BLEND" },
     "provenance": {
       "source_type": "measured_combine",
-      "source_name": "RAS/SPORQ blend per compute_rookie_alpha.py",
+      "source_name": "RAS per scripts/compute_rookie_alpha.py",
       "source_url": null,
       "confidence": 0.85,
       "confidence_band": "HIGH",

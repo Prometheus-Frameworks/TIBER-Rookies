@@ -145,7 +145,7 @@ and any `evidence_summary`-style free text.
   honest "as of this run" timestamp, not a claim about when the underlying fact was individually
   re-verified. A future version should add real per-source timestamps if the upstream files gain them.
 - **`NEUTRAL_DEFAULT` athletic rows are `unavailable`, not `measured_combine`.** Rookie Alpha
-  assigns a fixed `50.0` placeholder score internally when no usable RAS/SPORQ data exists, purely
+  assigns a fixed `50.0` placeholder score internally when no usable RAS data exists, purely
   for its own scoring math. Copying that placeholder into this artifact as if it were a measurement
   would misrepresent absence of evidence as evidence, so it is intentionally treated as
   `unavailable` here instead.

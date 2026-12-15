@@ -405,9 +405,11 @@ class PromotedArtifactMatchesReviewedSnapshotTests(unittest.TestCase):
 
     PROMOTED_DIR = Path("exports/promoted/rookie-transition-profile")
 
-    # From docs/reports/2026-07-10-rookie-transition-profile-v0-2-promotion-review.md
-    REVIEWED_JSON_SHA256 = "c95b941c7855612daccfc2226fc51e0e34dbb2ebe8a2487596675d2522a22f37"
-    REVIEWED_CSV_SHA256 = "3005bcd6ad4ffc87a312c6926e20c5e3658747012855aa9d8ccfa33d898545e6"
+    # First pinned from docs/reports/2026-07-10-rookie-transition-profile-v0-2-promotion-review.md;
+    # re-pinned to the 2026 regrade without Fantasy Points-linked inputs, recorded in
+    # docs/reports/2026-12-15-rookie-alpha-2026-regrade.md (Rookies #317).
+    REVIEWED_JSON_SHA256 = "61eced7a3eb321e33d97a056323e70475c0dd77502ea35473cfae37c6e8c121b"
+    REVIEWED_CSV_SHA256 = "a705b5689829ee941120a6e59a793fee7ed91a774e462859f21ea532ad2f73d0"
 
     def test_promoted_json_matches_reviewed_snapshot_hash(self) -> None:
         actual = sha256_file(self.PROMOTED_DIR / "2026_rookie_transition_profile_v0.json")

@@ -11,7 +11,7 @@
     },
     "notes": "v0 emits talent_comp by default; market_comp support is scaffolded and optional."
   },
-  "generated_at": "2026-07-08T21:35:14+00:00",
+  "generated_at": "2026-12-15T20:59:13+00:00",
   "season": 2026,
   "source_files_used": [
     "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
@@ -28,7 +28,7 @@
       "rookie_wr_with_comps": 14,
       "max_top1_count": 6,
       "unique_top1_count": 4,
-      "unique_comp_pool_count": 9,
+      "unique_comp_pool_count": 10,
       "all_comps_count": 70,
       "all_comps_with_3plus_features_count": 0,
       "top1_comps_count": 14,
@@ -1704,72 +1704,12 @@
       "comp_mode": "talent_comp",
       "comps": [
         {
-          "historical_player_id": "wr-treylon-burks-2022",
-          "player_name": "Treylon Burks",
-          "draft_year": 2022,
-          "position": "WR",
-          "similarity_score": 96.5498,
-          "distance": 0.034502,
-          "feature_snapshot": {
-            "ras_0_100": 57.8,
-            "production_0_100": 73.3,
-            "draft_capital_proxy_0_100": 85.0,
-            "size_context_0_100": 58.89,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": 59.48,
-            "receptions": 66,
-            "receiving_yards": 1104,
-            "receiving_tds": 11
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "flex_peak",
-            "best_season_fantasy_ppg": 8.6,
-            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
-            "years_1_to_3_summary": "2022-2024 PPR/G: 8.6, 3.6, 1.5; receiving line: 33/444/1, 16/221/0, 4/34/0."
-          }
-        },
-        {
-          "historical_player_id": "wr-michael-pittman-2020",
-          "player_name": "Michael Pittman Jr.",
-          "draft_year": 2020,
-          "position": "WR",
-          "similarity_score": 96.4978,
-          "distance": 0.035022,
-          "feature_snapshot": {
-            "ras_0_100": 59.8,
-            "production_0_100": 65.0,
-            "draft_capital_proxy_0_100": 80.0,
-            "size_context_0_100": 74.2,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": null,
-            "receptions": 101,
-            "receiving_yards": 1275,
-            "receiving_tds": 11
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "wr3_peak",
-            "best_season_fantasy_ppg": 13.7,
-            "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
-            "years_1_to_3_summary": "2020-2022 PPR/G: 7.4, 13.7, 12.7; stat lines: 40/503/1, 88/1082/6, 99/925/4."
-          }
-        },
-        {
           "historical_player_id": "wr-calvin-ridley-2018",
           "player_name": "Calvin Ridley",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 94.6717,
-          "distance": 0.053283,
+          "similarity_score": 95.9399,
+          "distance": 0.040601,
           "feature_snapshot": {
             "ras_0_100": 51.4,
             "production_0_100": 63.0,
@@ -1794,12 +1734,42 @@
           }
         },
         {
+          "historical_player_id": "wr-treylon-burks-2022",
+          "player_name": "Treylon Burks",
+          "draft_year": 2022,
+          "position": "WR",
+          "similarity_score": 95.0407,
+          "distance": 0.049593,
+          "feature_snapshot": {
+            "ras_0_100": 57.8,
+            "production_0_100": 73.3,
+            "draft_capital_proxy_0_100": 85.0,
+            "size_context_0_100": 58.89,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": 59.48,
+            "receptions": 66,
+            "receiving_yards": 1104,
+            "receiving_tds": 11
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "flex_peak",
+            "best_season_fantasy_ppg": 8.6,
+            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
+            "years_1_to_3_summary": "2022-2024 PPR/G: 8.6, 3.6, 1.5; receiving line: 33/444/1, 16/221/0, 4/34/0."
+          }
+        },
+        {
           "historical_player_id": "wr-marquise-brown-2019",
           "player_name": "Marquise Brown",
           "draft_year": 2019,
           "position": "WR",
-          "similarity_score": 93.8975,
-          "distance": 0.061025,
+          "similarity_score": 94.4233,
+          "distance": 0.055767,
           "feature_snapshot": {
             "ras_0_100": 52.9,
             "production_0_100": 76.5,
@@ -1824,12 +1794,42 @@
           }
         },
         {
+          "historical_player_id": "wr-michael-pittman-2020",
+          "player_name": "Michael Pittman Jr.",
+          "draft_year": 2020,
+          "position": "WR",
+          "similarity_score": 94.2866,
+          "distance": 0.057134,
+          "feature_snapshot": {
+            "ras_0_100": 59.8,
+            "production_0_100": 65.0,
+            "draft_capital_proxy_0_100": 80.0,
+            "size_context_0_100": 74.2,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": null,
+            "receptions": 101,
+            "receiving_yards": 1275,
+            "receiving_tds": 11
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "wr3_peak",
+            "best_season_fantasy_ppg": 13.7,
+            "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
+            "years_1_to_3_summary": "2020-2022 PPR/G: 7.4, 13.7, 12.7; stat lines: 40/503/1, 88/1082/6, 99/925/4."
+          }
+        },
+        {
           "historical_player_id": "wr-christian-kirk-2018",
           "player_name": "Christian Kirk",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 93.5787,
-          "distance": 0.064213,
+          "similarity_score": 91.5609,
+          "distance": 0.084391,
           "feature_snapshot": {
             "ras_0_100": 62.3,
             "production_0_100": 61.7,
@@ -2031,8 +2031,8 @@
           "player_name": "Calvin Ridley",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 92.3117,
-          "distance": 0.076883,
+          "similarity_score": 92.3909,
+          "distance": 0.076091,
           "feature_snapshot": {
             "ras_0_100": 51.4,
             "production_0_100": 63.0,
@@ -2061,8 +2061,8 @@
           "player_name": "Laviska Shenault Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 88.7881,
-          "distance": 0.112119,
+          "similarity_score": 89.0139,
+          "distance": 0.109861,
           "feature_snapshot": {
             "ras_0_100": 63.2,
             "production_0_100": 54.9,
@@ -2091,8 +2091,8 @@
           "player_name": "Christian Kirk",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 87.7954,
-          "distance": 0.122046,
+          "similarity_score": 87.9904,
+          "distance": 0.120096,
           "feature_snapshot": {
             "ras_0_100": 62.3,
             "production_0_100": 61.7,
@@ -2121,8 +2121,8 @@
           "player_name": "Michael Pittman Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 87.7675,
-          "distance": 0.122325,
+          "similarity_score": 87.9287,
+          "distance": 0.120713,
           "feature_snapshot": {
             "ras_0_100": 59.8,
             "production_0_100": 65.0,
@@ -2151,8 +2151,8 @@
           "player_name": "Treylon Burks",
           "draft_year": 2022,
           "position": "WR",
-          "similarity_score": 83.8076,
-          "distance": 0.161924,
+          "similarity_score": 83.909,
+          "distance": 0.16091,
           "feature_snapshot": {
             "ras_0_100": 57.8,
             "production_0_100": 73.3,
@@ -2673,42 +2673,12 @@
       "comp_mode": "talent_comp",
       "comps": [
         {
-          "historical_player_id": "wr-treylon-burks-2022",
-          "player_name": "Treylon Burks",
-          "draft_year": 2022,
-          "position": "WR",
-          "similarity_score": 97.6802,
-          "distance": 0.023198,
-          "feature_snapshot": {
-            "ras_0_100": 57.8,
-            "production_0_100": 73.3,
-            "draft_capital_proxy_0_100": 85.0,
-            "size_context_0_100": 58.89,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": 59.48,
-            "receptions": 66,
-            "receiving_yards": 1104,
-            "receiving_tds": 11
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "flex_peak",
-            "best_season_fantasy_ppg": 8.6,
-            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
-            "years_1_to_3_summary": "2022-2024 PPR/G: 8.6, 3.6, 1.5; receiving line: 33/444/1, 16/221/0, 4/34/0."
-          }
-        },
-        {
           "historical_player_id": "wr-marquise-brown-2019",
           "player_name": "Marquise Brown",
           "draft_year": 2019,
           "position": "WR",
-          "similarity_score": 97.6594,
-          "distance": 0.023406,
+          "similarity_score": 95.9653,
+          "distance": 0.040347,
           "feature_snapshot": {
             "ras_0_100": 52.9,
             "production_0_100": 76.5,
@@ -2733,12 +2703,72 @@
           }
         },
         {
+          "historical_player_id": "wr-treylon-burks-2022",
+          "player_name": "Treylon Burks",
+          "draft_year": 2022,
+          "position": "WR",
+          "similarity_score": 94.3271,
+          "distance": 0.056729,
+          "feature_snapshot": {
+            "ras_0_100": 57.8,
+            "production_0_100": 73.3,
+            "draft_capital_proxy_0_100": 85.0,
+            "size_context_0_100": 58.89,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": 59.48,
+            "receptions": 66,
+            "receiving_yards": 1104,
+            "receiving_tds": 11
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "flex_peak",
+            "best_season_fantasy_ppg": 8.6,
+            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
+            "years_1_to_3_summary": "2022-2024 PPR/G: 8.6, 3.6, 1.5; receiving line: 33/444/1, 16/221/0, 4/34/0."
+          }
+        },
+        {
+          "historical_player_id": "wr-tee-higgins-2020",
+          "player_name": "Tee Higgins",
+          "draft_year": 2020,
+          "position": "WR",
+          "similarity_score": 89.6644,
+          "distance": 0.103356,
+          "feature_snapshot": {
+            "ras_0_100": 41.6,
+            "production_0_100": 82.0,
+            "draft_capital_proxy_0_100": 65.0,
+            "size_context_0_100": 50.0,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": 62.88,
+            "receptions": 59,
+            "receiving_yards": 1167,
+            "receiving_tds": 13
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "wr1_peak",
+            "best_season_fantasy_ppg": 18.5,
+            "top_finish_band": "WR1 (18.0+ PPR/G peak)",
+            "years_1_to_3_summary": "2020-2022 PPR/G: 12.2, 15.7, 13.8; receiving line: 67/908/6, 74/1091/6, 74/1029/7."
+          }
+        },
+        {
           "historical_player_id": "wr-michael-pittman-2020",
           "player_name": "Michael Pittman Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 91.7067,
-          "distance": 0.082933,
+          "similarity_score": 88.2919,
+          "distance": 0.117081,
           "feature_snapshot": {
             "ras_0_100": 59.8,
             "production_0_100": 65.0,
@@ -2767,8 +2797,8 @@
           "player_name": "Jerry Jeudy",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 90.1271,
-          "distance": 0.098729,
+          "similarity_score": 87.8027,
+          "distance": 0.121973,
           "feature_snapshot": {
             "ras_0_100": 67.8,
             "production_0_100": 68.4,
@@ -2791,36 +2821,6 @@
             "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
             "years_1_to_3_summary": "2020-2022 PPR/G: 9.8, 8.5, 13.6; receiving line: 52/856/3, 38/467/0, 67/972/6."
           }
-        },
-        {
-          "historical_player_id": "wr-calvin-ridley-2018",
-          "player_name": "Calvin Ridley",
-          "draft_year": 2018,
-          "position": "WR",
-          "similarity_score": 90.0966,
-          "distance": 0.099034,
-          "feature_snapshot": {
-            "ras_0_100": 51.4,
-            "production_0_100": 63.0,
-            "draft_capital_proxy_0_100": 75.0,
-            "size_context_0_100": 49.1,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": null,
-            "receptions": 63,
-            "receiving_yards": 967,
-            "receiving_tds": 5
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "wr2_peak",
-            "best_season_fantasy_ppg": 16.5,
-            "top_finish_band": "WR2 (15.0-17.9 PPR/G peak)",
-            "years_1_to_3_summary": "2018-2020 PPR/G: 12.9, 16.5, 15.0; receiving line: 64/821/10, 63/866/7, 90/1374/9."
-          }
         }
       ]
     },
@@ -2835,8 +2835,8 @@
           "player_name": "Calvin Ridley",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 86.3982,
-          "distance": 0.136018,
+          "similarity_score": 86.4782,
+          "distance": 0.135218,
           "feature_snapshot": {
             "ras_0_100": 51.4,
             "production_0_100": 63.0,
@@ -2865,8 +2865,8 @@
           "player_name": "Laviska Shenault Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 85.1377,
-          "distance": 0.148623,
+          "similarity_score": 85.3433,
+          "distance": 0.146567,
           "feature_snapshot": {
             "ras_0_100": 63.2,
             "production_0_100": 54.9,
@@ -2895,8 +2895,8 @@
           "player_name": "Christian Kirk",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 82.8189,
-          "distance": 0.171811,
+          "similarity_score": 82.9876,
+          "distance": 0.170124,
           "feature_snapshot": {
             "ras_0_100": 62.3,
             "production_0_100": 61.7,
@@ -2925,8 +2925,8 @@
           "player_name": "Michael Pittman Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 82.2557,
-          "distance": 0.177443,
+          "similarity_score": 82.3955,
+          "distance": 0.176045,
           "feature_snapshot": {
             "ras_0_100": 59.8,
             "production_0_100": 65.0,
@@ -2955,8 +2955,8 @@
           "player_name": "Deebo Samuel",
           "draft_year": 2019,
           "position": "WR",
-          "similarity_score": 78.7407,
-          "distance": 0.212593,
+          "similarity_score": 78.9144,
+          "distance": 0.210856,
           "feature_snapshot": {
             "ras_0_100": 67.1,
             "production_0_100": 65.0,
@@ -2993,8 +2993,8 @@
           "player_name": "Calvin Ridley",
           "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 94.5869,
-          "distance": 0.054131,
+          "similarity_score": 96.7013,
+          "distance": 0.032987,
           "feature_snapshot": {
             "ras_0_100": 51.4,
             "production_0_100": 63.0,
@@ -3019,72 +3019,12 @@
           }
         },
         {
-          "historical_player_id": "wr-laviska-shenault-2020",
-          "player_name": "Laviska Shenault Jr.",
-          "draft_year": 2020,
-          "position": "WR",
-          "similarity_score": 91.9914,
-          "distance": 0.080086,
-          "feature_snapshot": {
-            "ras_0_100": 63.2,
-            "production_0_100": 54.9,
-            "draft_capital_proxy_0_100": 80.0,
-            "size_context_0_100": 63.3,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": null,
-            "receptions": 56,
-            "receiving_yards": 764,
-            "receiving_tds": 4
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "flex_peak",
-            "best_season_fantasy_ppg": 11.2,
-            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
-            "years_1_to_3_summary": "2020-2022 PPR/G: 11.2, 7.3, 4.6; stat lines: 58/600/5 + 18/91/0 rush, 63/619/0 + 18/41/0 rush, 27/272/1 + 7/42/0 rush."
-          }
-        },
-        {
-          "historical_player_id": "wr-christian-kirk-2018",
-          "player_name": "Christian Kirk",
-          "draft_year": 2018,
-          "position": "WR",
-          "similarity_score": 91.3774,
-          "distance": 0.086226,
-          "feature_snapshot": {
-            "ras_0_100": 62.3,
-            "production_0_100": 61.7,
-            "draft_capital_proxy_0_100": 65.0,
-            "size_context_0_100": 45.3,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": null,
-            "receptions": 71,
-            "receiving_yards": 919,
-            "receiving_tds": 10
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "wr3_peak",
-            "best_season_fantasy_ppg": 14.2,
-            "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
-            "years_1_to_3_summary": "2018-2020 PPR/G: 9.6, 10.5, 12.1; receiving line: 43/590/3, 68/709/3, 48/621/6."
-          }
-        },
-        {
           "historical_player_id": "wr-michael-pittman-2020",
           "player_name": "Michael Pittman Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 91.1796,
-          "distance": 0.088204,
+          "similarity_score": 92.6938,
+          "distance": 0.073062,
           "feature_snapshot": {
             "ras_0_100": 59.8,
             "production_0_100": 65.0,
@@ -3109,22 +3049,82 @@
           }
         },
         {
-          "historical_player_id": "wr-deebo-samuel-2019",
-          "player_name": "Deebo Samuel",
-          "draft_year": 2019,
+          "historical_player_id": "wr-christian-kirk-2018",
+          "player_name": "Christian Kirk",
+          "draft_year": 2018,
           "position": "WR",
-          "similarity_score": 87.2628,
-          "distance": 0.127372,
+          "similarity_score": 92.265,
+          "distance": 0.07735,
           "feature_snapshot": {
-            "ras_0_100": 67.1,
-            "production_0_100": 65.0,
-            "draft_capital_proxy_0_100": 70.0,
-            "size_context_0_100": 50.7,
+            "ras_0_100": 62.3,
+            "production_0_100": 61.7,
+            "draft_capital_proxy_0_100": 65.0,
+            "size_context_0_100": 45.3,
             "normalization_scope": "historical-wr-cfbd-season-pop-v1",
             "opt_out_season_flag": false,
             "production_0_100_legacy": null,
-            "receptions": 62,
-            "receiving_yards": 882,
+            "receptions": 71,
+            "receiving_yards": 919,
+            "receiving_tds": 10
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "wr3_peak",
+            "best_season_fantasy_ppg": 14.2,
+            "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
+            "years_1_to_3_summary": "2018-2020 PPR/G: 9.6, 10.5, 12.1; receiving line: 43/590/3, 68/709/3, 48/621/6."
+          }
+        },
+        {
+          "historical_player_id": "wr-laviska-shenault-2020",
+          "player_name": "Laviska Shenault Jr.",
+          "draft_year": 2020,
+          "position": "WR",
+          "similarity_score": 91.6324,
+          "distance": 0.083676,
+          "feature_snapshot": {
+            "ras_0_100": 63.2,
+            "production_0_100": 54.9,
+            "draft_capital_proxy_0_100": 80.0,
+            "size_context_0_100": 63.3,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": null,
+            "receptions": 56,
+            "receiving_yards": 764,
+            "receiving_tds": 4
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "flex_peak",
+            "best_season_fantasy_ppg": 11.2,
+            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
+            "years_1_to_3_summary": "2020-2022 PPR/G: 11.2, 7.3, 4.6; stat lines: 58/600/5 + 18/91/0 rush, 63/619/0 + 18/41/0 rush, 27/272/1 + 7/42/0 rush."
+          }
+        },
+        {
+          "historical_player_id": "wr-treylon-burks-2022",
+          "player_name": "Treylon Burks",
+          "draft_year": 2022,
+          "position": "WR",
+          "similarity_score": 88.6376,
+          "distance": 0.113624,
+          "feature_snapshot": {
+            "ras_0_100": 57.8,
+            "production_0_100": 73.3,
+            "draft_capital_proxy_0_100": 85.0,
+            "size_context_0_100": 58.89,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": 59.48,
+            "receptions": 66,
+            "receiving_yards": 1104,
             "receiving_tds": 11
           },
           "effective_features_used": [
@@ -3132,10 +3132,10 @@
             "production_0_100"
           ],
           "outcome_snapshot": {
-            "career_outcome_label": "wr2_peak",
-            "best_season_fantasy_ppg": 15.8,
-            "top_finish_band": "WR2 (15.0-17.9 PPR/G peak)",
-            "years_1_to_3_summary": "2019-2021 PPR/G: 10.3, 11.2, 15.8; receiving line: 57/802/3, 33/391/1, 77/1405/6."
+            "career_outcome_label": "flex_peak",
+            "best_season_fantasy_ppg": 8.6,
+            "top_finish_band": "Flex/Depth (8.0-11.9 PPR/G peak)",
+            "years_1_to_3_summary": "2022-2024 PPR/G: 8.6, 3.6, 1.5; receiving line: 33/444/1, 16/221/0, 4/34/0."
           }
         }
       ]
@@ -3305,42 +3305,12 @@
       "comp_mode": "talent_comp",
       "comps": [
         {
-          "historical_player_id": "wr-calvin-ridley-2018",
-          "player_name": "Calvin Ridley",
-          "draft_year": 2018,
-          "position": "WR",
-          "similarity_score": 95.4307,
-          "distance": 0.045693,
-          "feature_snapshot": {
-            "ras_0_100": 51.4,
-            "production_0_100": 63.0,
-            "draft_capital_proxy_0_100": 75.0,
-            "size_context_0_100": 49.1,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": null,
-            "receptions": 63,
-            "receiving_yards": 967,
-            "receiving_tds": 5
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "wr2_peak",
-            "best_season_fantasy_ppg": 16.5,
-            "top_finish_band": "WR2 (15.0-17.9 PPR/G peak)",
-            "years_1_to_3_summary": "2018-2020 PPR/G: 12.9, 16.5, 15.0; receiving line: 64/821/10, 63/866/7, 90/1374/9."
-          }
-        },
-        {
           "historical_player_id": "wr-marquise-brown-2019",
           "player_name": "Marquise Brown",
           "draft_year": 2019,
           "position": "WR",
-          "similarity_score": 94.9328,
-          "distance": 0.050672,
+          "similarity_score": 98.2748,
+          "distance": 0.017252,
           "feature_snapshot": {
             "ras_0_100": 52.9,
             "production_0_100": 76.5,
@@ -3369,8 +3339,8 @@
           "player_name": "Treylon Burks",
           "draft_year": 2022,
           "position": "WR",
-          "similarity_score": 94.8201,
-          "distance": 0.051799,
+          "similarity_score": 95.5132,
+          "distance": 0.044868,
           "feature_snapshot": {
             "ras_0_100": 57.8,
             "production_0_100": 73.3,
@@ -3395,12 +3365,72 @@
           }
         },
         {
+          "historical_player_id": "wr-calvin-ridley-2018",
+          "player_name": "Calvin Ridley",
+          "draft_year": 2018,
+          "position": "WR",
+          "similarity_score": 91.8958,
+          "distance": 0.081042,
+          "feature_snapshot": {
+            "ras_0_100": 51.4,
+            "production_0_100": 63.0,
+            "draft_capital_proxy_0_100": 75.0,
+            "size_context_0_100": 49.1,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": null,
+            "receptions": 63,
+            "receiving_yards": 967,
+            "receiving_tds": 5
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "wr2_peak",
+            "best_season_fantasy_ppg": 16.5,
+            "top_finish_band": "WR2 (15.0-17.9 PPR/G peak)",
+            "years_1_to_3_summary": "2018-2020 PPR/G: 12.9, 16.5, 15.0; receiving line: 64/821/10, 63/866/7, 90/1374/9."
+          }
+        },
+        {
+          "historical_player_id": "wr-tee-higgins-2020",
+          "player_name": "Tee Higgins",
+          "draft_year": 2020,
+          "position": "WR",
+          "similarity_score": 91.1658,
+          "distance": 0.088342,
+          "feature_snapshot": {
+            "ras_0_100": 41.6,
+            "production_0_100": 82.0,
+            "draft_capital_proxy_0_100": 65.0,
+            "size_context_0_100": 50.0,
+            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
+            "opt_out_season_flag": false,
+            "production_0_100_legacy": 62.88,
+            "receptions": 59,
+            "receiving_yards": 1167,
+            "receiving_tds": 13
+          },
+          "effective_features_used": [
+            "ras_0_100",
+            "production_0_100"
+          ],
+          "outcome_snapshot": {
+            "career_outcome_label": "wr1_peak",
+            "best_season_fantasy_ppg": 18.5,
+            "top_finish_band": "WR1 (18.0+ PPR/G peak)",
+            "years_1_to_3_summary": "2020-2022 PPR/G: 12.2, 15.7, 13.8; receiving line: 67/908/6, 74/1091/6, 74/1029/7."
+          }
+        },
+        {
           "historical_player_id": "wr-michael-pittman-2020",
           "player_name": "Michael Pittman Jr.",
           "draft_year": 2020,
           "position": "WR",
-          "similarity_score": 93.3757,
-          "distance": 0.066243,
+          "similarity_score": 91.1297,
+          "distance": 0.088703,
           "feature_snapshot": {
             "ras_0_100": 59.8,
             "production_0_100": 65.0,
@@ -3422,36 +3452,6 @@
             "best_season_fantasy_ppg": 13.7,
             "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
             "years_1_to_3_summary": "2020-2022 PPR/G: 7.4, 13.7, 12.7; stat lines: 40/503/1, 88/1082/6, 99/925/4."
-          }
-        },
-        {
-          "historical_player_id": "wr-christian-kirk-2018",
-          "player_name": "Christian Kirk",
-          "draft_year": 2018,
-          "position": "WR",
-          "similarity_score": 90.6317,
-          "distance": 0.093683,
-          "feature_snapshot": {
-            "ras_0_100": 62.3,
-            "production_0_100": 61.7,
-            "draft_capital_proxy_0_100": 65.0,
-            "size_context_0_100": 45.3,
-            "normalization_scope": "historical-wr-cfbd-season-pop-v1",
-            "opt_out_season_flag": false,
-            "production_0_100_legacy": null,
-            "receptions": 71,
-            "receiving_yards": 919,
-            "receiving_tds": 10
-          },
-          "effective_features_used": [
-            "ras_0_100",
-            "production_0_100"
-          ],
-          "outcome_snapshot": {
-            "career_outcome_label": "wr3_peak",
-            "best_season_fantasy_ppg": 14.2,
-            "top_finish_band": "WR3 (12.0-14.9 PPR/G peak)",
-            "years_1_to_3_summary": "2018-2020 PPR/G: 9.6, 10.5, 12.1; receiving line: 43/590/3, 68/709/3, 48/621/6."
           }
         }
       ]
