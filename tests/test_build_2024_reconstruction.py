@@ -12,6 +12,13 @@ spec = importlib.util.spec_from_file_location('reconstruction', ROOT / 'scripts/
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 
+REMOVED_TSV = 'data/historical/sporq_raw_wr.tsv'
+# October 11, 2026 receipt values (validation_v0.json), kept to prove the rebind's scope.
+OCTOBER_LEDGER_METADATA_BINDING_SHA256 = '3e104c1b7e2a58f8ec83fa507dfb859a7dbdefa4d04e30db33b651003d155e9c'
+OCTOBER_ALPHA_SCRIPT_SHA256 = 'a7d33fc19212955912635fcfaea3ab5380350dcddf36e5af17007491e11737f6'
+OCTOBER_REMOVED_TSV_SHA256 = '5a5ea28442a0998fd8e7e014cf1b313cf98bf4f428a2bd3efc9094ca18df9a1f'
+RESTRICTED_LEGACY_ALPHA_IDS = ('rb-trey-benson', 'rb-marshawn-lloyd', 'rb-blake-corum')
+
 
 class ReconstructionAdmissionTests(unittest.TestCase):
     @classmethod
@@ -512,7 +519,89 @@ class ReconstructionAdmissionTests(unittest.TestCase):
         mhj = artifacts['predraft_cards/2024_wr_marvin_harrison_jr_predraft_v0.json']
         self.assertNotIn('actual_overall_pick', mhj)
         self.assertNotIn('draft_team', mhj)
-        self.assertIsNone(mhj['athletic_testing']['sporq_0_100'])
+        testing = mhj['athletic_testing']
+        self.assertEqual(testing['status'], 'unavailable')
+        self.assertIsNone(testing['ras_0_100'])
+        self.assertNotIn('sporq_0_100', testing)
+        self.assertNotIn('source_ref', testing)
+
+    def test_ledger_metadata_rebind_changes_only_repository_bindings(self):
+        # The October 11 metadata digest still reproduces once the October bindings
+        # are restored, so the December rebind touched nothing else in the metadata.
+        facts = copy.deepcopy(self.facts)
+        facts['repo_file_bindings'] = {
+            **facts['repo_file_bindings'],
+            'scripts/compute_rookie_alpha.py': OCTOBER_ALPHA_SCRIPT_SHA256,
+            REMOVED_TSV: OCTOBER_REMOVED_TSV_SHA256,
+        }
+        digest = hashlib.sha256(json.dumps(
+            {key: facts[key] for key in module.LEDGER_METADATA_FIELDS},
+            sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+        self.assertEqual(digest, OCTOBER_LEDGER_METADATA_BINDING_SHA256)
+        self.assertNotEqual(digest, module.LEDGER_METADATA_BINDING_SHA256)
+
+    def test_removed_input_is_not_bound_or_required(self):
+        self.assertNotIn(REMOVED_TSV, module.REPO_FILE_BINDING_PATHS)
+        self.assertNotIn(REMOVED_TSV, self.facts['repo_file_bindings'])
+        self.assertFalse((ROOT / REMOVED_TSV).exists())
+        artifacts = module.build(self.facts)
+        self.assertEqual(len(artifacts), 6)
+
+    def test_rebinding_removed_input_is_rejected(self):
+        facts = copy.deepcopy(self.facts)
+        facts['repo_file_bindings'][REMOVED_TSV] = OCTOBER_REMOVED_TSV_SHA256
+        with self.assertRaisesRegex(ValueError, 'Invalid repository binding set'):
+            module.validate_facts(facts)
+
+    def test_remaining_bound_inputs_still_reject_tampering(self):
+        for relative in sorted(self.facts['repo_file_bindings']):
+            with self.subTest(path=relative):
+                with tempfile.TemporaryDirectory() as directory:
+                    root = Path(directory)
+                    for bound in self.facts['repo_file_bindings']:
+                        target = root / bound
+                        target.parent.mkdir(parents=True, exist_ok=True)
+                        shutil.copyfile(ROOT / bound, target)
+                    with (root / relative).open('a') as handle:
+                        handle.write(' ')
+                    with self.assertRaisesRegex(ValueError, 'Pinned repository input changed: ' + relative):
+                        module.validate_facts(self.facts, root=root)
+
+    def test_generated_artifacts_carry_no_restricted_athletic_input(self):
+        for name, artifact in module.build(self.facts).items():
+            text = artifact if isinstance(artifact, str) else json.dumps(artifact)
+            with self.subTest(artifact=name):
+                self.assertNotIn('sporq', text.lower())
+                self.assertNotIn(REMOVED_TSV, text)
+        for name in module.build(self.facts):
+            with self.subTest(checked_in=name):
+                text = (ROOT / 'data/historical/reconstruction_2024' / name).read_text()
+                self.assertNotIn('sporq', text.lower())
+
+    def test_restricted_legacy_alpha_scores_are_withheld_by_id(self):
+        coverage = module.build(self.facts)['coverage_matrix_v0.json']
+        rows = {row['player_id']: row for row in coverage['players']}
+        for pid in RESTRICTED_LEGACY_ALPHA_IDS:
+            with self.subTest(player_id=pid):
+                row = rows[pid]
+                self.assertTrue(row['legacy_alpha_row_present'])
+                self.assertIsNone(row['legacy_alpha_score'])
+                self.assertEqual(row['legacy_alpha_qualification'], 'withheld_restricted_athletic_input')
+                self.assertEqual(row['legacy_alpha_withheld_reason'], module.LEGACY_ALPHA_WITHHELD_REASON)
+        preserved = [row for pid, row in rows.items()
+                     if row['legacy_alpha_row_present'] and pid not in RESTRICTED_LEGACY_ALPHA_IDS]
+        self.assertEqual(len(preserved), 12)
+        for row in preserved:
+            with self.subTest(player_id=row['player_id']):
+                self.assertIsInstance(row['legacy_alpha_score'], float)
+                self.assertEqual(row['legacy_alpha_qualification'], 'unqualified_existing_output_preserved')
+                self.assertIsNone(row['legacy_alpha_withheld_reason'])
+
+    def test_mhj_testing_is_plain_unavailable_in_matrix(self):
+        coverage = module.build(self.facts)['coverage_matrix_v0.json']
+        mhj = next(row for row in coverage['players'] if row['player_id'] == module.MHJ)
+        self.assertEqual(mhj['testing_status'], 'not_qualified_in_this_pass')
+        self.assertFalse(any('dnq' in blocker.lower() for blocker in mhj['pre_draft_grade']['blockers']))
 
 
 if __name__ == '__main__':

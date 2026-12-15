@@ -116,10 +116,9 @@
       "injury_adjusted"
     ],
     "context_flags": [
-      "injury_adjusted_2024_playoffs",
-      "sporq_preliminary"
+      "injury_adjusted_2024_playoffs"
     ],
-    "evidence_summary": "BOA 19, youngest RB in 2026 class (early declare). Career 0.335 MTF/touch (P4, min 425 carries since 2014): among the most elusive P4 backs by MTF/touch in the available sample (all-time rank unverified) \u2014 round 1-3 comp group. Career 4.35 YAC/carry (94th pctile, elite YAC/carry in the available sample (all-time rank unverified)). Third-party athletic testing (forty time, speed score, SPORQ, bench) was not incorporated into the model score. Best season YPRR 1.83 (94th pctile RB), career YPRR 1.60 (84th pctile). QBR when targeted: 126.9. PBE 98.3% (elite pass protector, 3.17% pressure rate). Career fumble rate 0.23%. TD rate 10.43% + MTF > 33.3%: comp group (P4 since 2015) = Javonte Williams, Dameon Pierce, Miyan Williams, Blake Corum. PFF Offense Grade 89.9 (PFF metric). Notre Dame SOS +5.35 (above avg SEC). 2024 playoff stretch carries an injury-adjusted context flag (see context flags); specific medical causality is not a verified model input.",
+    "evidence_summary": "BOA 19, youngest RB in 2026 class (early declare). Career 0.335 MTF/touch (P4, min 425 carries since 2014): among the most elusive P4 backs by MTF/touch in the available sample (all-time rank unverified) \u2014 round 1-3 comp group. Career 4.35 YAC/carry (94th pctile, elite YAC/carry in the available sample (all-time rank unverified)). Third-party athletic testing (forty time, speed score, bench) was not incorporated into the model score. Best season YPRR 1.83 (94th pctile RB), career YPRR 1.60 (84th pctile). QBR when targeted: 126.9. PBE 98.3% (elite pass protector, 3.17% pressure rate). Career fumble rate 0.23%. TD rate 10.43% + MTF > 33.3%: comp group (P4 since 2015) = Javonte Williams, Dameon Pierce, Miyan Williams, Blake Corum. PFF Offense Grade 89.9 (PFF metric). Notre Dame SOS +5.35 (above avg SEC). 2024 playoff stretch carries an injury-adjusted context flag (see context flags); specific medical causality is not a verified model input.",
     "context_source": "X research batch (April 2026): @ffdataroma, Scott Barrett, various FFX accounts; PFF/Sports-Reference cross-verification",
     "dob": "2005-05-31",
     "breakout_strength": 0.505,
@@ -135,8 +134,7 @@
     "career_fumble_rate": 0.0023,
     "breakaway_run_rate_career": 0.102,
     "combine_bench_reps_225": 21,
-    "combine_bench_note": "21 reps of 225lb at 2026 NFL Combine.",
-    "sporq_score": 95.6
+    "combine_bench_note": "21 reps of 225lb at 2026 NFL Combine."
   },
   {
     "player_id": "rb-jadarian-price",
@@ -1103,18 +1101,8 @@
       "low_volume_early_declare",
       "three_season_career_only"
     ],
-    "evidence_summary": "Early declare (3 seasons), projected R1 (~19th overall). SPORQ 100.0 \u2014 perfect composite; speed score 129.8 (elite TE combine athleticism; all-time rank and named comparisons unverified). Career MTF/reception 0.246; best season 40.00% MTF/REC (strong for the position; named comparisons unverified). Best season YAC/rec 10.10 (strong; named peer comparisons unverified). Career YPRR 1.72 (3 seasons); best season 2.17. Peer comp at same career stage: McBride 1.65, LaPorta 1.75, Warren 1.25. 53.3% career contested catch rate (Kyle Pitts / McBride tier vs speed+contested comp group). COVERAGE NUANCE: zone YPRR 1.85 > man YPRR 1.61 \u2014 zone specialist pattern, not man specialist. 14.29% overall CTT (0.00% vs man one season, but zone CTT higher). Run blocking 78.0 (Kittle/McBride tier). 3.8% drop rate. Early-declare + R1 DC historical hit rate: Davis/Ebron/Njoku/Hockenson/Pitts/Bowers/Loveland \u2014 all but Fant had elite NFL production. MTF/G 0.63 (strong among recent R1 TEs; rank unverified). Internal historical model places him among the stronger TEs since 2017 (precise rank unverified). KNN comps: Noah Fant / Vernon Davis. Run blocking comp group: George Kittle / Trey McBride.",
+    "evidence_summary": "Early declare (3 seasons), projected R1 (~19th overall). Speed score 129.8 (elite TE combine athleticism; all-time rank and named comparisons unverified). Career MTF/reception 0.246; best season 40.00% MTF/REC (strong for the position; named comparisons unverified). Best season YAC/rec 10.10 (strong; named peer comparisons unverified). Career YPRR 1.72 (3 seasons); best season 2.17. Peer comp at same career stage: McBride 1.65, LaPorta 1.75, Warren 1.25. 53.3% career contested catch rate (Kyle Pitts / McBride tier vs speed+contested comp group). COVERAGE NUANCE: zone YPRR 1.85 > man YPRR 1.61 \u2014 zone specialist pattern, not man specialist. 14.29% overall CTT (0.00% vs man one season, but zone CTT higher). Run blocking 78.0 (Kittle/McBride tier). 3.8% drop rate. Early-declare + R1 DC historical hit rate: Davis/Ebron/Njoku/Hockenson/Pitts/Bowers/Loveland \u2014 all but Fant had elite NFL production. MTF/G 0.63 (strong among recent R1 TEs; rank unverified). Internal historical model places him among the stronger TEs since 2017 (precise rank unverified). KNN comps: Noah Fant / Vernon Davis. Run blocking comp group: George Kittle / Trey McBride.",
     "context_source": "X research batch (April 2026): @ffdataroma, Scott Barrett, PFF, various FFX accounts; Sports-Reference cross-verification",
-    "exceptional_metrics": [
-      {
-        "metric": "sporq_percentile",
-        "value": 100.0,
-        "context": "100.0 SPORQ \u2014 perfect composite athleticism score. Historic outlier at the TE position; no other TE in the 2026 class clears 90th percentile. Best SPORQ in this TE draft class.",
-        "percentile_tier": "historic",
-        "alpha_bonus_eligible": true,
-        "source": "notes_2026-04-10"
-      }
-    ],
     "dob": "2005-03-04",
     "breakout_strength": 0.68,
     "breakout_confidence": 0.85,
@@ -1149,7 +1137,6 @@
       "mtf_per_reception_career": 0.246,
       "run_blocking_grade": 78.0
     },
-    "sporq_score": 100.0,
     "speed_score_combine_history_rank": 3,
     "burst_score_combine_history_rank": 2,
     "pff_big_board_rank": 14,
@@ -1209,18 +1196,8 @@
       "early_declare"
     ],
     "context_flags": [],
-    "evidence_summary": "Vanderbilt TE. 99.0 SPORQ \u2014 elite SPORQ for the 2026 TE class (behind Sadiq; precise class rank unverified). Elite composite athleticism at TE where SPORQ is a meaningful upside signal. Early declare with 2026 draft capital. Production profile limited at Vanderbilt; athletic ceiling warrants a modest bonus relative to production-only score.",
-    "context_source": "compute_breakout_age.py; SPORQ 2026 TE class notes 2026-04-10",
-    "exceptional_metrics": [
-      {
-        "metric": "sporq_percentile",
-        "value": 99.0,
-        "context": "99.0 SPORQ \u2014 elite composite athleticism at the TE position. 2nd best SPORQ in the 2026 TE class behind Sadiq (100.0). Consistent with athletic ceiling upside at the position.",
-        "percentile_tier": "elite",
-        "alpha_bonus_eligible": true,
-        "source": "notes_2026-04-10"
-      }
-    ],
+    "evidence_summary": "Vanderbilt TE. Early declare with 2026 draft capital. Production profile limited at Vanderbilt.",
+    "context_source": "compute_breakout_age.py",
     "dob": "2003-04-15",
     "breakout_strength": 1.0,
     "breakout_confidence": 0.9,
@@ -3680,8 +3657,7 @@
       "best_season_yprr": 2.26
     },
     "ras_klp": 9.72,
-    "ras_klp_note": "SPORQ 70.2 (replaces system ras_0_100 49.0 which over-penalized 4.71 40 time); KLP RAS 9.72 size-adjusted",
-    "sporq_score": 70.2,
+    "ras_klp_note": "KLP RAS 9.72 size-adjusted",
     "pff_big_board_rank": 195,
     "pff_career_score_pctile": 89.3,
     "career_routes": 1349

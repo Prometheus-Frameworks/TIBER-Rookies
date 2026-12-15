@@ -26,7 +26,7 @@ LEDGER_FIELDS = LEDGER_METADATA_FIELDS | {
     'source_ledger', 'draft_day_records', 'identity_resolutions',
     'college_observations', 'mhj_college_seasons',
 }
-LEDGER_METADATA_BINDING_SHA256 = '3e104c1b7e2a58f8ec83fa507dfb859a7dbdefa4d04e30db33b651003d155e9c'
+LEDGER_METADATA_BINDING_SHA256 = '52f1ee78cbdeb476d329d18160d09810e77ab95d9082f4f232b6227a38941c5d'
 DRAFT_HANDOFF = {
     'status': 'unavailable',
     'note': ('Data has no inspected canonical 2024 draft-results handoff. '
@@ -42,8 +42,13 @@ REPO_FILE_BINDING_PATHS = frozenset({
     'data/processed/2024_prospect_context.json',
     'data/raw/2024_combine_results.json',
     'exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.json',
-    'data/historical/sporq_raw_wr.tsv',
 })
+# Legacy Alpha grades whose athletic score was built from a third-party composite
+# the repository no longer admits (AGENTS.md, Fantasy Points Data). The coverage
+# matrix withholds them rather than republishing the number.
+RESTRICTED_ATHLETIC_SOURCES = frozenset({'SPORQ', 'RAS_SPORQ_BLEND'})
+LEGACY_ALPHA_WITHHELD_REASON = ('Legacy Alpha grade withheld: its athletic score used an input this '
+                                'repository no longer admits. Missing until a clean re-promotion is approved.')
 MHJ_DRAFT_IDENTITY = {
     'player_name': 'Marvin Harrison Jr.',
     'position': 'WR',
@@ -475,6 +480,8 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
     cohort = {key: facts['cohort'][key] for key in COHORT_FIELDS}
     source_conflicts = [{key: conflict[key] for key in SOURCE_CONFLICT_FIELDS}
                         for conflict in facts['source_conflicts']]
+    withheld = {pid for pid, row in alpha.items()
+                if row['scores'].get('athletic_source') in RESTRICTED_ATHLETIC_SOURCES}
     audit_rows = []
     coverage_rows = []
     for row in facts['draft_day_records']:
@@ -500,8 +507,6 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
             blockers.insert(0, 'Public final-season college production has not been acquired for this subject in this bounded pass.')
         if conflicts:
             blockers.insert(0, 'Existing raw production operands conflict with primary school records; candidate correction requires review.')
-        if pid == MHJ:
-            blockers.append('No timed/jump testing in existing historical row (SPORQ DNQ); DNQ is missingness, not a low score.')
         coverage_rows.append({'player_id': pid, 'player_name': row['player_name'], 'position': row['position'],
                               'identity_profile_status': 'sourced_draft_identity',
                               'prospect_profile_status': 'sourced_college_candidate' if obs else 'identity_only_blocked',
@@ -509,13 +514,16 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
                               'college_production_status': 'source_backed_candidate_pending_review' if obs else 'not_acquired',
                               'college_source_refs': obs['source_refs'] if obs else [],
                               'college_observation_ref': 'source_facts_v0.json#/college_observations/' + str(observation_indices[pid]) if obs else None,
-                              'testing_status': 'existing_historical_DNQ_no_timed_or_jump_operands' if pid == MHJ else 'not_qualified_in_this_pass',
+                              'testing_status': 'not_qualified_in_this_pass',
                               'expected_draft_capital_status': 'legacy_manual_input_unqualified' if pid in seed else 'unavailable',
                               'draft_facts_status': 'source_backed_candidate_not_canonical_Data_handoff',
                               'pre_draft_grade': {'value': None, 'status': 'unavailable', 'blockers': blockers},
                               'post_draft_grade': {'value': None, 'status': 'unavailable', 'blockers': ['Pre-draft operands not qualified.', 'Canonical Data 2024 draft-results handoff unavailable; coordinate #242.']},
-                              'legacy_alpha_score': alpha[pid]['scores']['rookie_alpha_0_100'] if pid in alpha else None,
-                              'legacy_alpha_qualification': 'unqualified_existing_output_preserved' if pid in alpha else 'no_existing_output',
+                              'legacy_alpha_score': None if pid not in alpha or pid in withheld else alpha[pid]['scores']['rookie_alpha_0_100'],
+                              'legacy_alpha_qualification': ('no_existing_output' if pid not in alpha
+                                                             else 'withheld_restricted_athletic_input' if pid in withheld
+                                                             else 'unqualified_existing_output_preserved'),
+                              'legacy_alpha_withheld_reason': LEGACY_ALPHA_WITHHELD_REASON if pid in withheld else None,
                               'source_refs': row['source_refs']})
     conflicts_total = sum(x['raw_operand_status'] == 'contradicted' for x in audit_rows)
     coverage = {**shared, 'artifact': '2024_coverage_matrix_v0', 'cohort': cohort,
@@ -545,9 +553,8 @@ def build(facts: dict, root: Path = ROOT) -> dict[str, dict | str]:
             'identity': {'school': mhj_row['school'], 'source_refs': ['college-mhj'], 'birth_date': None, 'age_at_entry': None},
             'college_production': mhj_college,
             'prospect_baseline': {'facts': ['2022 and 2023 unanimous All-American', '2023 Biletnikoff Award'], 'source_refs': ['college-mhj']},
-            'athletic_testing': {'status': 'unavailable', 'ras_0_100': None, 'sporq_0_100': None,
-                                 'note': 'In-repo SPORQ row is DNQ with no timed/jump operands; neither zero nor a measured low score.',
-                                 'source_ref': {'path': 'data/historical/sporq_raw_wr.tsv', 'sha256': facts['repo_file_bindings']['data/historical/sporq_raw_wr.tsv'], 'use': 'missingness audit only; no third-party athletic value is ingested'}},
+            'athletic_testing': {'status': 'unavailable', 'ras_0_100': None,
+                                 'note': 'No qualified timed or jump testing operands are admitted for this card; missing, neither zero nor a measured low score.'},
             'market_share_context': {'status': 'unavailable', 'note': 'No retained same-season Ohio State team denominator in this pass.'},
             'route_separation_alignment': {'status': 'unavailable', 'note': 'No qualified public charting or film sample admitted.'},
             'expected_draft_capital': {'status': 'unavailable', 'value': None},
