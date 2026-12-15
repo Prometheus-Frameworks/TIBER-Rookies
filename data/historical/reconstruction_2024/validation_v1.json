@@ -1,0 +1,99 @@
+{
+  "artifact": "2024_candidate_execution_validation_v1",
+  "observed_on": "2026-12-15",
+  "status": "executor_checks_passed_independent_review_pending",
+  "promotable": false,
+  "base_commit": "e78df9df32adb6568ccfbe8ff2b7210d9d99e8a6",
+  "repair_base_commit": "f969dfffb6426b8dd324814e6b3d92da58287594",
+  "supersedes_for_current_files": "validation_v0.json (2026-10-11), retained unchanged as the original receipt",
+  "authorization": "Joe approved sending the builder and ledger repair to Opus on 2026-12-15 (routing board 2026-W51 decision 11, TIBER-Ops #112); refs Rookies #318 and #317.",
+  "reason": "#316 removed a restricted third-party athletic table that the retained ledger still pinned, and changed the pinned Alpha producer, so the pinned-input check failed on main.",
+  "changes": [
+    "Removed the deleted table from the builder binding set and the ledger repo_file_bindings.",
+    "Rebound scripts/compute_rookie_alpha.py; recomputed the ledger metadata digest. A test reproduces the October digest from the October bindings, so no other metadata changed.",
+    "MHJ card athletic testing is plain unavailable with null values and no retired key or file reference; matrix testing status and blockers no longer cite it.",
+    "Coverage matrix withholds the legacy Alpha score for rb-trey-benson, rb-marshawn-lloyd and rb-blake-corum, whose promoted grades used the retired input, with a stated reason.",
+    "Regenerated all six outputs. Five JSON outputs changed; the census CSV carries no ledger digest and is byte-identical."
+  ],
+  "checks": [
+    {
+      "command": "python3 scripts/build_2024_reconstruction.py --check",
+      "exit_code": 0,
+      "result": "78-player census and all six checked-in generated outputs reproduce; pinned inputs match."
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p 'test_build_2024_reconstruction.py'",
+      "exit_code": 0,
+      "tests_passed": 56
+    },
+    {
+      "command": "python3 -m pytest tests -q",
+      "exit_code": 0,
+      "result": "738 passed, 409 subtests passed"
+    },
+    {
+      "command": "python3 scripts/validate_promoted_export.py --export-json exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json --manifest exports/promoted/rookie-alpha/2026_manifest.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/validate_promoted_integrity.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/validate_experimental_integrity.py",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:runtime-smoke",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:card-disclosure",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run test:csv-export",
+      "exit_code": 0
+    },
+    {
+      "command": "grep -ril --exclude=validation_v1.json sporq data/historical/reconstruction_2024",
+      "exit_code": 1,
+      "result": "No file in the reconstruction directory other than this receipt names the retired athletic metric."
+    },
+    {
+      "command": "git diff --quiet f969dfffb6426b8dd324814e6b3d92da58287594 -- exports/promoted exports/experimental exports/candidate data/raw runtime-server.js package.json",
+      "exit_code": 0,
+      "result": "Promoted, experimental and candidate exports, raw inputs and runtime unchanged from main."
+    },
+    {
+      "command": "git diff --check f969dfffb6426b8dd324814e6b3d92da58287594",
+      "exit_code": 0
+    }
+  ],
+  "candidate_file_sha256": {
+    "data/historical/reconstruction_2024/2024_skill_class_census_v0.csv": "26d708eb352c17f99a0eed4bf3af70821bed8872db96578ffdd903af6278e02d",
+    "data/historical/reconstruction_2024/2024_skill_class_census_v0.json": "c481d077e638e57fb000d5f9aa0ab9a6289c70f506b2d8871212ac0153ceec01",
+    "data/historical/reconstruction_2024/coverage_matrix_v0.json": "2b3cb8a1cd1aa87420d637fb3e630dace8eb079ea2f7e7f13729d3d37fb6480c",
+    "data/historical/reconstruction_2024/input_integrity_audit_v0.json": "6f62f3bec25f40bff6ce54a15bb9faab4e3fad618dd51f49f796611af9ae72e1",
+    "data/historical/reconstruction_2024/landing_context/2024_wr_marvin_harrison_jr_landing_context_v0.json": "474374f62a0c7df47d75b4b89da6608e9a90e6a810da32072d1767ee8bf865c8",
+    "data/historical/reconstruction_2024/predraft_cards/2024_wr_marvin_harrison_jr_predraft_v0.json": "4f9d086327a40e3291d07adbb5536c1be021cd91a78d9e2c5508e8269657392f",
+    "data/historical/reconstruction_2024/source_facts_v0.json": "ab9890c559ff5f5c60ccc7f9e3c6e2e4932171661bcd2ce4fe14efec475e8024",
+    "scripts/build_2024_reconstruction.py": "d5bbe541fa68d64f6a8c8db4b0410b600eaa1770f9de44566345f67d1402d6cb",
+    "tests/test_build_2024_reconstruction.py": "6fd263c601ea69aaf68275f28926101b16867473fa9df45f91811c1bbd12ea3a",
+    "docs/2024-class-reconstruction-v0.md": "14b8d9d60ecdc8b27aa60f2d1c51683f83e5c8905a1eb332e770b253ce6c820e"
+  },
+  "not_executed": [
+    "Alpha scoring on unqualified inputs",
+    "Re-promotion of the 2024 Alpha export",
+    "Runtime/export/ML regeneration or promotion",
+    "Merge/deployment",
+    "Independent review"
+  ],
+  "open_dependencies": [
+    "Decision on a clean re-promotion of the 2022-2025 Alpha exports (Rookies #317)",
+    "Remaining 62 college records",
+    "Qualified 2023 production normalization population",
+    "Testing/context/expected-capital source qualification",
+    "Canonical Data 2024 draft-results handoff (#242)"
+  ]
+}
