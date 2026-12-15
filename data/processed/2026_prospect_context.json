@@ -116,7 +116,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-jadarian-price",
@@ -137,7 +139,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-mike-washington-jr",
@@ -156,7 +160,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-nick-singleton",
@@ -194,7 +200,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-carnell-tate",
@@ -216,7 +224,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-jordyn-tyson",
@@ -225,22 +235,22 @@
     "school": "Arizona State",
     "class_year": 2026,
     "early_declare_flag": true,
-    "breakout_age": 18,
-    "age_at_first_impact_season": 18,
+    "breakout_age": 20,
+    "age_at_first_impact_season": 20,
     "young_breakout_flag": true,
     "dob": "2004-08-12",
     "breakout_strength": 1.0,
     "breakout_confidence": 0.9,
     "seasons_available": 2,
-    "breakout_age_rating_0_100": 90.5,
-    "breakout_label": "Elite breakout",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null,
     "evidence_tags": [
       "young_breakout",
       "early_declare"
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production"
   },
   {
     "player_id": "wr-makai-lemon",
@@ -262,7 +272,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-kc-concepcion",
@@ -284,7 +296,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-brenen-thompson",
@@ -303,7 +317,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-chris-brazzell-ii",
@@ -324,7 +340,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-denzel-boston",
@@ -345,7 +363,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-chris-bell",
@@ -366,7 +386,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-elijah-sarratt",
@@ -385,7 +407,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "te-kenyon-sadiq",
@@ -394,22 +418,21 @@
     "school": "Oregon",
     "class_year": 2026,
     "early_declare_flag": true,
-    "breakout_age": 20,
-    "age_at_first_impact_season": 20,
-    "young_breakout_flag": true,
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
     "dob": "2005-03-04",
-    "breakout_strength": 0.68,
-    "breakout_confidence": 0.85,
-    "seasons_available": 3,
-    "breakout_age_rating_0_100": 78.8,
-    "breakout_label": "Elite breakout",
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 2,
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null,
     "evidence_tags": [
-      "young_breakout",
       "early_declare"
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production"
   },
   {
     "player_id": "te-max-klare",
@@ -490,7 +513,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-kaytron-allen",
@@ -509,7 +534,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-seth-mcgowan",
@@ -528,7 +555,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-emmett-johnson",
@@ -547,7 +576,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "rb-eli-heidenreich",
@@ -1023,17 +1054,19 @@
     "school": "UConn",
     "class_year": 2026,
     "early_declare_flag": null,
-    "breakout_age": 23,
-    "age_at_first_impact_season": 23,
-    "young_breakout_flag": false,
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
     "dob": "2002-07-05",
-    "breakout_strength": 1.0,
-    "breakout_confidence": 0.8,
-    "seasons_available": 1,
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 0,
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-malik-benson",
@@ -1083,7 +1116,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-zachariah-branch",
@@ -1104,7 +1139,9 @@
     ],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-barion-brown",
@@ -1154,7 +1191,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-jeff-caldwell",
@@ -1195,17 +1234,19 @@
     "school": "Baylor",
     "class_year": 2026,
     "early_declare_flag": null,
-    "breakout_age": 22,
-    "age_at_first_impact_season": 22,
-    "young_breakout_flag": false,
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
     "dob": "2003-03-18",
-    "breakout_strength": 0.98,
-    "breakout_confidence": 0.8,
-    "seasons_available": 1,
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 0,
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-kevin-coleman-jr",
@@ -1224,7 +1265,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-omar-cooper-jr",
@@ -1243,7 +1286,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-cj-daniels",
@@ -1262,7 +1307,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-caleb-douglas",
@@ -1312,7 +1359,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-emmanuel-henderson-jr",
@@ -1391,7 +1440,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-ted-hurst",
@@ -1410,7 +1461,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-caullin-lacy",
@@ -1450,17 +1503,19 @@
     "school": "North Dakota State",
     "class_year": 2026,
     "early_declare_flag": null,
-    "breakout_age": 23,
-    "age_at_first_impact_season": 23,
-    "young_breakout_flag": false,
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
     "dob": "2001-09-20",
-    "breakout_strength": 0.46,
-    "breakout_confidence": 0.8,
-    "seasons_available": 1,
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 0,
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-jakobi-lane",
@@ -1479,7 +1534,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-kendrick-law",
@@ -1519,17 +1576,19 @@
     "school": "TCU",
     "class_year": 2026,
     "early_declare_flag": null,
-    "breakout_age": 21,
-    "age_at_first_impact_season": 21,
-    "young_breakout_flag": false,
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
     "dob": "2003-09-29",
-    "breakout_strength": 1.0,
-    "breakout_confidence": 0.8,
-    "seasons_available": 1,
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 0,
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-donaven-mcculley",
@@ -1569,17 +1628,19 @@
     "school": "Georgia Tech",
     "class_year": 2026,
     "early_declare_flag": null,
-    "breakout_age": 22,
-    "age_at_first_impact_season": 22,
-    "young_breakout_flag": false,
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
     "dob": "2002-09-17",
-    "breakout_strength": 0.32,
-    "breakout_confidence": 0.8,
-    "seasons_available": 1,
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 0,
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-chase-roberts",
@@ -1598,7 +1659,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-dezhaun-stribling",
@@ -1738,7 +1801,9 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   },
   {
     "player_id": "wr-jalen-walthall",
@@ -2171,20 +2236,18 @@
     "school": "Houston",
     "class_year": 2026,
     "early_declare_flag": false,
-    "breakout_age": 19,
-    "age_at_first_impact_season": 19,
-    "young_breakout_flag": true,
-    "breakout_strength": 0.72,
-    "breakout_confidence": 0.9,
-    "seasons_available": 4,
-    "breakout_age_rating_0_100": 71.0,
-    "breakout_label": "Early breakout",
-    "evidence_tags": [
-      "young_breakout"
-    ],
+    "breakout_age": null,
+    "age_at_first_impact_season": null,
+    "young_breakout_flag": null,
+    "breakout_strength": null,
+    "breakout_confidence": null,
+    "seasons_available": 0,
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null,
+    "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production"
   },
   {
     "player_id": "te-rj-maryland",
@@ -2518,6 +2581,8 @@
     "evidence_tags": [],
     "context_flags": [],
     "evidence_summary": null,
-    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317)"
+    "context_source": "compute_breakout_age.py; research enrichment removed 2026-12-15 because it drew on Fantasy Points-linked sources (Rookies #317); breakout fields kept only where compute_breakout_age.py reproduces them from college production",
+    "breakout_age_rating_0_100": null,
+    "breakout_label": null
   }
 ]

@@ -1,12 +1,12 @@
 {
   "season": 2026,
   "schema_version": "rookie-transition-profile-v0.2.0",
-  "generated_at": "2026-12-15T20:59:13+00:00",
-  "run_id": "rookie-transition-profile-2026-2026-12-15T20:59:13+00:00",
+  "generated_at": "2026-12-15T21:13:15+00:00",
+  "run_id": "rookie-transition-profile-2026-2026-12-15T21:13:15+00:00",
   "input_files": [
     {
       "path": "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
-      "sha256": "66699c9d57349a55f6902f31c2eb4c681e9a8e19ca223dfaeb571cb2060445ca"
+      "sha256": "bee914f71e25cb56e387264373ab717ded717af4b532527f97c67011cc4a683e"
     },
     {
       "path": "data/processed/2026_draft_capital_proxy.json",
@@ -20,7 +20,7 @@
     },
     {
       "path": "data/processed/2026_prospect_context.json",
-      "sha256": "575382162de30baec51e4765e3bb378d8d0e6f8fcef270d0c030da26cb7d2455",
+      "sha256": "583d016839cf193c5e1ac720c385b14b75b555948650356515c24cd22a7ff981",
       "row_count": 100
     },
     {
@@ -46,18 +46,18 @@
   "output_files": [
     {
       "path": "exports/promoted/rookie-transition-profile/2026_rookie_transition_profile_v0.json",
-      "sha256": "61eced7a3eb321e33d97a056323e70475c0dd77502ea35473cfae37c6e8c121b"
+      "sha256": "7747f93a143a6fee6c3000eebe44b5c2df69ba904791ed283af769cc04dc76aa"
     },
     {
       "path": "exports/promoted/rookie-transition-profile/2026_rookie_transition_profile_v0.csv",
-      "sha256": "a705b5689829ee941120a6e59a793fee7ed91a774e462859f21ea532ad2f73d0"
+      "sha256": "3bbcf5146be065c67d9fdb2b500c931f7d998636fb6e27c6b696f8e5851c3307"
     }
   ],
   "export_metadata": {
     "season": 2026,
     "schema_version": "rookie-transition-profile-v0.2.0",
-    "generated_at": "2026-12-15T20:59:13+00:00",
-    "run_id": "rookie-transition-profile-2026-2026-12-15T20:59:13+00:00",
+    "generated_at": "2026-12-15T21:13:15+00:00",
+    "run_id": "rookie-transition-profile-2026-2026-12-15T21:13:15+00:00",
     "coverage_summary": {
       "players_total": 48,
       "players_with_draft_capital": 48,

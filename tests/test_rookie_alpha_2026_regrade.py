@@ -4,7 +4,10 @@ On 2026-12-15 the 2026 class was regraded with every Fantasy Points-linked sourc
 removed (#317): Fantasy Points itself, Scott Barrett's charting and X posts that
 cite either. That took out 37 prospect-context research enrichments, one combine
 three-cone time, one big-board rank, the Brett Whitefield board from positional
-consensus and the Kenyon Sadiq TE production profile. These tests keep them out.
+consensus and the Kenyon Sadiq TE production profile. Stripped rows keep breakout
+fields only where compute_breakout_age.py reproduces them, and the cached
+age-adjusted production file is rebuilt from the cleaned context. These tests
+keep them out.
 The only allowed mentions are the removal notes that say why a value is gone.
 """
 
@@ -74,6 +77,8 @@ class Regrade2026RestrictedSourceTests(unittest.TestCase):
                 self.assertIsNone(row["evidence_summary"])
                 self.assertEqual(row["context_flags"], [])
                 self.assertLessEqual(set(row["evidence_tags"]), {"young_breakout", "early_declare"})
+                self.assertIsNone(row["breakout_age_rating_0_100"])
+                self.assertIsNone(row["breakout_label"])
 
     def test_removed_single_values_stay_removed(self):
         combine = {row["player_id"]: row for row in load(INPUTS[1])}
@@ -88,6 +93,18 @@ class Regrade2026RestrictedSourceTests(unittest.TestCase):
 
     def test_sadiq_te_production_profile_is_gone(self):
         self.assertFalse((ROOT / "data/processed/te_production_profiles/te-kenyon-sadiq_career.json").exists())
+
+    def test_age_adjusted_production_reproduces_from_cleaned_context(self):
+        # Rookie Alpha blends this cached file into production, so a stale copy
+        # would carry removed context fields (such as the teammate flag) into grades.
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory) / "age_adjusted.json"
+            subprocess.run(
+                [sys.executable, "scripts/compute_age_adjusted_production.py", "--output", str(out)],
+                cwd=ROOT, check=True, capture_output=True,
+            )
+            committed = load("data/processed/2026_age_adjusted_production.json")
+            self.assertEqual(json.loads(out.read_text(encoding="utf-8")), committed)
 
     def test_predraft_export_reproduces_from_bound_inputs(self):
         with tempfile.TemporaryDirectory() as directory:
