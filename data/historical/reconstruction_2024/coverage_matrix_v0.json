@@ -3,7 +3,7 @@
   "status": "unpromoted_candidate_pending_independent_review",
   "promotable": false,
   "base_commit": "e78df9df32adb6568ccfbe8ff2b7210d9d99e8a6",
-  "source_facts_sha256": "fe0503eaacebd43cb93be97b0d49eafc1b964c23a071b3e17ae9387c3b5b6b5e",
+  "source_facts_sha256": "ab9890c559ff5f5c60ccc7f9e3c6e2e4932171661bcd2ce4fe14efec475e8024",
   "artifact": "2024_coverage_matrix_v0",
   "cohort": {
     "definition": "All 2024 drafted QB/RB/WR/TE, classified by NFL draft position.",
@@ -28,7 +28,7 @@
   },
   "model": {
     "producer_path": "scripts/compute_rookie_alpha.py",
-    "producer_sha256": "a7d33fc19212955912635fcfaea3ab5380350dcddf36e5af17007491e11737f6",
+    "producer_sha256": "b003aef677e287faf84a9e644d331031c0a8bc0ff3a6f93e99b37d0f962029c7",
     "existing_export_version": "rookie-alpha-predraft-v0.5.0",
     "base_weight_formula": {
       "athletic": 0.35,
@@ -80,6 +80,7 @@
       },
       "legacy_alpha_score": 73.5837,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -120,6 +121,7 @@
       },
       "legacy_alpha_score": 83.5174,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -160,6 +162,7 @@
       },
       "legacy_alpha_score": 69.0207,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -178,7 +181,7 @@
         "college-mhj"
       ],
       "college_observation_ref": "source_facts_v0.json#/college_observations/3",
-      "testing_status": "existing_historical_DNQ_no_timed_or_jump_operands",
+      "testing_status": "not_qualified_in_this_pass",
       "expected_draft_capital_status": "unavailable",
       "draft_facts_status": "source_backed_candidate_not_canonical_Data_handoff",
       "pre_draft_grade": {
@@ -186,8 +189,7 @@
         "status": "unavailable",
         "blockers": [
           "Full 2023 positional normalization population and retained producer receipt unavailable.",
-          "Pre-draft testing/context/expected-capital operands have not been qualified for a new reconstruction.",
-          "No timed/jump testing in existing historical row (SPORQ DNQ); DNQ is missingness, not a low score."
+          "Pre-draft testing/context/expected-capital operands have not been qualified for a new reconstruction."
         ]
       },
       "post_draft_grade": {
@@ -200,6 +202,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity",
@@ -240,6 +243,7 @@
       },
       "legacy_alpha_score": 78.5182,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -278,6 +282,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity",
@@ -318,6 +323,7 @@
       },
       "legacy_alpha_score": 78.5406,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -356,6 +362,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -394,6 +401,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -434,6 +442,7 @@
       },
       "legacy_alpha_score": 77.25,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -473,6 +482,7 @@
       },
       "legacy_alpha_score": 71.7615,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity",
@@ -514,6 +524,7 @@
       },
       "legacy_alpha_score": 65.3897,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -552,6 +563,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -590,6 +602,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -628,6 +641,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -668,6 +682,7 @@
       },
       "legacy_alpha_score": 59.7579,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -706,6 +721,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -746,6 +762,7 @@
       },
       "legacy_alpha_score": 64.5499,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -786,6 +803,7 @@
       },
       "legacy_alpha_score": 69.0571,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -824,6 +842,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -862,6 +881,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -901,8 +921,9 @@
           "Canonical Data 2024 draft-results handoff unavailable; coordinate #242."
         ]
       },
-      "legacy_alpha_score": 72.6326,
-      "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_score": null,
+      "legacy_alpha_qualification": "withheld_restricted_athletic_input",
+      "legacy_alpha_withheld_reason": "Legacy Alpha grade withheld: its athletic score used an input this repository no longer admits. Missing until a clean re-promotion is approved.",
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -941,6 +962,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -979,6 +1001,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1017,8 +1040,9 @@
           "Canonical Data 2024 draft-results handoff unavailable; coordinate #242."
         ]
       },
-      "legacy_alpha_score": 57.6667,
-      "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_score": null,
+      "legacy_alpha_qualification": "withheld_restricted_athletic_input",
+      "legacy_alpha_withheld_reason": "Legacy Alpha grade withheld: its athletic score used an input this repository no longer admits. Missing until a clean re-promotion is approved.",
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1057,6 +1081,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1095,8 +1120,9 @@
           "Canonical Data 2024 draft-results handoff unavailable; coordinate #242."
         ]
       },
-      "legacy_alpha_score": 65.7444,
-      "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_score": null,
+      "legacy_alpha_qualification": "withheld_restricted_athletic_input",
+      "legacy_alpha_withheld_reason": "Legacy Alpha grade withheld: its athletic score used an input this repository no longer admits. Missing until a clean re-promotion is approved.",
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1135,6 +1161,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1173,6 +1200,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1211,6 +1239,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1249,6 +1278,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1287,6 +1317,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1325,6 +1356,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1363,6 +1395,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1401,6 +1434,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1439,6 +1473,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1477,6 +1512,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1515,6 +1551,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1553,6 +1590,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1591,6 +1629,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1629,6 +1668,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1667,6 +1707,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1705,6 +1746,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1743,6 +1785,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1784,6 +1827,7 @@
       },
       "legacy_alpha_score": 52.0837,
       "legacy_alpha_qualification": "unqualified_existing_output_preserved",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1822,6 +1866,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1860,6 +1905,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1898,6 +1944,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1936,6 +1983,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -1974,6 +2022,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2012,6 +2061,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2050,6 +2100,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2088,6 +2139,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity",
@@ -2127,6 +2179,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2165,6 +2218,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2203,6 +2257,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2241,6 +2296,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2279,6 +2335,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2317,6 +2374,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2355,6 +2413,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2393,6 +2452,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2431,6 +2491,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2469,6 +2530,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2507,6 +2569,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2545,6 +2608,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity",
@@ -2584,6 +2648,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2622,6 +2687,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2660,6 +2726,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2698,6 +2765,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2736,6 +2804,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2774,6 +2843,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2812,6 +2882,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2850,6 +2921,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2888,6 +2960,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2926,6 +2999,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -2964,6 +3038,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -3002,6 +3077,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"
@@ -3040,6 +3116,7 @@
       },
       "legacy_alpha_score": null,
       "legacy_alpha_qualification": "no_existing_output",
+      "legacy_alpha_withheld_reason": null,
       "source_refs": [
         "nfl-draft-factbook",
         "nflverse-draft-identity"

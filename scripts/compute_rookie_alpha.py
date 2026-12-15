@@ -1553,21 +1553,11 @@ def write_outputs(
         ctx_exc: list[dict[str, Any]] = context_by_id.get(p.player_id, {}).get("exceptional_metrics") or []
         player_exceptional.extend(ctx_exc)
 
-        # When SPORQ is used as the athletic score, suppress its ceiling bonus
-        # to avoid double-counting athleticism in the alpha formula.
-        sporq_used = p.athletic_source in {"SPORQ", "RAS_SPORQ_BLEND"}
-
         ceiling_bonus = 0.0
         for em in ctx_exc:
             if em.get("alpha_bonus_eligible", False):
                 if em.get("metric") == "sporq_percentile":
                     # Fantasy Points-sourced; never adjusts the grade.
-                    continue
-                if sporq_used and em.get("metric") == "sporq_percentile":
-                    logging.info(
-                        "Suppressing SPORQ ceiling bonus for %s — already used as athletic_score",
-                        p.player_id,
-                    )
                     continue
                 ceiling_bonus += CEILING_BONUS_TIERS.get(em.get("percentile_tier", "notable"), 0.0)
         ceiling_bonus = min(ceiling_bonus, CEILING_BONUS_CAP)

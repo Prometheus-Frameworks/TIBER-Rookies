@@ -57,7 +57,7 @@ Benson's March 2024 school recap prints **905** rushing yards in its player care
 
 The [MHJ pre-draft candidate](../data/historical/reconstruction_2024/predraft_cards/2024_wr_marvin_harrison_jr_predraft_v0.json) has sourced 2021–2023 receiving production and his 2022/2023 unanimous All-American and 2023 Biletnikoff facts. Its pre-draft cutoff is April 24, 2024, 23:59:59 UTC. No actual draft pick/team or NFL performance is an input to that card.
 
-Testing is unavailable: the existing historical SPORQ row is `DNQ` with no timed/jump operands. It is used only to audit missingness, not to ingest a third-party grade. DNQ means neither zero nor a demonstrated athletic weakness. Age/declaration, team shares, route/alignment and separation fields are left unavailable where evidence has not been qualified.
+Testing is unavailable: no qualified timed or jump testing operands are admitted for this card. Missing means neither zero nor a demonstrated athletic weakness. Age/declaration, team shares, route/alignment and separation fields are left unavailable where evidence has not been qualified.
 
 The [separate landing candidate](../data/historical/reconstruction_2024/landing_context/2024_wr_marvin_harrison_jr_landing_context_v0.json) records 2024 round 1, pick 4, Arizona. These public facts do not substitute for a canonical Data draft-results handoff. NFL outcomes live only in the linked [Research study](https://github.com/Prometheus-Frameworks/TIBER-Research/issues/33).
 
@@ -68,6 +68,8 @@ All sources were retrieved now. A historical factual reconstruction is not an or
 ## Grading qualification and next work
 
 The model binding pins base commit `e78df9df32adb6568ccfbe8ff2b7210d9d99e8a6`, the current Alpha and production producer hashes, and the legacy input/export bytes. The published historical export reports model `rookie-alpha-predraft-v0.5.0`. The documented base weighting is 35% athletic, 45% production, 20% expected draft capital; the current producer also implements adjustments and missing-data defaults. No formula, weighting or contextual penalty is changed, and no Alpha scoring pass is represented as completed.
+
+The coverage matrix withholds the legacy Alpha score for Trey Benson, MarShawn Lloyd and Blake Corum. Their promoted 2024 grades blended in an athletic input that this repository no longer admits (see `AGENTS.md`), so the matrix shows no number, `legacy_alpha_qualification: withheld_restricted_athletic_input` and a reason, until a clean re-promotion is approved. The December 15, 2026 rebind and its receipt are in [`validation_v1.json`](../data/historical/reconstruction_2024/validation_v1.json); the October 11 receipt stays as recorded.
 
 The existing production producer needs the full eligible **2023** positional reference populations to reconstruct the 2024 class. An unauthenticated CFBD request returned HTTP 401 and this environment has no CFBD API key. Replacing that population with the 78 draftees, or translating factual corrections into invented z-scores, would change the model. The candidate therefore leaves normalized scores and grades unavailable.
 

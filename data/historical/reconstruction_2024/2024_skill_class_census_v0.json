@@ -3,7 +3,7 @@
   "status": "unpromoted_candidate_pending_independent_review",
   "promotable": false,
   "base_commit": "e78df9df32adb6568ccfbe8ff2b7210d9d99e8a6",
-  "source_facts_sha256": "fe0503eaacebd43cb93be97b0d49eafc1b964c23a071b3e17ae9387c3b5b6b5e",
+  "source_facts_sha256": "ab9890c559ff5f5c60ccc7f9e3c6e2e4932171661bcd2ce4fe14efec475e8024",
   "artifact": "2024_skill_class_census_v0",
   "cohort": {
     "definition": "All 2024 drafted QB/RB/WR/TE, classified by NFL draft position.",
