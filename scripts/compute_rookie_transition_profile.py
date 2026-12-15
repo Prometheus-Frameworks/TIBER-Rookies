@@ -199,11 +199,11 @@ def build_athletic_testing_field(alpha_scores: dict[str, Any], *, as_of_date: st
     athletic_source = alpha_scores.get("athletic_source")
     if athletic_source is None or athletic_source == "NEUTRAL_DEFAULT":
         # NEUTRAL_DEFAULT is Rookie Alpha's internal scoring placeholder (a fixed
-        # 50.0) for players with no usable RAS/SPORQ data. It is not a
+        # 50.0) for players with no usable RAS data. It is not a
         # measurement and would misrepresent absence of evidence as evidence,
         # so it is intentionally treated as unavailable here rather than copied.
         return _unavailable_field(
-            "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score "
+            "No usable RAS combine data. Rookie Alpha uses a neutral default score "
             "(NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not "
             "evidence and is intentionally omitted from this artifact."
         )
@@ -215,7 +215,7 @@ def build_athletic_testing_field(alpha_scores: dict[str, Any], *, as_of_date: st
         },
         "provenance": {
             "source_type": SourceType.MEASURED_COMBINE.value,
-            "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+            "source_name": "RAS per scripts/compute_rookie_alpha.py",
             "source_url": None,
             "confidence": alpha_scores.get("athletic_confidence"),
             "confidence_band": confidence_to_band(alpha_scores.get("athletic_confidence") or 0.0),

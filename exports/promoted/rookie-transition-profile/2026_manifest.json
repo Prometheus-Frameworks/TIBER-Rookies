@@ -1,16 +1,16 @@
 {
   "season": 2026,
   "schema_version": "rookie-transition-profile-v0.2.0",
-  "generated_at": "2026-07-10T12:00:00+00:00",
-  "run_id": "rookie-transition-profile-2026-2026-07-10T12:00:00+00:00",
+  "generated_at": "2026-12-15T21:21:22+00:00",
+  "run_id": "rookie-transition-profile-2026-2026-12-15T21:21:22+00:00",
   "input_files": [
     {
       "path": "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
-      "sha256": "5a7c6c945ad477c1a54e61e7337e9f5bd6b5e69455669ca4700d7668fe9816e3"
+      "sha256": "8edeb2382438a77c09ecfa36389390f98133d9cbee2645156648b51631e7a0d0"
     },
     {
       "path": "data/processed/2026_draft_capital_proxy.json",
-      "sha256": "5622f5ab86d8db812a3c98fd67b74960943d687fa323f7e9592533f8d058738f",
+      "sha256": "412610e0aec6490cc5eac3976238b7591047daa4e5273a4a33e1bfc8e7d29fb2",
       "row_count": 101
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "path": "data/processed/2026_prospect_context.json",
-      "sha256": "bdf16633076bb5fb28e9451028fc476fadf6ff727dc06bdb106eb026e741de0e",
+      "sha256": "2c25ef36f24a593974722c25d4963c16abb8349907dd905b80e46dc9589c201c",
       "row_count": 100
     },
     {
@@ -38,34 +38,34 @@
     "players_total": 48,
     "players_with_draft_capital": 48,
     "players_with_age_at_entry": 47,
-    "players_with_athletic_testing": 32,
+    "players_with_athletic_testing": 31,
     "players_with_college_production": 48,
     "players_with_official_postdraft_outcome": 48,
-    "players_with_all_families": 32
+    "players_with_all_families": 31
   },
   "output_files": [
     {
       "path": "exports/promoted/rookie-transition-profile/2026_rookie_transition_profile_v0.json",
-      "sha256": "c95b941c7855612daccfc2226fc51e0e34dbb2ebe8a2487596675d2522a22f37"
+      "sha256": "b510f4a6357bed53c67edcdbb2d1684deb0566690fdbdd3a31c8b9b4aea8eb2e"
     },
     {
       "path": "exports/promoted/rookie-transition-profile/2026_rookie_transition_profile_v0.csv",
-      "sha256": "3005bcd6ad4ffc87a312c6926e20c5e3658747012855aa9d8ccfa33d898545e6"
+      "sha256": "0018c5758694e4113572e4d8d8fcb4d0f09bb85fc6a091d95078d1d075e994a9"
     }
   ],
   "export_metadata": {
     "season": 2026,
     "schema_version": "rookie-transition-profile-v0.2.0",
-    "generated_at": "2026-07-10T12:00:00+00:00",
-    "run_id": "rookie-transition-profile-2026-2026-07-10T12:00:00+00:00",
+    "generated_at": "2026-12-15T21:21:22+00:00",
+    "run_id": "rookie-transition-profile-2026-2026-12-15T21:21:22+00:00",
     "coverage_summary": {
       "players_total": 48,
       "players_with_draft_capital": 48,
       "players_with_age_at_entry": 47,
-      "players_with_athletic_testing": 32,
+      "players_with_athletic_testing": 31,
       "players_with_college_production": 48,
       "players_with_official_postdraft_outcome": 48,
-      "players_with_all_families": 32
+      "players_with_all_families": 31
     },
     "source_files_used": [
       "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",

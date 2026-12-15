@@ -3,8 +3,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.frozen_prospect_context import CONTEXT_PATH
 from scripts.validate_promoted_export import sha256_file, validate_export_manifest
+
+CONTEXT_PATH = "data/processed/2026_prospect_context.json"
 
 
 class ValidatePromotedExportTests(unittest.TestCase):
@@ -122,7 +123,7 @@ class ValidatePromotedExportTests(unittest.TestCase):
             errors = validate_export_manifest(export_path, manifest_path)
             self.assertEqual(errors, [])
 
-    def test_nonfrozen_2026_run_checks_current_context_bytes(self) -> None:
+    def test_2026_run_checks_current_context_bytes(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             export_path, manifest_path = self._write_contract_files(root)

@@ -40,6 +40,38 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
+      "player_id": "wr-makai-lemon",
+      "player_name": "Makai Lemon",
+      "position": "WR",
+      "pre_draft_alpha": 74.1,
+      "post_draft_alpha": 81.6,
+      "post_draft_delta": 7.5,
+      "delta_reason_codes": [
+        "talent_confirmation:round1_wr_capital",
+        "talent_confirmation:trade_up_conviction",
+        "opportunity_insulation:signal_bonus"
+      ],
+      "draft_round": 1,
+      "draft_pick": 20,
+      "team": "PHI",
+      "talent_confirmation_signal": "strong",
+      "opportunity_insulation_signal": "strong",
+      "short_term_fantasy_runway": "delayed",
+      "translator_tags": [
+        "round1_wr_capital",
+        "trade_up_conviction",
+        "depth_chart_volume_cap",
+        "high_efficiency_environment",
+        "delayed_volume_path"
+      ],
+      "remaining_risks": [
+        "Short-term target share ceiling behind A.J. Brown and DeVonta Smith.",
+        "Year 1 volume may lag even in a high-efficiency offense."
+      ],
+      "source_profile": "round1",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
       "player_id": "wr-kc-concepcion",
       "player_name": "KC Concepcion",
       "position": "WR",
@@ -74,33 +106,30 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
-      "player_id": "wr-makai-lemon",
-      "player_name": "Makai Lemon",
+      "player_id": "wr-jordyn-tyson",
+      "player_name": "Jordyn Tyson",
       "position": "WR",
-      "pre_draft_alpha": 68.9,
-      "post_draft_alpha": 76.4,
-      "post_draft_delta": 7.5,
+      "pre_draft_alpha": 70.4,
+      "post_draft_alpha": 77.1,
+      "post_draft_delta": 6.7,
       "delta_reason_codes": [
-        "talent_confirmation:round1_wr_capital",
-        "talent_confirmation:trade_up_conviction",
+        "talent_confirmation:top10_skill_capital",
         "opportunity_insulation:signal_bonus"
       ],
       "draft_round": 1,
-      "draft_pick": 20,
-      "team": "PHI",
+      "draft_pick": 8,
+      "team": "NO",
       "talent_confirmation_signal": "strong",
       "opportunity_insulation_signal": "strong",
-      "short_term_fantasy_runway": "delayed",
+      "short_term_fantasy_runway": "strong",
       "translator_tags": [
-        "round1_wr_capital",
-        "trade_up_conviction",
-        "depth_chart_volume_cap",
-        "high_efficiency_environment",
-        "delayed_volume_path"
+        "top10_skill_capital",
+        "premium_wr_investment",
+        "strong_role_insulation"
       ],
       "remaining_risks": [
-        "Short-term target share ceiling behind A.J. Brown and DeVonta Smith.",
-        "Year 1 volume may lag even in a high-efficiency offense."
+        "Target hierarchy and Year 1 volume remain sensitive to Saints deployment and QB stability.",
+        "Draft result facts reconciled on 2026-05-11; remaining uncertainty is role/team-context translation, not pick/team identity."
       ],
       "source_profile": "round1",
       "source_status": "canonical_draft_results_reconciled"
@@ -139,40 +168,11 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
-      "player_id": "wr-jordyn-tyson",
-      "player_name": "Jordyn Tyson",
-      "position": "WR",
-      "pre_draft_alpha": 67.7,
-      "post_draft_alpha": 74.4,
-      "post_draft_delta": 6.7,
-      "delta_reason_codes": [
-        "talent_confirmation:top10_skill_capital",
-        "opportunity_insulation:signal_bonus"
-      ],
-      "draft_round": 1,
-      "draft_pick": 8,
-      "team": "NO",
-      "talent_confirmation_signal": "strong",
-      "opportunity_insulation_signal": "strong",
-      "short_term_fantasy_runway": "strong",
-      "translator_tags": [
-        "top10_skill_capital",
-        "premium_wr_investment",
-        "strong_role_insulation"
-      ],
-      "remaining_risks": [
-        "Target hierarchy and Year 1 volume remain sensitive to Saints deployment and QB stability.",
-        "Draft result facts reconciled on 2026-05-11; remaining uncertainty is role/team-context translation, not pick/team identity."
-      ],
-      "source_profile": "round1",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
       "player_id": "wr-denzel-boston",
       "player_name": "Denzel Boston",
       "position": "WR",
-      "pre_draft_alpha": 67.6,
-      "post_draft_alpha": 74.2,
+      "pre_draft_alpha": 67.7,
+      "post_draft_alpha": 74.3,
       "post_draft_delta": 6.6,
       "delta_reason_codes": [
         "talent_confirmation:early_day2_capital",
@@ -206,35 +206,6 @@
         "Role sequencing may vary if multiple pass-catcher investments compress Year 1 volume."
       ],
       "source_profile": "day2",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
-      "player_id": "te-kenyon-sadiq",
-      "player_name": "Kenyon Sadiq",
-      "position": "TE",
-      "pre_draft_alpha": 65.3,
-      "post_draft_alpha": 71.0,
-      "post_draft_delta": 5.7,
-      "delta_reason_codes": [
-        "talent_confirmation:round1_te_capital",
-        "opportunity_insulation:signal_bonus"
-      ],
-      "draft_round": 1,
-      "draft_pick": 16,
-      "team": "NYJ",
-      "talent_confirmation_signal": "strong",
-      "opportunity_insulation_signal": "strong",
-      "short_term_fantasy_runway": "delayed",
-      "translator_tags": [
-        "round1_te_capital",
-        "premium_te_insulation",
-        "role_translation_watch"
-      ],
-      "remaining_risks": [
-        "TE usage translation can lag despite high draft investment.",
-        "Year 1 route share and red-zone role remain uncertain without canonical team deployment data."
-      ],
-      "source_profile": "round1",
       "source_status": "canonical_draft_results_reconciled"
     },
     {
@@ -277,11 +248,72 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
+      "player_id": "te-kenyon-sadiq",
+      "player_name": "Kenyon Sadiq",
+      "position": "TE",
+      "pre_draft_alpha": 62.6,
+      "post_draft_alpha": 68.3,
+      "post_draft_delta": 5.7,
+      "delta_reason_codes": [
+        "talent_confirmation:round1_te_capital",
+        "opportunity_insulation:signal_bonus"
+      ],
+      "draft_round": 1,
+      "draft_pick": 16,
+      "team": "NYJ",
+      "talent_confirmation_signal": "strong",
+      "opportunity_insulation_signal": "strong",
+      "short_term_fantasy_runway": "delayed",
+      "translator_tags": [
+        "round1_te_capital",
+        "premium_te_insulation",
+        "role_translation_watch"
+      ],
+      "remaining_risks": [
+        "TE usage translation can lag despite high draft investment.",
+        "Year 1 route share and red-zone role remain uncertain without canonical team deployment data."
+      ],
+      "source_profile": "round1",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
+      "player_id": "wr-omar-cooper-jr",
+      "player_name": "Omar Cooper Jr.",
+      "position": "WR",
+      "pre_draft_alpha": 61.1,
+      "post_draft_alpha": 68.2,
+      "post_draft_delta": 7.1,
+      "delta_reason_codes": [
+        "talent_confirmation:late_round1_wr_capital",
+        "talent_confirmation:fifth_year_option_signal",
+        "talent_confirmation:trade_up_conviction",
+        "opportunity_insulation:signal_bonus"
+      ],
+      "draft_round": 1,
+      "draft_pick": 30,
+      "team": "NYJ",
+      "talent_confirmation_signal": "strong",
+      "opportunity_insulation_signal": "strong",
+      "short_term_fantasy_runway": "strong",
+      "translator_tags": [
+        "late_round1_wr_capital",
+        "fifth_year_option_signal",
+        "trade_up_conviction",
+        "role_path_review"
+      ],
+      "remaining_risks": [
+        "Role pathway still requires depth-chart and deployment confirmation.",
+        "Late Round 1 hits have wider outcome bands than top-half selections."
+      ],
+      "source_profile": "round1",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
       "player_id": "te-eli-stowers",
       "player_name": "Eli Stowers",
       "position": "TE",
-      "pre_draft_alpha": 64.7,
-      "post_draft_alpha": 67.7,
+      "pre_draft_alpha": 63.2,
+      "post_draft_alpha": 66.2,
       "post_draft_delta": 3.0,
       "delta_reason_codes": [
         "talent_confirmation:round2_skill_capital",
@@ -316,43 +348,11 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
-      "player_id": "wr-omar-cooper-jr",
-      "player_name": "Omar Cooper Jr.",
-      "position": "WR",
-      "pre_draft_alpha": 58.1,
-      "post_draft_alpha": 65.2,
-      "post_draft_delta": 7.1,
-      "delta_reason_codes": [
-        "talent_confirmation:late_round1_wr_capital",
-        "talent_confirmation:fifth_year_option_signal",
-        "talent_confirmation:trade_up_conviction",
-        "opportunity_insulation:signal_bonus"
-      ],
-      "draft_round": 1,
-      "draft_pick": 30,
-      "team": "NYJ",
-      "talent_confirmation_signal": "strong",
-      "opportunity_insulation_signal": "strong",
-      "short_term_fantasy_runway": "strong",
-      "translator_tags": [
-        "late_round1_wr_capital",
-        "fifth_year_option_signal",
-        "trade_up_conviction",
-        "role_path_review"
-      ],
-      "remaining_risks": [
-        "Role pathway still requires depth-chart and deployment confirmation.",
-        "Late Round 1 hits have wider outcome bands than top-half selections."
-      ],
-      "source_profile": "round1",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
       "player_id": "wr-dezhaun-stribling",
       "player_name": "De'Zhaun Stribling",
       "position": "WR",
-      "pre_draft_alpha": 55.1,
-      "post_draft_alpha": 62.1,
+      "pre_draft_alpha": 56.4,
+      "post_draft_alpha": 63.4,
       "post_draft_delta": 7.0,
       "delta_reason_codes": [
         "talent_confirmation:near_round1_skill_capital",
@@ -387,6 +387,43 @@
       "remaining_risks": [
         "Target competition and role clarity in the 49ers pass-catching room can cap early volume certainty.",
         "Day 2 WR capital remains less insulated than Round 1 investment if early usage is volatile."
+      ],
+      "source_profile": "day2",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
+      "player_id": "wr-zachariah-branch",
+      "player_name": "Zachariah Branch",
+      "position": "WR",
+      "pre_draft_alpha": 63.6,
+      "post_draft_alpha": 62.8,
+      "post_draft_delta": -0.8,
+      "delta_reason_codes": [
+        "talent_confirmation:round3_skill_capital",
+        "opportunity_insulation:signal_bonus",
+        "risk:target_room_competition_watch",
+        "risk:year1_volume_uncertainty"
+      ],
+      "draft_round": 3,
+      "draft_pick": 79,
+      "team": "ATL",
+      "talent_confirmation_signal": "strong",
+      "opportunity_insulation_signal": "limited",
+      "short_term_fantasy_runway": "strong",
+      "translator_tags": [
+        "day2_capital",
+        "round3_capital",
+        "round3_skill_capital",
+        "round3_wr_capital",
+        "target_room_competition_watch",
+        "year1_volume_uncertainty",
+        "landing_spot_role_review",
+        "role_path_review",
+        "opportunity_insulation_limited"
+      ],
+      "remaining_risks": [
+        "Usage may be specialized early, creating volatile week-to-week fantasy reliability.",
+        "Round 3 insulation can erode quickly if role translation stalls."
       ],
       "source_profile": "day2",
       "source_status": "canonical_draft_results_reconciled"
@@ -427,12 +464,43 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
-      "player_id": "wr-zachariah-branch",
-      "player_name": "Zachariah Branch",
+      "player_id": "rb-jadarian-price",
+      "player_name": "Jadarian Price",
+      "position": "RB",
+      "pre_draft_alpha": 50.3,
+      "post_draft_alpha": 58.0,
+      "post_draft_delta": 7.7,
+      "delta_reason_codes": [
+        "talent_confirmation:round1_rb_capital",
+        "opportunity_insulation:signal_bonus"
+      ],
+      "draft_round": 1,
+      "draft_pick": 32,
+      "team": "SEA",
+      "talent_confirmation_signal": "strong",
+      "opportunity_insulation_signal": "strong",
+      "short_term_fantasy_runway": "strong",
+      "translator_tags": [
+        "round1_rb_capital",
+        "low_tread_efficiency_profile",
+        "shared_backfield_context_override",
+        "workload_projection_risk",
+        "opportunity_insulation_strong"
+      ],
+      "remaining_risks": [
+        "Never exceeded 125 college touches in a season, increasing workload projection uncertainty.",
+        "Shared backfield dynamics could reduce immediate volume capture."
+      ],
+      "source_profile": "round1",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
+      "player_id": "wr-chris-bell",
+      "player_name": "Chris Bell",
       "position": "WR",
-      "pre_draft_alpha": 58.3,
-      "post_draft_alpha": 57.5,
-      "post_draft_delta": -0.8,
+      "pre_draft_alpha": 58.5,
+      "post_draft_alpha": 57.2,
+      "post_draft_delta": -1.3,
       "delta_reason_codes": [
         "talent_confirmation:round3_skill_capital",
         "opportunity_insulation:signal_bonus",
@@ -440,9 +508,9 @@
         "risk:year1_volume_uncertainty"
       ],
       "draft_round": 3,
-      "draft_pick": 79,
-      "team": "ATL",
-      "talent_confirmation_signal": "strong",
+      "draft_pick": 94,
+      "team": "MIA",
+      "talent_confirmation_signal": "moderate",
       "opportunity_insulation_signal": "limited",
       "short_term_fantasy_runway": "strong",
       "translator_tags": [
@@ -454,11 +522,12 @@
         "year1_volume_uncertainty",
         "landing_spot_role_review",
         "role_path_review",
-        "opportunity_insulation_limited"
+        "opportunity_insulation_limited",
+        "dolphins_multi_pass_catcher_investment"
       ],
       "remaining_risks": [
-        "Usage may be specialized early, creating volatile week-to-week fantasy reliability.",
-        "Round 3 insulation can erode quickly if role translation stalls."
+        "Multiple Day 2 Dolphins pass-catcher additions can constrain Year 1 target share.",
+        "Role clarity may take time to settle across a crowded pass-catching room."
       ],
       "source_profile": "day2",
       "source_status": "canonical_draft_results_reconciled"
@@ -497,80 +566,11 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
-      "player_id": "rb-jadarian-price",
-      "player_name": "Jadarian Price",
-      "position": "RB",
-      "pre_draft_alpha": 48.5,
-      "post_draft_alpha": 56.2,
-      "post_draft_delta": 7.7,
-      "delta_reason_codes": [
-        "talent_confirmation:round1_rb_capital",
-        "opportunity_insulation:signal_bonus"
-      ],
-      "draft_round": 1,
-      "draft_pick": 32,
-      "team": "SEA",
-      "talent_confirmation_signal": "strong",
-      "opportunity_insulation_signal": "strong",
-      "short_term_fantasy_runway": "strong",
-      "translator_tags": [
-        "round1_rb_capital",
-        "low_tread_efficiency_profile",
-        "shared_backfield_context_override",
-        "workload_projection_risk",
-        "opportunity_insulation_strong"
-      ],
-      "remaining_risks": [
-        "Never exceeded 125 college touches in a season, increasing workload projection uncertainty.",
-        "Shared backfield dynamics could reduce immediate volume capture."
-      ],
-      "source_profile": "round1",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
-      "player_id": "wr-chris-bell",
-      "player_name": "Chris Bell",
-      "position": "WR",
-      "pre_draft_alpha": 56.9,
-      "post_draft_alpha": 55.6,
-      "post_draft_delta": -1.3,
-      "delta_reason_codes": [
-        "talent_confirmation:round3_skill_capital",
-        "opportunity_insulation:signal_bonus",
-        "risk:target_room_competition_watch",
-        "risk:year1_volume_uncertainty"
-      ],
-      "draft_round": 3,
-      "draft_pick": 94,
-      "team": "MIA",
-      "talent_confirmation_signal": "moderate",
-      "opportunity_insulation_signal": "limited",
-      "short_term_fantasy_runway": "strong",
-      "translator_tags": [
-        "day2_capital",
-        "round3_capital",
-        "round3_skill_capital",
-        "round3_wr_capital",
-        "target_room_competition_watch",
-        "year1_volume_uncertainty",
-        "landing_spot_role_review",
-        "role_path_review",
-        "opportunity_insulation_limited",
-        "dolphins_multi_pass_catcher_investment"
-      ],
-      "remaining_risks": [
-        "Multiple Day 2 Dolphins pass-catcher additions can constrain Year 1 target share.",
-        "Role clarity may take time to settle across a crowded pass-catching room."
-      ],
-      "source_profile": "day2",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
       "player_id": "wr-germie-bernard",
       "player_name": "Germie Bernard",
       "position": "WR",
-      "pre_draft_alpha": 53.4,
-      "post_draft_alpha": 55.0,
+      "pre_draft_alpha": 55.1,
+      "post_draft_alpha": 56.7,
       "post_draft_delta": 1.6,
       "delta_reason_codes": [
         "talent_confirmation:round2_skill_capital",
@@ -599,6 +599,43 @@
       "remaining_risks": [
         "Steelers WR depth and role assignment can delay stable weekly volume.",
         "Day 2 capital confirms opportunity but does not eliminate Year 1 usage volatility."
+      ],
+      "source_profile": "day2",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
+      "player_id": "wr-antonio-williams",
+      "player_name": "Antonio Williams",
+      "position": "WR",
+      "pre_draft_alpha": 56.8,
+      "post_draft_alpha": 55.5,
+      "post_draft_delta": -1.3,
+      "delta_reason_codes": [
+        "talent_confirmation:round3_skill_capital",
+        "opportunity_insulation:signal_bonus",
+        "risk:target_room_competition_watch",
+        "risk:year1_volume_uncertainty"
+      ],
+      "draft_round": 3,
+      "draft_pick": 71,
+      "team": "WAS",
+      "talent_confirmation_signal": "moderate",
+      "opportunity_insulation_signal": "limited",
+      "short_term_fantasy_runway": "strong",
+      "translator_tags": [
+        "day2_capital",
+        "round3_capital",
+        "round3_skill_capital",
+        "round3_wr_capital",
+        "target_room_competition_watch",
+        "year1_volume_uncertainty",
+        "landing_spot_role_review",
+        "role_path_review",
+        "opportunity_insulation_limited"
+      ],
+      "remaining_risks": [
+        "Target hierarchy outcomes can compress early route and volume certainty.",
+        "Round 3 capital creates more replacement risk than Round 2/1 outcomes."
       ],
       "source_profile": "day2",
       "source_status": "canonical_draft_results_reconciled"
@@ -643,6 +680,43 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
+      "player_id": "wr-ted-hurst",
+      "player_name": "Ted Hurst",
+      "position": "WR",
+      "pre_draft_alpha": 55.2,
+      "post_draft_alpha": 53.9,
+      "post_draft_delta": -1.3,
+      "delta_reason_codes": [
+        "talent_confirmation:round3_skill_capital",
+        "opportunity_insulation:signal_bonus",
+        "risk:target_room_competition_watch",
+        "risk:year1_volume_uncertainty"
+      ],
+      "draft_round": 3,
+      "draft_pick": 84,
+      "team": "TB",
+      "talent_confirmation_signal": "moderate",
+      "opportunity_insulation_signal": "limited",
+      "short_term_fantasy_runway": "strong",
+      "translator_tags": [
+        "day2_capital",
+        "round3_capital",
+        "round3_skill_capital",
+        "round3_wr_capital",
+        "target_room_competition_watch",
+        "year1_volume_uncertainty",
+        "landing_spot_role_review",
+        "role_path_review",
+        "opportunity_insulation_limited"
+      ],
+      "remaining_risks": [
+        "Target hierarchy uncertainty can cap early route-share confidence.",
+        "Round 3 runway can narrow if role specialization is slow to materialize."
+      ],
+      "source_profile": "day2",
+      "source_status": "canonical_draft_results_reconciled"
+    },
+    {
       "player_id": "te-max-klare",
       "player_name": "Max Klare",
       "position": "TE",
@@ -682,11 +756,11 @@
       "source_status": "canonical_draft_results_reconciled"
     },
     {
-      "player_id": "wr-antonio-williams",
-      "player_name": "Antonio Williams",
+      "player_id": "wr-chris-brazzell-ii",
+      "player_name": "Chris Brazzell II",
       "position": "WR",
-      "pre_draft_alpha": 54.7,
-      "post_draft_alpha": 53.4,
+      "pre_draft_alpha": 53.8,
+      "post_draft_alpha": 52.5,
       "post_draft_delta": -1.3,
       "delta_reason_codes": [
         "talent_confirmation:round3_skill_capital",
@@ -695,8 +769,8 @@
         "risk:year1_volume_uncertainty"
       ],
       "draft_round": 3,
-      "draft_pick": 71,
-      "team": "WAS",
+      "draft_pick": 83,
+      "team": "CAR",
       "talent_confirmation_signal": "moderate",
       "opportunity_insulation_signal": "limited",
       "short_term_fantasy_runway": "strong",
@@ -712,45 +786,8 @@
         "opportunity_insulation_limited"
       ],
       "remaining_risks": [
-        "Target hierarchy outcomes can compress early route and volume certainty.",
-        "Round 3 capital creates more replacement risk than Round 2/1 outcomes."
-      ],
-      "source_profile": "day2",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
-      "player_id": "wr-ted-hurst",
-      "player_name": "Ted Hurst",
-      "position": "WR",
-      "pre_draft_alpha": 53.7,
-      "post_draft_alpha": 52.4,
-      "post_draft_delta": -1.3,
-      "delta_reason_codes": [
-        "talent_confirmation:round3_skill_capital",
-        "opportunity_insulation:signal_bonus",
-        "risk:target_room_competition_watch",
-        "risk:year1_volume_uncertainty"
-      ],
-      "draft_round": 3,
-      "draft_pick": 84,
-      "team": "TB",
-      "talent_confirmation_signal": "moderate",
-      "opportunity_insulation_signal": "limited",
-      "short_term_fantasy_runway": "strong",
-      "translator_tags": [
-        "day2_capital",
-        "round3_capital",
-        "round3_skill_capital",
-        "round3_wr_capital",
-        "target_room_competition_watch",
-        "year1_volume_uncertainty",
-        "landing_spot_role_review",
-        "role_path_review",
-        "opportunity_insulation_limited"
-      ],
-      "remaining_risks": [
-        "Target hierarchy uncertainty can cap early route-share confidence.",
-        "Round 3 runway can narrow if role specialization is slow to materialize."
+        "Competition for vertical/secondary targets can compress weekly volume floor.",
+        "Role volatility may persist until route tree and deployment stabilize."
       ],
       "source_profile": "day2",
       "source_status": "canonical_draft_results_reconciled"
@@ -788,43 +825,6 @@
       "remaining_risks": [
         "Backfield role competition can quickly reshape touch expectations.",
         "Round 3 RB capital does not guarantee multi-year workload insulation."
-      ],
-      "source_profile": "day2",
-      "source_status": "canonical_draft_results_reconciled"
-    },
-    {
-      "player_id": "wr-chris-brazzell-ii",
-      "player_name": "Chris Brazzell II",
-      "position": "WR",
-      "pre_draft_alpha": 52.5,
-      "post_draft_alpha": 51.2,
-      "post_draft_delta": -1.3,
-      "delta_reason_codes": [
-        "talent_confirmation:round3_skill_capital",
-        "opportunity_insulation:signal_bonus",
-        "risk:target_room_competition_watch",
-        "risk:year1_volume_uncertainty"
-      ],
-      "draft_round": 3,
-      "draft_pick": 83,
-      "team": "CAR",
-      "talent_confirmation_signal": "moderate",
-      "opportunity_insulation_signal": "limited",
-      "short_term_fantasy_runway": "strong",
-      "translator_tags": [
-        "day2_capital",
-        "round3_capital",
-        "round3_skill_capital",
-        "round3_wr_capital",
-        "target_room_competition_watch",
-        "year1_volume_uncertainty",
-        "landing_spot_role_review",
-        "role_path_review",
-        "opportunity_insulation_limited"
-      ],
-      "remaining_risks": [
-        "Competition for vertical/secondary targets can compress weekly volume floor.",
-        "Role volatility may persist until route tree and deployment stabilize."
       ],
       "source_profile": "day2",
       "source_status": "canonical_draft_results_reconciled"
@@ -945,8 +945,8 @@
       "player_id": "wr-malachi-fields",
       "player_name": "Malachi Fields",
       "position": "WR",
-      "pre_draft_alpha": 46.9,
-      "post_draft_alpha": 45.6,
+      "pre_draft_alpha": 48.0,
+      "post_draft_alpha": 46.7,
       "post_draft_delta": -1.3,
       "delta_reason_codes": [
         "talent_confirmation:round3_skill_capital",

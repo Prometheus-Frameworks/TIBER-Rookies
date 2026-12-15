@@ -6,8 +6,8 @@
       "artifacts": [
         {
           "path": "2026_historical_comps_v0.json",
-          "sha256": "5d2f43eca5db11ac787ec7343a52a1990e3f037f15e218b89c51cfc4eb26756a",
-          "bytes": 128098
+          "sha256": "c0bb74d552b39266b8bc5964c9135afd34fd12a990e43dd480b0ba478f8a5fdb",
+          "bytes": 128090
         }
       ]
     },
@@ -101,7 +101,7 @@
         },
         {
           "path": "2026_manifest.json",
-          "sha256": "c2f6c2d2c8c4a7f8f49a7b4a6de44fb941d40e22deae93991a2d2abe178066a8",
+          "sha256": "cd3c4eaf39ca34fb7634611f1dcecccdc97fcd7b28ddbf8bb7ec101396fcb6e0",
           "bytes": 2793
         },
         {
@@ -111,43 +111,43 @@
         },
         {
           "path": "2026_rookie_alpha_postdraft_role_context_v0.csv",
-          "sha256": "b337703ff8de7f0de891e6f1a42689d7255a1d3b50a718d6e14c0853934d11ef",
-          "bytes": 45594
+          "sha256": "a675d3e0e9620b5233985f6797e566ce70ca0340a5c5923ffa038f2f3df9d68b",
+          "bytes": 85329
         },
         {
           "path": "2026_rookie_alpha_postdraft_role_context_v0.json",
-          "sha256": "205c8d64232f072308f55bd9b163783d86ffa4bcb22131233708877c6e9a907d",
-          "bytes": 97133
+          "sha256": "0bb5b56b9dd77b1fb4a9fd7dc481961c11a38b743e19cc34ec922fffe7398407",
+          "bytes": 156088
         },
         {
           "path": "2026_rookie_alpha_postdraft_team_context_v0.csv",
-          "sha256": "30a18e39a9b7f4791a73e8fa99ae3b5700649f9241c7bef0163c27cec4b13190",
-          "bytes": 32325
+          "sha256": "0a6cc76c9da17eb699e72a47f11a973079a364499d3f2efc77b7365efd03e4be",
+          "bytes": 32203
         },
         {
           "path": "2026_rookie_alpha_postdraft_team_context_v0.json",
-          "sha256": "b5dfc4df994d7d8a3e48e2fcf06af44ce3ac3b1308fbd4111501eec5266f1963",
-          "bytes": 66970
+          "sha256": "9ff46e6c7abfefcfb075f0215c23a8310309d07af5a1fd3df79716cb1f421342",
+          "bytes": 66848
         },
         {
           "path": "2026_rookie_alpha_postdraft_v0.csv",
-          "sha256": "4af6505fb49027d8604bee66d09b7ac3cdbfffed81f5fd7e5bc5542c7eb785ce",
+          "sha256": "25d6f4c4f21a94025a8d63c867c8a8902cb6b1aff0fc66a78f23e5d25392eaae",
           "bytes": 19215
         },
         {
           "path": "2026_rookie_alpha_postdraft_v0.json",
-          "sha256": "cfa6689e7c8ea2031acc8b156fa2c3fd1703ae4d00e8ed881bc351ecf6173271",
+          "sha256": "0833831a1bc8e11ec21637c55ec4d110dd3b663aac87fed33135925cca1c981c",
           "bytes": 40324
         },
         {
           "path": "2026_rookie_alpha_predraft_v0.csv",
-          "sha256": "aef3105e6c2a56aa44dc79c519d61ab0150a47ec66399d84ba86547934050e99",
-          "bytes": 10898
+          "sha256": "aa54799a1c8aa8a9f6fb2f88b863cfb6f412ef5841cb666464b54dd1743ab589",
+          "bytes": 10833
         },
         {
           "path": "2026_rookie_alpha_predraft_v0.json",
-          "sha256": "5a7c6c945ad477c1a54e61e7337e9f5bd6b5e69455669ca4700d7668fe9816e3",
-          "bytes": 191496
+          "sha256": "8edeb2382438a77c09ecfa36389390f98133d9cbee2645156648b51631e7a0d0",
+          "bytes": 170552
         },
         {
           "path": "historical_class_comparison.csv",
@@ -166,18 +166,18 @@
       "artifacts": [
         {
           "path": "2026_manifest.json",
-          "sha256": "0acf361c6d2d8cc6f684026481a5aa279e9f7fa718256fad78da0366d5804413",
+          "sha256": "7111d454c92ce9b4f7d19007a4ec03ea5759b6d13a9b89b9c190130dc8e28843",
           "bytes": 2943
         },
         {
           "path": "2026_rookie_transition_profile_v0.csv",
-          "sha256": "3005bcd6ad4ffc87a312c6926e20c5e3658747012855aa9d8ccfa33d898545e6",
-          "bytes": 63915
+          "sha256": "0018c5758694e4113572e4d8d8fcb4d0f09bb85fc6a091d95078d1d075e994a9",
+          "bytes": 63091
         },
         {
           "path": "2026_rookie_transition_profile_v0.json",
-          "sha256": "c95b941c7855612daccfc2226fc51e0e34dbb2ebe8a2487596675d2522a22f37",
-          "bytes": 155916
+          "sha256": "b510f4a6357bed53c67edcdbb2d1684deb0566690fdbdd3a31c8b9b4aea8eb2e",
+          "bytes": 155030
         }
       ]
     }

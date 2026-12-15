@@ -1,12 +1,12 @@
 {
   "season": 2026,
   "model_version": "rookie-alpha-predraft-v0.5.0",
-  "generated_at": "2026-06-14T13:05:39+00:00",
-  "run_id": "rookie-alpha-2026-2026-06-14T13:05:39+00:00",
+  "generated_at": "2026-12-15T21:21:22+00:00",
+  "run_id": "rookie-alpha-2026-2026-12-15T21:21:22+00:00",
   "input_files": [
     {
       "path": "data/raw/2026_combine_results.json",
-      "sha256": "ae60f401d25e85e4d2faef5e3f6d06f2399e83aeeb570800a7e9d45485b6c9d3",
+      "sha256": "ca63f8a02cc72b0614045b54c056237681f13af5dc074be3a2b41ffe48c51f72",
       "row_count": 98
     },
     {
@@ -16,18 +16,18 @@
     },
     {
       "path": "data/processed/2026_draft_capital_proxy.json",
-      "sha256": "5622f5ab86d8db812a3c98fd67b74960943d687fa323f7e9592533f8d058738f",
+      "sha256": "412610e0aec6490cc5eac3976238b7591047daa4e5273a4a33e1bfc8e7d29fb2",
       "row_count": 101
     },
     {
       "path": "data/processed/2026_prospect_context.json",
-      "sha256": "bdf16633076bb5fb28e9451028fc476fadf6ff727dc06bdb106eb026e741de0e",
+      "sha256": "2c25ef36f24a593974722c25d4963c16abb8349907dd905b80e46dc9589c201c",
       "row_count": 100
     },
     {
       "path": "data/processed/2026_positional_consensus.json",
-      "sha256": "79ffd528aac2e3879ff564205319228d278011baa66c2ef7a295f498e572e5c5",
-      "row_count": 197
+      "sha256": "d3622f943eb703a1aa4db6560c83b9eec9e6f573b4bf680a352384fde9348748",
+      "row_count": 142
     }
   ],
   "coverage_summary": {
@@ -47,18 +47,18 @@
   "output_files": [
     {
       "path": "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
-      "sha256": "5a7c6c945ad477c1a54e61e7337e9f5bd6b5e69455669ca4700d7668fe9816e3"
+      "sha256": "8edeb2382438a77c09ecfa36389390f98133d9cbee2645156648b51631e7a0d0"
     },
     {
       "path": "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.csv",
-      "sha256": "aef3105e6c2a56aa44dc79c519d61ab0150a47ec66399d84ba86547934050e99"
+      "sha256": "aa54799a1c8aa8a9f6fb2f88b863cfb6f412ef5841cb666464b54dd1743ab589"
     }
   ],
   "export_metadata": {
     "season": 2026,
     "model_version": "rookie-alpha-predraft-v0.5.0",
-    "generated_at": "2026-06-14T13:05:39+00:00",
-    "run_id": "rookie-alpha-2026-2026-06-14T13:05:39+00:00",
+    "generated_at": "2026-12-15T21:21:22+00:00",
+    "run_id": "rookie-alpha-2026-2026-12-15T21:21:22+00:00",
     "coverage_summary": {
       "players_total": 48,
       "players_with_any_missing_input": 0,

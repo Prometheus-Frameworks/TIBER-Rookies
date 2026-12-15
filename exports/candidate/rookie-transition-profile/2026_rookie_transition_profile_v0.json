@@ -2,8 +2,8 @@
   "schema_version": "rookie-transition-profile-v0.2.0",
   "artifact_type": "rookie_transition_profile",
   "season": 2026,
-  "generated_at": "2026-07-10T12:00:00+00:00",
-  "run_id": "rookie-transition-profile-2026-2026-07-10T12:00:00+00:00",
+  "generated_at": "2026-12-15T21:21:22+00:00",
+  "run_id": "rookie-transition-profile-2026-2026-12-15T21:21:22+00:00",
   "disclaimer": "This artifact is an evidence consolidation layer. It contains no scores, no rankings, and no predictive claims. It is not Rookie Alpha and does not replace it. See docs/rookie-transition-profile-v0-design.md and docs/rookie-transition-profile-contract.md.",
   "source_files_used": [
     "exports/promoted/rookie-alpha/2026_rookie_alpha_predraft_v0.json",
@@ -17,10 +17,10 @@
     "players_total": 48,
     "players_with_draft_capital": 48,
     "players_with_age_at_entry": 47,
-    "players_with_athletic_testing": 32,
+    "players_with_athletic_testing": 31,
     "players_with_college_production": 48,
     "players_with_official_postdraft_outcome": 48,
-    "players_with_all_families": 32
+    "players_with_all_families": 31
   },
   "rows": [
     {
@@ -40,7 +40,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -52,7 +52,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -65,7 +65,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -78,7 +78,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -88,86 +88,6 @@
           "nfl_team": "ARI",
           "draft_round": 1,
           "overall_pick": 3,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "wr-kc-concepcion",
-      "player_name": "KC Concepcion",
-      "position": "WR",
-      "school": "Texas A&M",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 22,
-          "draft_capital_proxy_0_100": 75.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 21,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": null,
-        "provenance": {
-          "source_type": "unavailable",
-          "source_name": null,
-          "source_url": null,
-          "confidence": null,
-          "confidence_band": null,
-          "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 87.6
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized WR production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "CLE",
-          "draft_round": 1,
-          "overall_pick": 24,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -200,7 +120,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -212,7 +132,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -223,17 +143,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 56.2 from 3 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 56.2 from 3 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 76.16
+          "production_score_0_100": 87.64
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -241,7 +161,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -251,6 +171,86 @@
           "nfl_team": "PHI",
           "draft_round": 1,
           "overall_pick": 20,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "wr-kc-concepcion",
+      "player_name": "KC Concepcion",
+      "position": "WR",
+      "school": "Texas A&M",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 22,
+          "draft_capital_proxy_0_100": 75.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 21,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": null,
+        "provenance": {
+          "source_type": "unavailable",
+          "source_name": null,
+          "source_url": null,
+          "confidence": null,
+          "confidence_band": null,
+          "last_verified_at": null,
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 87.6
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized WR production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "CLE",
+          "draft_round": 1,
+          "overall_pick": 24,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -283,7 +283,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -295,7 +295,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -308,12 +308,12 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 69.44
+          "production_score_0_100": 75.26
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -321,7 +321,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -363,7 +363,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -375,28 +375,25 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
       "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 56.4196,
-          "athletic_source": "RAS_PARTIAL"
-        },
+        "value": null,
         "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_type": "unavailable",
+          "source_name": null,
           "source_url": null,
-          "confidence": 0.7,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 56.4 from 3 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "confidence": null,
+          "confidence_band": null,
+          "last_verified_at": null,
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 68.62
+          "production_score_0_100": 73.78
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -404,7 +401,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -446,7 +443,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -458,7 +455,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -469,11 +466,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -487,7 +484,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -529,7 +526,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -541,7 +538,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -552,11 +549,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -570,7 +567,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -612,7 +609,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -624,7 +621,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -637,7 +634,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -650,7 +647,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -660,255 +657,6 @@
           "nfl_team": "TEN",
           "draft_round": 1,
           "overall_pick": 4,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "te-kenyon-sadiq",
-      "player_name": "Kenyon Sadiq",
-      "position": "TE",
-      "school": "Oregon",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 14,
-          "draft_capital_proxy_0_100": 85.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 21,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 75.6028,
-          "athletic_source": "RAS"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 75.6 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 41.9
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "NYJ",
-          "draft_round": 1,
-          "overall_pick": 16,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "te-eli-stowers",
-      "player_name": "Eli Stowers",
-      "position": "TE",
-      "school": "Vanderbilt",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 61,
-          "draft_capital_proxy_0_100": 55.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 23,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 73.9726,
-          "athletic_source": "RAS"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 74.0 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 58.4
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "PHI",
-          "draft_round": 2,
-          "overall_pick": 54,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "te-sam-roush",
-      "player_name": "Sam Roush",
-      "position": "TE",
-      "school": "Stanford",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 113,
-          "draft_capital_proxy_0_100": 55.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy score inconsistent with the documented big_board_rank band mapping for rank 113 (expected 35, got 55.0); exact derivation for this score is unavailable.",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 22,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 60.366,
-          "athletic_source": "RAS"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 1.0,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 60.4 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 60.48
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "CHI",
-          "draft_round": 3,
-          "overall_pick": 69,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -941,7 +689,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -953,7 +701,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -964,17 +712,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 51.6 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 51.6 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 69.46
+          "production_score_0_100": 81.12
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -982,7 +730,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1008,15 +756,15 @@
       }
     },
     {
-      "player_id": "rb-jonah-coleman",
-      "player_name": "Jonah Coleman",
-      "position": "RB",
-      "school": "Washington",
+      "player_id": "te-eli-stowers",
+      "player_name": "Eli Stowers",
+      "position": "TE",
+      "school": "Vanderbilt",
       "class_year": 2026,
       "draft_capital": {
         "value": {
-          "big_board_rank": 76,
-          "draft_capital_proxy_0_100": 45.0
+          "big_board_rank": 61,
+          "draft_capital_proxy_0_100": 55.0
         },
         "provenance": {
           "source_type": "market_derived_proxy",
@@ -1024,7 +772,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1036,42 +784,128 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
       "athletic_testing": {
-        "value": null,
+        "value": {
+          "athletic_score_0_100": 73.9726,
+          "athletic_source": "RAS"
+        },
         "provenance": {
-          "source_type": "unavailable",
-          "source_name": null,
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
-          "confidence": null,
-          "confidence_band": null,
-          "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 74.0 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 60.64
+          "production_score_0_100": 58.4
         },
         "provenance": {
           "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized RB production score)",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
       "official_postdraft_outcome": {
         "value": {
           "status": "drafted",
-          "nfl_team": "DEN",
-          "draft_round": 4,
-          "overall_pick": 108,
+          "nfl_team": "PHI",
+          "draft_round": 2,
+          "overall_pick": 54,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "te-kenyon-sadiq",
+      "player_name": "Kenyon Sadiq",
+      "position": "TE",
+      "school": "Oregon",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 14,
+          "draft_capital_proxy_0_100": 85.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 21,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": {
+          "athletic_score_0_100": 75.6028,
+          "athletic_source": "RAS"
+        },
+        "provenance": {
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
+          "source_url": null,
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 75.6 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 42.62
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "NYJ",
+          "draft_round": 1,
+          "overall_pick": 16,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1104,7 +938,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1116,7 +950,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1127,17 +961,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 51.9 from 3 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 51.9 from 3 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 55.36
+          "production_score_0_100": 62.14
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -1145,7 +979,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1155,6 +989,89 @@
           "nfl_team": "NYJ",
           "draft_round": 1,
           "overall_pick": 30,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "te-sam-roush",
+      "player_name": "Sam Roush",
+      "position": "TE",
+      "school": "Stanford",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 113,
+          "draft_capital_proxy_0_100": 55.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy score inconsistent with the documented big_board_rank band mapping for rank 113 (expected 35, got 55.0); exact derivation for this score is unavailable.",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 22,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": {
+          "athletic_score_0_100": 60.366,
+          "athletic_source": "RAS"
+        },
+        "provenance": {
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
+          "source_url": null,
+          "confidence": 1.0,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 60.4 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 60.48
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "CHI",
+          "draft_round": 3,
+          "overall_pick": 69,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1187,7 +1104,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1199,7 +1116,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1212,12 +1129,12 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 54.12
+          "production_score_0_100": 57.84
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -1225,7 +1142,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1235,6 +1152,86 @@
           "nfl_team": "MIA",
           "draft_round": 3,
           "overall_pick": 94,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "wr-antonio-williams",
+      "player_name": "Antonio Williams",
+      "position": "WR",
+      "school": "Clemson",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": null,
+          "draft_capital_proxy_0_100": 55.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy score with no recorded big_board_rank on file (rank unknown); score reflects a manual pre-draft classification, not a specific big-board band mapping.",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 22,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": null,
+        "provenance": {
+          "source_type": "unavailable",
+          "source_name": null,
+          "source_url": null,
+          "confidence": null,
+          "confidence_band": null,
+          "last_verified_at": null,
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 62.92
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized WR production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "WAS",
+          "draft_round": 3,
+          "overall_pick": 71,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1267,7 +1264,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1279,7 +1276,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1290,17 +1287,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 56.3 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 56.3 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 49.68
+          "production_score_0_100": 52.68
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -1308,7 +1305,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1318,86 +1315,6 @@
           "nfl_team": "SF",
           "draft_round": 2,
           "overall_pick": 33,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "wr-antonio-williams",
-      "player_name": "Antonio Williams",
-      "position": "WR",
-      "school": "Clemson",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 60,
-          "draft_capital_proxy_0_100": 55.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 22,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": null,
-        "provenance": {
-          "source_type": "unavailable",
-          "source_name": null,
-          "source_url": null,
-          "confidence": null,
-          "confidence_band": null,
-          "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 58.12
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized WR production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "WAS",
-          "draft_round": 3,
-          "overall_pick": 71,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1430,7 +1347,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1442,7 +1359,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1453,17 +1370,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 60.4 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 60.4 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 52.42
+          "production_score_0_100": 55.66
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -1471,7 +1388,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1513,7 +1430,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1525,28 +1442,28 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
       "athletic_testing": {
         "value": {
-          "athletic_score_0_100": 47.4757,
+          "athletic_score_0_100": 47.7978,
           "athletic_source": "RAS"
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 1.0,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 47.5 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 47.8 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 52.86
+          "production_score_0_100": 56.34
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -1554,7 +1471,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1580,14 +1497,14 @@
       }
     },
     {
-      "player_id": "wr-elijah-sarratt",
-      "player_name": "Elijah Sarratt",
-      "position": "WR",
-      "school": "Indiana",
+      "player_id": "rb-mike-washington-jr",
+      "player_name": "Mike Washington Jr.",
+      "position": "RB",
+      "school": "New Mexico State (2024) / Arkansas (2025)",
       "class_year": 2026,
       "draft_capital": {
         "value": {
-          "big_board_rank": 59,
+          "big_board_rank": 63,
           "draft_capital_proxy_0_100": 55.0
         },
         "provenance": {
@@ -1596,7 +1513,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1608,42 +1525,45 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
       "athletic_testing": {
-        "value": null,
+        "value": {
+          "athletic_score_0_100": 69.5937,
+          "athletic_source": "RAS_PARTIAL"
+        },
         "provenance": {
-          "source_type": "unavailable",
-          "source_name": null,
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
-          "confidence": null,
-          "confidence_band": null,
-          "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "confidence": 0.7,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 69.6 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 55.12
+          "production_score_0_100": 41.26
         },
         "provenance": {
           "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized WR production score)",
+          "source_name": "CFBD 2025 season stats (normalized RB production score)",
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
       "official_postdraft_outcome": {
         "value": {
           "status": "drafted",
-          "nfl_team": "BAL",
+          "nfl_team": "LV",
           "draft_round": 4,
-          "overall_pick": 115,
+          "overall_pick": 122,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1676,7 +1596,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1688,7 +1608,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1701,12 +1621,12 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 53.24
+          "production_score_0_100": 56.24
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -1714,7 +1634,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1724,6 +1644,86 @@
           "nfl_team": "CAR",
           "draft_round": 3,
           "overall_pick": 83,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "rb-jonah-coleman",
+      "player_name": "Jonah Coleman",
+      "position": "RB",
+      "school": "Washington",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 76,
+          "draft_capital_proxy_0_100": 45.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 23,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": null,
+        "provenance": {
+          "source_type": "unavailable",
+          "source_name": null,
+          "source_url": null,
+          "confidence": null,
+          "confidence_band": null,
+          "last_verified_at": null,
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 60.64
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized RB production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "DEN",
+          "draft_round": 4,
+          "overall_pick": 108,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1756,7 +1756,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1768,7 +1768,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1779,11 +1779,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -1797,7 +1797,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1839,7 +1839,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1851,7 +1851,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1862,11 +1862,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.5,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (2 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -1880,7 +1880,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -1890,6 +1890,86 @@
           "nfl_team": "JAX",
           "draft_round": 2,
           "overall_pick": 56,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "wr-elijah-sarratt",
+      "player_name": "Elijah Sarratt",
+      "position": "WR",
+      "school": "Indiana",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 59,
+          "draft_capital_proxy_0_100": 55.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 23,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": null,
+        "provenance": {
+          "source_type": "unavailable",
+          "source_name": null,
+          "source_url": null,
+          "confidence": null,
+          "confidence_band": null,
+          "last_verified_at": null,
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 51.58
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized WR production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "BAL",
+          "draft_round": 4,
+          "overall_pick": 115,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -1922,7 +2002,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -1934,7 +2014,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -1945,11 +2025,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -1963,7 +2043,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2005,7 +2085,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2017,7 +2097,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -2028,11 +2108,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -2046,7 +2126,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2056,255 +2136,6 @@
           "nfl_team": "LAR",
           "draft_round": 2,
           "overall_pick": 61,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "rb-mike-washington-jr",
-      "player_name": "Mike Washington Jr.",
-      "position": "RB",
-      "school": "New Mexico State (2024) / Arkansas (2025)",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 63,
-          "draft_capital_proxy_0_100": 55.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy mapped from seeded big_board_rank bands (1-10=95,11-20=85,21-32=75,33-50=65,51-75=55,76-100=45,101-150=35,151+=25)",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 23,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 69.5937,
-          "athletic_source": "RAS_PARTIAL"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 0.7,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 69.6 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 34.26
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized RB production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "LV",
-          "draft_round": 4,
-          "overall_pick": 122,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "te-daequan-wright",
-      "player_name": "Dae'Quan Wright",
-      "position": "TE",
-      "school": "Mississippi",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": null,
-          "draft_capital_proxy_0_100": 25.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy score with no recorded big_board_rank on file (rank unknown); score reflects a manual pre-draft classification, not a specific big-board band mapping.",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 22,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 45.8929,
-          "athletic_source": "COMBINE_FALLBACK"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 0.4,
-          "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 58.4
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "udfa_signed",
-          "nfl_team": "PHI",
-          "draft_round": null,
-          "overall_pick": null,
-          "is_udfa": true,
-          "source_status": "external_verified",
-          "upstream_provenance_status": null
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "Eagles announced Wright among their signed undrafted free agents.",
-          "source_url": "https://www.philadelphiaeagles.com/news/eagles-sign-eight-undrafted-free-agents",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": null,
-          "notes": "last_verified_at is null: no per-row source verification timestamp exists in data/processed/{season}_day3_udfa_draft_result_profiles.json, and the artifact's own generation date is not a substitute for one."
-        }
-      }
-    },
-    {
-      "player_id": "te-eli-raridon",
-      "player_name": "Eli Raridon",
-      "position": "TE",
-      "school": "Notre Dame",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 123,
-          "draft_capital_proxy_0_100": 45.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy score inconsistent with the documented big_board_rank band mapping for rank 123 (expected 35, got 45.0); exact derivation for this score is unavailable.",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 22,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 52.766,
-          "athletic_source": "RAS"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 52.8 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 47.96
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "NE",
-          "draft_round": 3,
-          "overall_pick": 95,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -2337,7 +2168,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2349,7 +2180,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -2360,17 +2191,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 33.1 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 33.1 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 53.2
+          "production_score_0_100": 57.2
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -2378,7 +2209,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2388,6 +2219,172 @@
           "nfl_team": "SEA",
           "draft_round": 1,
           "overall_pick": 32,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "te-eli-raridon",
+      "player_name": "Eli Raridon",
+      "position": "TE",
+      "school": "Notre Dame",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 123,
+          "draft_capital_proxy_0_100": 45.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy score inconsistent with the documented big_board_rank band mapping for rank 123 (expected 35, got 45.0); exact derivation for this score is unavailable.",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 22,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": {
+          "athletic_score_0_100": 52.766,
+          "athletic_source": "RAS"
+        },
+        "provenance": {
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
+          "source_url": null,
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 52.8 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 47.96
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "NE",
+          "draft_round": 3,
+          "overall_pick": 95,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "wr-malachi-fields",
+      "player_name": "Malachi Fields",
+      "position": "WR",
+      "school": "Notre Dame",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": null,
+          "draft_capital_proxy_0_100": 55.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy score with no recorded big_board_rank on file (rank unknown); score reflects a manual pre-draft classification, not a specific big-board band mapping.",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 24,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": {
+          "athletic_score_0_100": 45.0002,
+          "athletic_source": "RAS"
+        },
+        "provenance": {
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
+          "source_url": null,
+          "confidence": 1.0,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 45.0 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 47.26
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized WR production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "NYG",
+          "draft_round": 3,
+          "overall_pick": 74,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -2420,7 +2417,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2432,7 +2429,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -2443,11 +2440,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -2461,7 +2458,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2503,7 +2500,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2528,7 +2525,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -2541,7 +2538,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2567,15 +2564,15 @@
       }
     },
     {
-      "player_id": "wr-malachi-fields",
-      "player_name": "Malachi Fields",
-      "position": "WR",
-      "school": "Notre Dame",
+      "player_id": "te-daequan-wright",
+      "player_name": "Dae'Quan Wright",
+      "position": "TE",
+      "school": "Mississippi",
       "class_year": 2026,
       "draft_capital": {
         "value": {
           "big_board_rank": null,
-          "draft_capital_proxy_0_100": 55.0
+          "draft_capital_proxy_0_100": 25.0
         },
         "provenance": {
           "source_type": "market_derived_proxy",
@@ -2583,69 +2580,69 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
       "age_at_entry": {
-        "value": 24,
+        "value": 22,
         "provenance": {
           "source_type": "measured_identity_fact",
           "source_name": "dob from data/processed/2026_prospect_context.json",
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
       "athletic_testing": {
         "value": {
-          "athletic_score_0_100": 44.6698,
-          "athletic_source": "RAS"
+          "athletic_score_0_100": 45.8929,
+          "athletic_source": "COMBINE_FALLBACK"
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
-          "confidence": 1.0,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 44.7 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "confidence": 0.4,
+          "confidence_band": "LOW",
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 44.98
+          "production_score_0_100": 58.4
         },
         "provenance": {
           "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized WR production score)",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
       "official_postdraft_outcome": {
         "value": {
-          "status": "drafted",
-          "nfl_team": "NYG",
-          "draft_round": 3,
-          "overall_pick": 74,
-          "is_udfa": false,
+          "status": "udfa_signed",
+          "nfl_team": "PHI",
+          "draft_round": null,
+          "overall_pick": null,
+          "is_udfa": true,
           "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
+          "upstream_provenance_status": null
         },
         "provenance": {
           "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "source_name": "Eagles announced Wright among their signed undrafted free agents.",
+          "source_url": "https://www.philadelphiaeagles.com/news/eagles-sign-eight-undrafted-free-agents",
           "confidence": 0.95,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
+          "last_verified_at": null,
+          "notes": "last_verified_at is null: no per-row source verification timestamp exists in data/processed/{season}_day3_udfa_draft_result_profiles.json, and the artifact's own generation date is not a substitute for one."
         }
       }
     },
@@ -2666,7 +2663,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2678,7 +2675,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -2689,11 +2686,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -2707,7 +2704,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2749,7 +2746,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2761,7 +2758,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -2774,12 +2771,12 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 43.7
+          "production_score_0_100": 45.38
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -2787,7 +2784,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2797,89 +2794,6 @@
           "nfl_team": "LAC",
           "draft_round": 4,
           "overall_pick": 105,
-          "is_udfa": false,
-          "source_status": "external_verified",
-          "upstream_provenance_status": "source_verified"
-        },
-        "provenance": {
-          "source_type": "official_draft_result",
-          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
-          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
-          "confidence": 0.95,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-05-17",
-          "notes": null
-        }
-      }
-    },
-    {
-      "player_id": "te-marlin-klein",
-      "player_name": "Marlin Klein",
-      "position": "TE",
-      "school": "Michigan",
-      "class_year": 2026,
-      "draft_capital": {
-        "value": {
-          "big_board_rank": 185,
-          "draft_capital_proxy_0_100": 55.0
-        },
-        "provenance": {
-          "source_type": "market_derived_proxy",
-          "source_name": "Temporary pre-draft proxy score inconsistent with the documented big_board_rank band mapping for rank 185 (expected 25, got 55.0); exact derivation for this score is unavailable.",
-          "source_url": null,
-          "confidence": 0.65,
-          "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
-        }
-      },
-      "age_at_entry": {
-        "value": 23,
-        "provenance": {
-          "source_type": "measured_identity_fact",
-          "source_name": "dob from data/processed/2026_prospect_context.json",
-          "source_url": null,
-          "confidence": 0.9,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
-        }
-      },
-      "athletic_testing": {
-        "value": {
-          "athletic_score_0_100": 46.0878,
-          "athletic_source": "RAS"
-        },
-        "provenance": {
-          "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
-          "source_url": null,
-          "confidence": 1.0,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": "RAS 46.1 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
-        }
-      },
-      "college_production": {
-        "value": {
-          "production_score_0_100": 37.06
-        },
-        "provenance": {
-          "source_type": "measured_production_stats",
-          "source_name": "CFBD 2025 season stats (normalized TE production score)",
-          "source_url": null,
-          "confidence": 0.85,
-          "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
-          "notes": null
-        }
-      },
-      "official_postdraft_outcome": {
-        "value": {
-          "status": "drafted",
-          "nfl_team": "HOU",
-          "draft_round": 2,
-          "overall_pick": 59,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -2912,7 +2826,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -2924,7 +2838,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -2935,17 +2849,17 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 45.3 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 45.3 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
         "value": {
-          "production_score_0_100": 48.48
+          "production_score_0_100": 52.08
         },
         "provenance": {
           "source_type": "measured_production_stats",
@@ -2953,7 +2867,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -2963,6 +2877,89 @@
           "nfl_team": "MIA",
           "draft_round": 5,
           "overall_pick": 177,
+          "is_udfa": false,
+          "source_status": "external_verified",
+          "upstream_provenance_status": "source_verified"
+        },
+        "provenance": {
+          "source_type": "official_draft_result",
+          "source_name": "NBC Sports ProFootballTalk 2026 NFL Draft picks full tracker, published 2026-04-25",
+          "source_url": "https://www.nbcsports.com/nfl/profootballtalk/news/2026-nfl-draft-picks-full-tracker-of-every-selection-rounds-1-7",
+          "confidence": 0.95,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-05-17",
+          "notes": null
+        }
+      }
+    },
+    {
+      "player_id": "te-marlin-klein",
+      "player_name": "Marlin Klein",
+      "position": "TE",
+      "school": "Michigan",
+      "class_year": 2026,
+      "draft_capital": {
+        "value": {
+          "big_board_rank": 185,
+          "draft_capital_proxy_0_100": 55.0
+        },
+        "provenance": {
+          "source_type": "market_derived_proxy",
+          "source_name": "Temporary pre-draft proxy score inconsistent with the documented big_board_rank band mapping for rank 185 (expected 25, got 55.0); exact derivation for this score is unavailable.",
+          "source_url": null,
+          "confidence": 0.65,
+          "confidence_band": "MEDIUM",
+          "last_verified_at": "2026-12-15",
+          "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
+        }
+      },
+      "age_at_entry": {
+        "value": 23,
+        "provenance": {
+          "source_type": "measured_identity_fact",
+          "source_name": "dob from data/processed/2026_prospect_context.json",
+          "source_url": null,
+          "confidence": 0.9,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
+        }
+      },
+      "athletic_testing": {
+        "value": {
+          "athletic_score_0_100": 46.0878,
+          "athletic_source": "RAS"
+        },
+        "provenance": {
+          "source_type": "measured_combine",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
+          "source_url": null,
+          "confidence": 1.0,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": "RAS 46.1 from 5 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+        }
+      },
+      "college_production": {
+        "value": {
+          "production_score_0_100": 37.06
+        },
+        "provenance": {
+          "source_type": "measured_production_stats",
+          "source_name": "CFBD 2025 season stats (normalized TE production score)",
+          "source_url": null,
+          "confidence": 0.85,
+          "confidence_band": "HIGH",
+          "last_verified_at": "2026-12-15",
+          "notes": null
+        }
+      },
+      "official_postdraft_outcome": {
+        "value": {
+          "status": "drafted",
+          "nfl_team": "HOU",
+          "draft_round": 2,
+          "overall_pick": 59,
           "is_udfa": false,
           "source_status": "external_verified",
           "upstream_provenance_status": "source_verified"
@@ -2995,7 +2992,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3007,7 +3004,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3018,11 +3015,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.4,
           "confidence_band": "LOW",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Partial combine (1 metrics, no explosive drills) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -3036,7 +3033,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3078,7 +3075,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3090,7 +3087,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3103,7 +3100,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -3116,7 +3113,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3158,7 +3155,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3170,7 +3167,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3181,12 +3178,12 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 65.6 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 65.6 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
@@ -3199,7 +3196,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3241,7 +3238,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3253,7 +3250,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3264,12 +3261,12 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 49.5 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 49.5 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
@@ -3282,7 +3279,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3324,7 +3321,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3336,7 +3333,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3347,12 +3344,12 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 56.6 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 56.6 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
@@ -3365,7 +3362,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3407,7 +3404,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3419,7 +3416,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3432,7 +3429,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -3445,7 +3442,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3487,7 +3484,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3499,7 +3496,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3510,12 +3507,12 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 58.4 from 3 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 58.4 from 3 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
@@ -3528,7 +3525,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3570,7 +3567,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3582,7 +3579,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3595,7 +3592,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -3608,7 +3605,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3650,7 +3647,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3662,7 +3659,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3675,7 +3672,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -3688,7 +3685,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3730,7 +3727,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3742,7 +3739,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3753,11 +3750,11 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "RAS 39.5 from 3 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
@@ -3771,7 +3768,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3813,7 +3810,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3825,7 +3822,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3836,12 +3833,12 @@
         },
         "provenance": {
           "source_type": "measured_combine",
-          "source_name": "RAS/SPORQ blend per scripts/compute_rookie_alpha.py",
+          "source_name": "RAS per scripts/compute_rookie_alpha.py",
           "source_url": null,
           "confidence": 0.7,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
-          "notes": "Partial RAS 56.9 from 4 combine metrics (no SPORQ supplement) Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
+          "last_verified_at": "2026-12-15",
+          "notes": "Partial RAS 56.9 from 4 combine metrics Caveat: this is an in-house composite, not the Kent Lee Platte RAS percentile the field name may suggest \u2014 see docs/athletic-score-normalization-audit.md."
         }
       },
       "college_production": {
@@ -3854,7 +3851,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
@@ -3896,7 +3893,7 @@
           "source_url": null,
           "confidence": 0.65,
           "confidence_band": "MEDIUM",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Temporary pre-draft market-investment proxy. Not equivalent to realized NFL draft capital \u2014 see docs/export-contract.md 2026 proxy rule."
         }
       },
@@ -3908,7 +3905,7 @@
           "source_url": null,
           "confidence": 0.9,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": "Computed via age_from_dob(dob, season): exact age as of September 1 of the season."
         }
       },
@@ -3921,7 +3918,7 @@
           "confidence": null,
           "confidence_band": null,
           "last_verified_at": null,
-          "notes": "No usable RAS/SPORQ combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
+          "notes": "No usable RAS combine data. Rookie Alpha uses a neutral default score (NEUTRAL_DEFAULT) internally for scoring purposes only; that placeholder is not evidence and is intentionally omitted from this artifact."
         }
       },
       "college_production": {
@@ -3934,7 +3931,7 @@
           "source_url": null,
           "confidence": 0.85,
           "confidence_band": "HIGH",
-          "last_verified_at": "2026-07-10",
+          "last_verified_at": "2026-12-15",
           "notes": null
         }
       },
