@@ -6,6 +6,7 @@ import shutil
 import tempfile
 from pathlib import Path
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('reconstruction', ROOT / 'scripts/build_2024_reconstruction.py')
@@ -17,6 +18,13 @@ REMOVED_TSV = 'data/historical/sporq_raw_wr.tsv'
 OCTOBER_LEDGER_METADATA_BINDING_SHA256 = '3e104c1b7e2a58f8ec83fa507dfb859a7dbdefa4d04e30db33b651003d155e9c'
 OCTOBER_ALPHA_SCRIPT_SHA256 = 'a7d33fc19212955912635fcfaea3ab5380350dcddf36e5af17007491e11737f6'
 OCTOBER_REMOVED_TSV_SHA256 = '5a5ea28442a0998fd8e7e014cf1b313cf98bf4f428a2bd3efc9094ca18df9a1f'
+CONTEXT_2024 = 'data/processed/2024_prospect_context.json'
+EXPORT_2024 = 'exports/promoted/rookie-alpha/2024_rookie_alpha_predraft_v0.json'
+OCTOBER_CONTEXT_2024_SHA256 = 'a3ff0c423b262e29395afb0b463325c16eb7259c6f36f49d5bcbf5a3a1b6465a'
+OCTOBER_EXPORT_2024_SHA256 = '2dffd50acbf9d6a63ec83a529b6102d2d01ef4324f97c77ad4c255a55a3d162c'
+# December 15, 2026 receipt values (validation_v1.json, #319), before the 2022-2025 regrade.
+REPAIR_LEDGER_METADATA_BINDING_SHA256 = '52f1ee78cbdeb476d329d18160d09810e77ab95d9082f4f232b6227a38941c5d'
+REPAIR_ALPHA_SCRIPT_SHA256 = 'b003aef677e287faf84a9e644d331031c0a8bc0ff3a6f93e99b37d0f962029c7'
 RESTRICTED_LEGACY_ALPHA_IDS = ('rb-trey-benson', 'rb-marshawn-lloyd', 'rb-blake-corum')
 
 
@@ -532,6 +540,8 @@ class ReconstructionAdmissionTests(unittest.TestCase):
         facts['repo_file_bindings'] = {
             **facts['repo_file_bindings'],
             'scripts/compute_rookie_alpha.py': OCTOBER_ALPHA_SCRIPT_SHA256,
+            CONTEXT_2024: OCTOBER_CONTEXT_2024_SHA256,
+            EXPORT_2024: OCTOBER_EXPORT_2024_SHA256,
             REMOVED_TSV: OCTOBER_REMOVED_TSV_SHA256,
         }
         digest = hashlib.sha256(json.dumps(
@@ -578,24 +588,75 @@ class ReconstructionAdmissionTests(unittest.TestCase):
                 text = (ROOT / 'data/historical/reconstruction_2024' / name).read_text()
                 self.assertNotIn('sporq', text.lower())
 
-    def test_restricted_legacy_alpha_scores_are_withheld_by_id(self):
+    def test_regrade_rebind_changes_only_three_repository_bindings(self):
+        # Restoring the #319 bindings for the producer, the 2024 context and the 2024
+        # export gives back the #319 digest, so the regrade touched no other metadata.
+        facts = copy.deepcopy(self.facts)
+        facts['repo_file_bindings'] = {
+            **facts['repo_file_bindings'],
+            'scripts/compute_rookie_alpha.py': REPAIR_ALPHA_SCRIPT_SHA256,
+            CONTEXT_2024: OCTOBER_CONTEXT_2024_SHA256,
+            EXPORT_2024: OCTOBER_EXPORT_2024_SHA256,
+        }
+        digest = hashlib.sha256(json.dumps(
+            {key: facts[key] for key in module.LEDGER_METADATA_FIELDS},
+            sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+        self.assertEqual(digest, REPAIR_LEDGER_METADATA_BINDING_SHA256)
+        self.assertNotEqual(digest, module.LEDGER_METADATA_BINDING_SHA256)
+
+    def test_bound_2024_export_has_no_restricted_athletic_source(self):
+        export = json.loads((ROOT / EXPORT_2024).read_text())
+        for row in export['players']:
+            with self.subTest(player_id=row['player_id']):
+                self.assertNotIn(row['scores']['athletic_source'], module.RESTRICTED_ATHLETIC_SOURCES)
+                self.assertFalse(any(metric.get('metric') == 'sporq_percentile'
+                                     for metric in row.get('exceptional_metrics') or []))
+
+    def test_regraded_legacy_alpha_scores_come_from_the_bound_export(self):
+        export = {row['player_id']: row for row in json.loads((ROOT / EXPORT_2024).read_text())['players']}
         coverage = module.build(self.facts)['coverage_matrix_v0.json']
+        self.assertEqual(coverage['model']['existing_export_run_id'],
+                         json.loads((ROOT / EXPORT_2024).read_text())['run_id'])
         rows = {row['player_id']: row for row in coverage['players']}
+        self.assertEqual(module.REGRADED_LEGACY_ALPHA_IDS, frozenset(RESTRICTED_LEGACY_ALPHA_IDS))
         for pid in RESTRICTED_LEGACY_ALPHA_IDS:
             with self.subTest(player_id=pid):
                 row = rows[pid]
-                self.assertTrue(row['legacy_alpha_row_present'])
-                self.assertIsNone(row['legacy_alpha_score'])
-                self.assertEqual(row['legacy_alpha_qualification'], 'withheld_restricted_athletic_input')
-                self.assertEqual(row['legacy_alpha_withheld_reason'], module.LEGACY_ALPHA_WITHHELD_REASON)
+                self.assertEqual(row['legacy_alpha_score'], export[pid]['scores']['rookie_alpha_0_100'])
+                self.assertEqual(row['legacy_alpha_qualification'], 'unqualified_existing_output_preserved')
+                self.assertIsNone(row['legacy_alpha_withheld_reason'])
+                self.assertEqual(row['legacy_alpha_regrade_note'], module.LEGACY_ALPHA_REGRADE_NOTE)
         preserved = [row for pid, row in rows.items()
                      if row['legacy_alpha_row_present'] and pid not in RESTRICTED_LEGACY_ALPHA_IDS]
         self.assertEqual(len(preserved), 12)
         for row in preserved:
             with self.subTest(player_id=row['player_id']):
-                self.assertIsInstance(row['legacy_alpha_score'], float)
+                self.assertEqual(row['legacy_alpha_score'], export[row['player_id']]['scores']['rookie_alpha_0_100'])
                 self.assertEqual(row['legacy_alpha_qualification'], 'unqualified_existing_output_preserved')
                 self.assertIsNone(row['legacy_alpha_withheld_reason'])
+                self.assertIsNone(row['legacy_alpha_regrade_note'])
+
+    def test_restricted_athletic_source_in_export_is_still_withheld(self):
+        # Guard: if a restricted athletic source ever reappears in the bound export,
+        # the matrix withholds the number instead of republishing it.
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for relative in [*self.facts['repo_file_bindings'], 'data/historical/reconstruction_2024/source_facts_v0.json']:
+                target = root / relative
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / relative, target)
+            export = json.loads((root / EXPORT_2024).read_text())
+            for row in export['players']:
+                if row['player_id'] == 'rb-trey-benson':
+                    row['scores']['athletic_source'] = 'RAS_SPORQ_BLEND'
+            (root / EXPORT_2024).write_text(json.dumps(export))
+            with mock.patch.object(module, 'validate_facts'):
+                coverage = module.build(self.facts, root=root)['coverage_matrix_v0.json']
+        row = next(row for row in coverage['players'] if row['player_id'] == 'rb-trey-benson')
+        self.assertIsNone(row['legacy_alpha_score'])
+        self.assertEqual(row['legacy_alpha_qualification'], 'withheld_restricted_athletic_input')
+        self.assertEqual(row['legacy_alpha_withheld_reason'], module.LEGACY_ALPHA_WITHHELD_REASON)
+        self.assertIsNone(row['legacy_alpha_regrade_note'])
 
     def test_mhj_testing_is_plain_unavailable_in_matrix(self):
         coverage = module.build(self.facts)['coverage_matrix_v0.json']

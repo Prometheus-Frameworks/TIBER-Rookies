@@ -3,7 +3,7 @@
   "status": "unpromoted_candidate_pending_independent_review",
   "promotable": false,
   "base_commit": "e78df9df32adb6568ccfbe8ff2b7210d9d99e8a6",
-  "source_facts_sha256": "ab9890c559ff5f5c60ccc7f9e3c6e2e4932171661bcd2ce4fe14efec475e8024",
+  "source_facts_sha256": "ad56f5fd64237951eafadf730d4019d4f4983a43f92eb573f5b94f2905ba590b",
   "artifact": "2024_input_integrity_audit_v0",
   "summary": {
     "legacy_rows": 15,
