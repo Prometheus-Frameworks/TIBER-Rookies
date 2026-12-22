@@ -6,6 +6,8 @@ TIBER-Rookies is the **authoritative Rookie Alpha producer lab** and now also ha
 
 It is intentionally not a full draft room, not a live backend, and not a runtime dependency for TIBER-Fantasy.
 
+[**2027 NFL Draft working board**](docs/2027-draft-board/README.md) · WR profiles, entry status and dated research snapshots. The board is under review and carries no Rookie Alpha grades.
+
 ## External source hygiene
 
 TIBER-Rookies uses external analyst commentary only as qualitative context unless explicit written permission/licensing is documented. Do not scrape, copy, store, or model on third-party proprietary/paywalled analyst content.
