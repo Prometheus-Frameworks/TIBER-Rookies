@@ -1,0 +1,120 @@
+{
+  "wr-reed-harris-arizona-state": {
+    "entry": "The Arizona Republic reported a draft announcement on Dec 18. League confirmation is still open.",
+    "entryLinks": [
+      {
+        "label": "Arizona Republic",
+        "url": "https://sports.yahoo.com/nfl/articles/asu-football-standout-decides-declare-232855914.html"
+      }
+    ],
+    "production": {
+      "games": 12,
+      "yards": 1332,
+      "removed": [
+        {
+          "opponent": "Texas A&M",
+          "yards": 189
+        },
+        {
+          "opponent": "Arizona",
+          "yards": 173
+        }
+      ]
+    },
+    "finding": "Arizona State counted 23 targets against Arizona. That volume could explain part of his production. The box score cannot establish separation.",
+    "nextQuestion": "Against Arizona, Texas A&M and a quieter opponent, did Harris get open early or rely on late contested throws?",
+    "evidenceLinks": [
+      {
+        "label": "Arizona State notes",
+        "url": "https://thesundevils.com/sun-devil-football-postgame-notes-2026-territorial-cup"
+      },
+      {
+        "label": "Arizona recap",
+        "url": "https://thesundevils.com/news/2026/11/28/harris-caps-historic-season-but-football-falls-to-wildcats-in-100th-territorial-cup"
+      }
+    ],
+    "ordinaryEarliestYear": null
+  },
+  "wr-jeremiah-smith-ohio-state": {
+    "entry": "Eleven Warriors reported his decision was pending on Dec 20. The board has no verified declaration.",
+    "entryLinks": [
+      {
+        "label": "Eleven Warriors",
+        "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166374/jeremiah-smith-luke-montgomery-austin-siereveld-among-ohio-state-players-still-mulling-nfl-draft-decisions"
+      }
+    ],
+    "production": {
+      "games": 12,
+      "yards": 1572,
+      "removed": [
+        {
+          "opponent": "Illinois",
+          "yards": 217
+        },
+        {
+          "opponent": "Iowa",
+          "yards": 206
+        }
+      ]
+    },
+    "finding": "Smith gained 82 more yards against Nebraska than USC. Deeper catch locations accounted for an estimated 64. Remove his 67-yard touchdown and the gap falls to 15 yards.",
+    "nextQuestion": "On the three Nebraska catches at least 30 yards downfield, who created the opening? Compare the releases with USC and include missed deep throws.",
+    "evidenceLinks": [
+      {
+        "label": "Ohio State",
+        "url": "https://ohiostatebuckeyes.com/sports/football/roster/jeremiah-smith/13335"
+      },
+      {
+        "label": "Nebraska gamebook",
+        "url": "https://ohiostatebuckeyes.com/sports/football/stats/2026/nebraska/boxscore/22224"
+      },
+      {
+        "label": "USC gamebook",
+        "url": "https://ohiostatebuckeyes.com/sports/football/stats/2026/usc/boxscore/22221"
+      }
+    ],
+    "ordinaryEarliestYear": null
+  },
+  "wr-mario-craver-texas-a-m": {
+    "entry": "Aggies Wire reported plans to enter the transfer portal on Dec 22. His destination and draft plans remain open.",
+    "entryLinks": [
+      {
+        "label": "Aggies Wire",
+        "url": "https://sports.yahoo.com/college-football/articles/texas-m-junior-wr-plans-165620616.html"
+      }
+    ],
+    "production": null,
+    "finding": "Texas A&M lists Mississippi State as his previous school. Keep the school recorded at the cutoff. A new destination would require another identity check.",
+    "nextQuestion": "Is there a verified transfer, return to school or draft announcement that changes the timeline?",
+    "evidenceLinks": [
+      {
+        "label": "Texas A&M bio",
+        "url": "https://12thman.com/sports/football/roster/season/2026/player/mario-craver"
+      }
+    ],
+    "ordinaryEarliestYear": null
+  },
+  "wr-malachi-toney-miami": {
+    "entry": "Miami places him in the 2025 signing class. Under the ordinary three-year rule, 2028 is the earliest expected draft year.",
+    "entryLinks": [
+      {
+        "label": "Miami bio",
+        "url": "https://miamihurricanes.com/sports/football/roster/player/malachi-toney"
+      },
+      {
+        "label": "NFL draft rules",
+        "url": "https://operations.nfl.com/calendar-events/nfl-draft/nfl-draft-rules"
+      }
+    ],
+    "production": null,
+    "finding": "The discovery process can flag younger breakouts. The seed uses Miami (FL) and the pool uses Miami. The school labels are compatible, but the proposed link is unverified.",
+    "nextQuestion": "Has new school or league evidence changed his timeline? Otherwise, revisit him in the next draft cycle.",
+    "evidenceLinks": [
+      {
+        "label": "Discovery criteria",
+        "url": "https://github.com/Prometheus-Frameworks/TIBER-Rookies/blob/57908d14f42ba740270bd5e242813a9fbf7e0e85/docs/prospect-discovery-pipeline-design.md"
+      }
+    ],
+    "ordinaryEarliestYear": 2028
+  }
+}
