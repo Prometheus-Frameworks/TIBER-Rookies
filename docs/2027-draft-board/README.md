@@ -4,6 +4,8 @@
 
 **December 22, 2026 · Opening review.** Four WRs screened, two profiles to study, one reported declaration. All four remain ungraded. This is a partial watchlist in review. Row order carries no rank.
 
+**[Open the Smith and Harris film queue](scouting-queue.md)** · Game clocks, comparison plays and review instructions. The December 22 snapshot remains frozen.
+
 ## Who warrants a profile?
 
 | Receiver | Entry evidence | First read | What would move the evaluation? |

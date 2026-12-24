@@ -1,0 +1,43 @@
+{
+  "board_date": "2026-12-22",
+  "review_date": "2026-12-24",
+  "research": "https://github.com/Prometheus-Frameworks/TIBER-Research/issues/211#issuecomment-7964408676",
+  "cases": [
+    {
+      "pool_id": "wr-jeremiah-smith-ohio-state",
+      "stage": "film_ready",
+      "question": "Does Smith make his defender turn before the space opens, or does help leave first?",
+      "entry_check": "Decision still unverified in this review",
+      "entry_source": "https://sports.yahoo.com/college-football/articles/know-jeremiah-smiths-future-wide-194252396.html",
+      "regular_season": {
+        "through": "2026-11-28",
+        "receptions": 94,
+        "receiving_yards": 1572,
+        "receiving_touchdowns": 20,
+        "source": "https://ohiostatebuckeyes.com/sports/football/roster/jeremiah-smith/13335"
+      },
+      "film": "scouting-queue.md#jeremiah-smith",
+      "next_check": "Compare the two throws from OSU25, then look for the same separation against USC.",
+      "review_evidence": null,
+      "decision": null
+    },
+    {
+      "pool_id": "wr-reed-harris-arizona-state",
+      "stage": "film_ready",
+      "question": "Is Harris already open when the passer commits, or does he need to win at the catch point?",
+      "entry_check": "Arizona State confirms a December 18 declaration. League confirmation remains open.",
+      "entry_source": "https://thesundevils.com/news/2026/12/19/football-heads-to-louisiana-for-first-time-to-take-part-in-50th-independence-bowl",
+      "regular_season": {
+        "through": "2026-11-28",
+        "receptions": 82,
+        "receiving_yards": 1332,
+        "receiving_touchdowns": 13,
+        "source": "https://thesundevils.com/news/2026/12/19/football-heads-to-louisiana-for-first-time-to-take-part-in-50th-independence-bowl"
+      },
+      "film": "scouting-queue.md#reed-harris",
+      "next_check": "Compare three goal-line throws against Arizona. Test that read against BYU and Texas A&M.",
+      "review_evidence": null,
+      "decision": null
+    }
+  ]
+}
