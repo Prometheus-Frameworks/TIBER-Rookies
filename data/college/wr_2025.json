@@ -1,0 +1,437 @@
+[
+  {
+    "id": "wr-arian-smith",
+    "name": "Arian Smith",
+    "first_year": 2020,
+    "bio_url": "https://georgiadogs.com/sports/football/roster/arian-smith/8124",
+    "note": "",
+    "history": [
+      {"year": 2020, "school": "Georgia", "games": 3, "team_games": 9, "rec": 1, "yards": 31, "td": 1, "team_yards": 2095, "team_att": 267, "active_team_yards": 839, "active_team_att": 82, "player_url": "https://cfbstats.com/2020/player/257/1111374/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/257/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Georgia", "games": 4, "team_games": 12, "rec": 3, "yards": 102, "td": 2, "team_yards": 2883, "team_att": 302, "active_team_yards": 1009, "active_team_att": 101, "player_url": "https://cfbstats.com/2021/player/257/1111374/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/257/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Georgia", "games": 8, "team_games": 12, "rec": 2, "yards": 59, "td": 0, "team_yards": 3430, "team_att": 401, "active_team_yards": 2028, "active_team_att": 255, "player_url": "https://cfbstats.com/2022/player/257/1111374/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/257/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Georgia", "games": 12, "team_games": 12, "rec": 6, "yards": 90, "td": 1, "team_yards": 3730, "team_att": 399, "player_url": "https://cfbstats.com/2023/player/257/1111374/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/257/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Georgia", "games": 12, "team_games": 12, "rec": 42, "yards": 709, "td": 4, "team_yards": 3564, "team_att": 451, "active_team_yards": 3564, "active_team_att": 451, "player_url": "https://cfbstats.com/2024/player/257/1111374/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/257/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-chimere-dike",
+    "name": "Chimere Dike",
+    "first_year": 2020,
+    "bio_url": "https://floridagators.com/sports/football/roster/chimere-dike/16771",
+    "note": "Chimere Dike played four seasons at Wisconsin before transferring to Florida in 2024.",
+    "age_at_milestone": {"year": 2022, "age": 20, "source": "https://www.pro-football-reference.com/players/D/DikeCh00.htm"},
+    "history": [
+      {"year": 2020, "school": "Wisconsin", "games": 6, "team_games": 6, "rec": 10, "yards": 154, "td": 1, "team_yards": 1123, "team_att": 182, "player_url": "https://cfbstats.com/2020/player/796/1115455/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/796/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Wisconsin", "games": 12, "team_games": 12, "rec": 18, "yards": 242, "td": 1, "team_yards": 1945, "team_att": 285, "player_url": "https://cfbstats.com/2021/player/796/1115455/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/796/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Wisconsin", "games": 12, "team_games": 12, "rec": 44, "yards": 653, "td": 6, "team_yards": 2274, "team_att": 300, "player_url": "https://cfbstats.com/2022/player/796/1115455/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/796/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Wisconsin", "games": 11, "team_games": 12, "rec": 19, "yards": 328, "td": 1, "team_yards": 2484, "team_att": 429, "active_team_yards": 2241, "active_team_att": 386, "player_url": "https://cfbstats.com/2023/player/796/1115455/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/796/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Florida", "games": 12, "team_games": 12, "rec": 36, "yards": 687, "td": 2, "team_yards": 2629, "team_att": 307, "active_team_yards": 2629, "active_team_att": 307, "player_url": "https://cfbstats.com/2024/player/235/1115455/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/235/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-dominic-lovett",
+    "name": "Dominic Lovett",
+    "first_year": 2021,
+    "bio_url": "https://georgiadogs.com/sports/football/roster/dominic-lovett/8107",
+    "note": "Dominic Lovett played two seasons at Missouri and two at Georgia.",
+    "age_at_milestone": {"year": 2022, "age": 19, "source": "https://www.pro-football-reference.com/players/L/LoveDo00.htm"},
+    "history": [
+      {"year": 2021, "school": "Missouri", "games": 12, "team_games": 12, "rec": 24, "yards": 169, "td": 0, "team_yards": 2798, "team_att": 421, "player_url": "https://cfbstats.com/2021/player/434/1122245/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/434/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Missouri", "games": 12, "team_games": 12, "rec": 56, "yards": 846, "td": 3, "team_yards": 2553, "team_att": 347, "player_url": "https://cfbstats.com/2022/player/434/1122245/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/434/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Georgia", "games": 12, "team_games": 12, "rec": 49, "yards": 552, "td": 3, "team_yards": 3730, "team_att": 399, "player_url": "https://cfbstats.com/2023/player/257/1122245/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/257/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Georgia", "games": 12, "team_games": 12, "rec": 53, "yards": 571, "td": 6, "team_yards": 3564, "team_att": 451, "active_team_yards": 3564, "active_team_att": 451, "player_url": "https://cfbstats.com/2024/player/257/1122245/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/257/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-donte-thornton-jr",
+    "name": "Dont'e Thornton Jr.",
+    "first_year": 2021,
+    "bio_url": "https://utsports.com/sports/football/roster/dont-e-thornton-jr/20133",
+    "note": "Dont'e Thornton Jr. played two seasons at Oregon before transferring to Tennessee in 2023.",
+    "history": [
+      {"year": 2021, "school": "Oregon", "games": 12, "team_games": 12, "rec": 5, "yards": 85, "td": 1, "team_yards": 2645, "team_att": 346, "player_url": "https://cfbstats.com/2021/player/529/1122469/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/529/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Oregon", "games": 11, "team_games": 12, "rec": 17, "yards": 366, "td": 1, "team_yards": 3497, "team_att": 402, "active_team_yards": 3223, "active_team_att": 373, "player_url": "https://cfbstats.com/2022/player/529/1122469/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/529/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Tennessee", "games": 9, "team_games": 12, "rec": 13, "yards": 224, "td": 1, "team_yards": 3011, "team_att": 390, "active_team_yards": 2176, "active_team_att": 281, "player_url": "https://cfbstats.com/2023/player/694/1122469/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/694/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Tennessee", "games": 12, "team_games": 12, "rec": 25, "yards": 647, "td": 6, "team_yards": 2771, "team_att": 343, "active_team_yards": 2771, "active_team_att": 343, "player_url": "https://cfbstats.com/2024/player/694/1122469/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/694/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-elic-ayomanor",
+    "name": "Elic Ayomanor",
+    "first_year": 2022,
+    "bio_url": "https://gostanford.com/sports/football/roster/player/elic-ayomanor",
+    "note": "Elic Ayomanor redshirted at Stanford in 2022 and made his first game appearance in 2023.",
+    "age_at_milestone": {"year": 2023, "age": 20, "source": "https://www.pro-football-reference.com/players/A/AyomEl00.htm"},
+    "history": [
+      {"year": 2022, "school": "Stanford", "games": 0, "team_games": 12, "rec": 0, "yards": 0, "td": 0, "team_yards": 3051, "team_att": 448, "player_url": "https://gostanford.com/sports/football/roster/player/elic-ayomanor", "team_url": "https://cfbstats.com/2022/team/674/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Stanford", "games": 12, "team_games": 12, "rec": 62, "yards": 1013, "td": 6, "team_yards": 2796, "team_att": 425, "player_url": "https://cfbstats.com/2023/player/674/1175333/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/674/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Stanford", "games": 12, "team_games": 12, "rec": 63, "yards": 831, "td": 6, "team_yards": 2295, "team_att": 370, "active_team_yards": 2295, "active_team_att": 370, "player_url": "https://cfbstats.com/2024/player/674/1175333/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/674/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-emeka-egbuka",
+    "name": "Emeka Egbuka",
+    "first_year": 2021,
+    "bio_url": "https://ohiostatebuckeyes.com/sports/football/roster/emeka-egbuka/10987",
+    "note": "",
+    "age_at_milestone": {"year": 2022, "age": 19, "source": "https://www.pro-football-reference.com/players/E/EgbuEm01.htm"},
+    "history": [
+      {"year": 2021, "school": "Ohio State", "games": 10, "team_games": 12, "rec": 6, "yards": 145, "td": 0, "team_yards": 4379, "team_att": 447, "active_team_yards": 3536, "active_team_att": 355, "player_url": "https://cfbstats.com/2021/player/518/1122411/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/518/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Ohio State", "games": 12, "team_games": 12, "rec": 66, "yards": 1039, "td": 9, "team_yards": 3530, "team_att": 376, "player_url": "https://cfbstats.com/2022/player/518/1122411/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/518/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Ohio State", "games": 9, "team_games": 12, "rec": 35, "yards": 452, "td": 4, "team_yards": 3392, "team_att": 376, "active_team_yards": 2546, "active_team_att": 285, "player_url": "https://cfbstats.com/2023/player/518/1122411/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/518/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Ohio State", "games": 12, "team_games": 12, "rec": 60, "yards": 743, "td": 9, "team_yards": 3052, "team_att": 344, "active_team_yards": 3052, "active_team_att": 344, "player_url": "https://cfbstats.com/2024/player/518/1122411/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/518/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-isaac-teslaa",
+    "name": "Isaac TeSlaa",
+    "first_year": 2020,
+    "bio_url": "https://arkansasrazorbacks.com/sports/m-footbl/roster/player/isaac-teslaa",
+    "note": "Isaac TeSlaa began at Hillsdale (Division II). His first season was played in spring 2021 and counts as the 2020 season. He transferred to Arkansas in 2023.",
+    "age_at_milestone": {"year": 2021, "age": 19, "source": "https://www.pro-football-reference.com/players/T/TeSlIs00.htm"},
+    "history": [
+      {"year": 2020, "school": "Hillsdale", "division": "DII", "games": 3, "team_games": 4, "rec": 5, "yards": 93, "td": 0, "team_yards": 485, "team_att": 91, "player_url": "https://hillsdalechargers.com/sports/football/stats/2020", "team_url": "https://hillsdalechargers.com/sports/football/stats/2020"},
+      {"year": 2021, "school": "Hillsdale", "division": "DII", "games": 11, "team_games": 11, "rec": 39, "yards": 617, "td": 6, "team_yards": 1811, "team_att": 297, "player_url": "https://hillsdalechargers.com/sports/football/stats/2021", "team_url": "https://hillsdalechargers.com/sports/football/stats/2021", "postseason_urls": ["https://glvcsports.com/boxscore.aspx?id=ZFozhBpRGwrsYlUeG3xE1Hn95ESa6qIFhCkFwTqzTR9OinoGaQzCYUDu3digJMm7Mld%2F0pd1E1MxX%2Blutg0Hk3M0yeUBXICNid%2BFV8paYhxBEnuLDX2%2FrKKy4rEfK904xGxL5oNhJ5CaoaO%2FlBlHYwQ3EXM6ImXE7XZu8rF9Ca0%3D&path=football"]},
+      {"year": 2022, "school": "Hillsdale", "division": "DII", "games": 11, "team_games": 11, "rec": 68, "yards": 1325, "td": 13, "team_yards": 2195, "team_att": 253, "player_url": "https://hillsdalechargers.com/sports/football/stats/2022", "team_url": "https://hillsdalechargers.com/sports/football/stats/2022"},
+      {"year": 2023, "school": "Arkansas", "games": 12, "team_games": 12, "rec": 34, "yards": 351, "td": 2, "team_yards": 2250, "team_att": 323, "player_url": "https://cfbstats.com/2023/player/31/1136642/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/31/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Arkansas", "games": 12, "team_games": 12, "rec": 25, "yards": 438, "td": 3, "team_yards": 3230, "team_att": 393, "active_team_yards": 3230, "active_team_att": 393, "player_url": "https://cfbstats.com/2024/player/31/1136642/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/31/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jack-bech",
+    "name": "Jack Bech",
+    "first_year": 2021,
+    "bio_url": "https://gofrogs.com/sports/football/roster/jack-bech/16248",
+    "note": "Jack Bech played two seasons at LSU and two at TCU.",
+    "age_at_milestone": {"year": 2024, "age": 21, "source": "https://www.pro-football-reference.com/players/B/BechJa00.htm"},
+    "history": [
+      {"year": 2021, "school": "LSU", "games": 12, "team_games": 12, "rec": 43, "yards": 489, "td": 3, "team_yards": 3169, "team_att": 432, "player_url": "https://cfbstats.com/2021/player/365/1122047/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/365/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "LSU", "games": 11, "team_games": 12, "rec": 14, "yards": 157, "td": 1, "team_yards": 2899, "team_att": 390, "active_team_yards": 2651, "active_team_att": 362, "player_url": "https://cfbstats.com/2022/player/365/1122047/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/365/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "TCU", "games": 8, "team_games": 12, "rec": 12, "yards": 146, "td": 0, "team_yards": 3746, "team_att": 503, "active_team_yards": 2639, "active_team_att": 339, "player_url": "https://cfbstats.com/2023/player/698/1122047/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/698/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "TCU", "games": 12, "team_games": 12, "rec": 62, "yards": 1034, "td": 9, "team_yards": 3811, "team_att": 454, "active_team_yards": 3811, "active_team_att": 454, "player_url": "https://cfbstats.com/2024/player/698/1122047/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/698/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jalen-royals",
+    "name": "Jalen Royals",
+    "first_year": 2021,
+    "bio_url": "https://utahstateaggies.com/sports/football/roster/jalen-royals/10411",
+    "note": "Jalen Royals caught seven passes for 92 yards and two touchdowns at Georgia Military College in 2021. Utah State lists 11 appearances, but Georgia Military’s game log and opening box score confirm he played in 10 of 11 games.",
+    "age_at_milestone": {"year": 2023, "age": 20, "source": "https://www.pro-football-reference.com/players/R/RoyaJa00.htm"},
+    "history": [
+      {"year": 2021, "school": "Georgia Military College", "division": "JUCO", "games": 10, "team_games": 11, "rec": 7, "yards": 92, "td": 2, "team_yards": 1802, "team_att": 266, "player_url": "https://www.gmcbulldogs.com/sports/fball/2021-22/players/jalenroyals5pxy", "team_url": "https://www.gmcbulldogs.com/sports/fball/2021-22/teams/georgiamilitarycollege", "active_team_yards": 1632, "active_team_att": 239, "dnp_url": "https://www.gmcbulldogs.com/sports/fball/2021-22/boxscores/20210904_nqh6.xml?view=participation"},
+      {"year": 2022, "school": "Utah State", "games": 11, "team_games": 12, "rec": 0, "yards": 0, "td": 0, "team_yards": 2402, "team_att": 375, "player_url": "https://utahstateaggies.com/sports/football/roster/jalen-royals/10411", "team_url": "https://cfbstats.com/2022/team/731/passing/offense/gamelog.html", "postseason_urls": ["https://utahstateaggies.com/sports/football/stats/2022/memphis/boxscore/15443"]},
+      {"year": 2023, "school": "Utah State", "games": 12, "team_games": 12, "rec": 68, "yards": 1023, "td": 14, "team_yards": 3117, "team_att": 404, "player_url": "https://cfbstats.com/2023/player/731/1178283/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/731/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Utah State", "games": 7, "team_games": 12, "rec": 55, "yards": 834, "td": 6, "team_yards": 3229, "team_att": 458, "active_team_yards": 2177, "active_team_att": 289, "player_url": "https://cfbstats.com/2024/player/731/1178283/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/731/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jayden-higgins",
+    "name": "Jayden Higgins",
+    "first_year": 2021,
+    "bio_url": "https://cyclones.com/sports/football/roster/jayden-higgins/13068",
+    "note": "Jayden Higgins played at Eastern Kentucky (FCS) in 2021 and 2022 before transferring to Iowa State.",
+    "age_at_milestone": {"year": 2023, "age": 20, "source": "https://www.pro-football-reference.com/players/H/HiggJa00.htm"},
+    "history": [
+      {"year": 2021, "school": "Eastern Kentucky", "division": "FCS", "games": 10, "team_games": 11, "rec": 29, "yards": 394, "td": 3, "team_yards": 2505, "team_att": 385, "player_url": "https://ekusports.com/sports/football/stats/2021", "team_url": "https://ekusports.com/sports/football/stats/2021"},
+      {"year": 2022, "school": "Eastern Kentucky", "division": "FCS", "games": 11, "team_games": 11, "rec": 49, "yards": 705, "td": 8, "team_yards": 3502, "team_att": 402, "player_url": "https://ekusports.com/sports/football/stats/2022", "team_url": "https://ekusports.com/sports/football/stats/2022", "postseason_urls": ["https://ekusports.com/sports/football/stats/2022/gardner-webb-university/boxscore/8175"]},
+      {"year": 2023, "school": "Iowa State", "games": 12, "team_games": 12, "rec": 44, "yards": 769, "td": 5, "team_yards": 2739, "team_att": 341, "player_url": "https://cfbstats.com/2023/player/311/1123379/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/311/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Iowa State", "games": 12, "team_games": 12, "rec": 80, "yards": 1068, "td": 9, "team_yards": 3096, "team_att": 399, "active_team_yards": 3096, "active_team_att": 399, "player_url": "https://cfbstats.com/2024/player/311/1123379/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/311/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jaylin-lane",
+    "name": "Jaylin Lane",
+    "first_year": 2020,
+    "bio_url": "https://hokiesports.com/sports/football/roster/season/2024/player/jaylin-lane",
+    "note": "Jaylin Lane spent three seasons at Middle Tennessee State and two at Virginia Tech.",
+    "age_at_milestone": {"year": 2022, "age": 20, "source": "https://www.pro-football-reference.com/players/L/LaneJa00.htm"},
+    "history": [
+      {"year": 2020, "school": "Middle Tennessee State", "games": 7, "team_games": 9, "rec": 13, "yards": 122, "td": 1, "team_yards": 2074, "team_att": 311, "active_team_yards": 1485, "active_team_att": 230, "player_url": "https://cfbstats.com/2020/player/419/1112185/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/419/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Middle Tennessee State", "games": 11, "team_games": 12, "rec": 37, "yards": 464, "td": 4, "team_yards": 2764, "team_att": 422, "active_team_yards": 2573, "active_team_att": 392, "player_url": "https://cfbstats.com/2021/player/419/1112185/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/419/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Middle Tennessee State", "games": 10, "team_games": 12, "rec": 59, "yards": 829, "td": 4, "team_yards": 3206, "team_att": 469, "active_team_yards": 2896, "active_team_att": 407, "player_url": "https://cfbstats.com/2022/player/419/1112185/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/419/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Virginia Tech", "games": 11, "team_games": 12, "rec": 37, "yards": 524, "td": 6, "team_yards": 2531, "team_att": 336, "active_team_yards": 2341, "active_team_att": 304, "player_url": "https://cfbstats.com/2023/player/742/1112185/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/742/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Virginia Tech", "games": 12, "team_games": 12, "rec": 38, "yards": 466, "td": 2, "team_yards": 2313, "team_att": 321, "active_team_yards": 2313, "active_team_att": 321, "player_url": "https://cfbstats.com/2024/player/742/1112185/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/742/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jaylin-noel",
+    "name": "Jaylin Noel",
+    "first_year": 2021,
+    "bio_url": "https://cyclones.com/sports/football/roster/noel-jaylin/13099",
+    "note": "",
+    "age_at_milestone": {"year": 2023, "age": 20, "source": "https://www.pro-football-reference.com/players/N/NoelJa00.htm"},
+    "history": [
+      {"year": 2021, "school": "Iowa State", "games": 12, "team_games": 12, "rec": 34, "yards": 211, "td": 0, "team_yards": 3226, "team_att": 407, "player_url": "https://cfbstats.com/2021/player/311/1121923/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/311/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Iowa State", "games": 12, "team_games": 12, "rec": 61, "yards": 609, "td": 3, "team_yards": 3141, "team_att": 479, "player_url": "https://cfbstats.com/2022/player/311/1121923/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/311/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Iowa State", "games": 11, "team_games": 12, "rec": 60, "yards": 741, "td": 6, "team_yards": 2739, "team_att": 341, "active_team_yards": 2506, "active_team_att": 317, "player_url": "https://cfbstats.com/2023/player/311/1121923/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/311/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Iowa State", "games": 12, "team_games": 12, "rec": 67, "yards": 1013, "td": 6, "team_yards": 3096, "team_att": 399, "active_team_yards": 3096, "active_team_att": 399, "player_url": "https://cfbstats.com/2024/player/311/1121923/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/311/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jimmy-horn-jr",
+    "name": "Jimmy Horn Jr.",
+    "first_year": 2021,
+    "bio_url": "https://cubuffs.com/sports/football/roster/horn-jr-jimmy/17200",
+    "note": "Jimmy Horn Jr. spent two seasons at USF and two at Colorado.",
+    "history": [
+      {"year": 2021, "school": "USF", "games": 12, "team_games": 12, "rec": 30, "yards": 408, "td": 1, "team_yards": 2309, "team_att": 354, "player_url": "https://cfbstats.com/2021/player/651/1126239/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/651/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "USF", "games": 11, "team_games": 12, "rec": 37, "yards": 551, "td": 3, "team_yards": 2315, "team_att": 326, "active_team_yards": 2205, "active_team_att": 298, "player_url": "https://cfbstats.com/2022/player/651/1126239/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/651/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Colorado", "games": 12, "team_games": 12, "rec": 58, "yards": 567, "td": 6, "team_yards": 3536, "team_att": 474, "player_url": "https://cfbstats.com/2023/player/157/1126239/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/157/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Colorado", "games": 10, "team_games": 12, "rec": 33, "yards": 434, "td": 1, "team_yards": 3926, "team_att": 459, "active_team_yards": 3320, "active_team_att": 389, "player_url": "https://cfbstats.com/2024/player/157/1126239/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/157/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-jordan-watkins",
+    "name": "Jordan Watkins",
+    "first_year": 2020,
+    "bio_url": "https://olemisssports.com/sports/football/roster/jordan-watkins/4545",
+    "note": "Jordan Watkins played for Louisville in 2020 and 2021 before transferring to Ole Miss.",
+    "history": [
+      {"year": 2020, "school": "Louisville", "games": 8, "team_games": 11, "rec": 8, "yards": 57, "td": 0, "team_yards": 2686, "team_att": 315, "active_team_yards": 1933, "active_team_att": 227, "player_url": "https://cfbstats.com/2020/player/367/1111853/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/367/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Louisville", "games": 12, "team_games": 12, "rec": 35, "yards": 544, "td": 4, "team_yards": 2867, "team_att": 342, "player_url": "https://cfbstats.com/2021/player/367/1111853/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/367/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Ole Miss", "games": 12, "team_games": 12, "rec": 36, "yards": 404, "td": 1, "team_yards": 2756, "team_att": 346, "player_url": "https://cfbstats.com/2022/player/433/1111853/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/433/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Ole Miss", "games": 12, "team_games": 12, "rec": 53, "yards": 741, "td": 3, "team_yards": 3319, "team_att": 353, "player_url": "https://cfbstats.com/2023/player/433/1111853/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/433/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Ole Miss", "games": 11, "team_games": 12, "rec": 42, "yards": 726, "td": 7, "team_yards": 4123, "team_att": 397, "active_team_yards": 3594, "active_team_att": 352, "player_url": "https://cfbstats.com/2024/player/433/1111853/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/433/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-junior-bergen",
+    "name": "Junior Bergen",
+    "first_year": 2021,
+    "bio_url": "https://gogriz.com/sports/football/roster/junior-bergen/7178",
+    "note": "Junior Bergen played at Montana (FCS) from 2021 through 2024. His receiving totals exclude playoff games and return yards.",
+    "age_at_milestone": {"year": 2023, "age": 20, "source": "https://media.49ers.1rmg.com/wp-content/uploads/2025/04/28095704/Bergen-Junior.pdf#page=1"},
+    "history": [
+      {"year": 2021, "school": "Montana", "division": "FCS", "games": 10, "team_games": 11, "rec": 17, "yards": 185, "td": 1, "team_yards": 2599, "team_att": 353, "player_url": "https://stats.gogriz.com/custompages/sports/m-footbl/2021-2022/teamcume.htm", "team_url": "https://stats.gogriz.com/custompages/sports/m-footbl/2021-2022/teamcume.htm", "postseason_urls": ["https://stats.gogriz.com/custompages/sports/m-footbl/2021-2022/um-ewu2.htm", "https://gogriz.com/sports/football/stats/2021/james-madison/boxscore/5166"]},
+      {"year": 2022, "school": "Montana", "division": "FCS", "games": 9, "team_games": 11, "rec": 16, "yards": 210, "td": 4, "team_yards": 2441, "team_att": 346, "player_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gogriz.com/stats/football/2022/pdf/cume.pdf", "team_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gogriz.com/stats/football/2022/pdf/cume.pdf", "postseason_urls": ["https://gogriz.com/sports/football/stats/2022/southeast-missouri-state/boxscore/5500", "https://gogriz.com/sports/football/stats/2022/north-dakota-state/boxscore/5501"]},
+      {"year": 2023, "school": "Montana", "division": "FCS", "games": 11, "team_games": 11, "rec": 43, "yards": 634, "td": 4, "team_yards": 2201, "team_att": 283, "player_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gogriz.com/stats/football/2023/pdf/cume.pdf", "team_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gogriz.com/stats/football/2023/pdf/cume.pdf", "postseason_urls": ["https://gogriz.com/sports/football/stats/2023/delaware/boxscore/5848", "https://gogriz.com/sports/football/stats/2023/furman/boxscore/5849", "https://gogriz.com/sports/football/stats/2023/north-dakota-state/boxscore/5850", "https://gogriz.com/sports/football/stats/2023/south-dakota-state/boxscore/5894"]},
+      {"year": 2024, "school": "Montana", "division": "FCS", "games": 11, "team_games": 12, "rec": 45, "yards": 513, "td": 3, "team_yards": 2665, "team_att": 403, "player_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gogriz.com/stats/football/2024/pdf/cume.pdf", "team_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gogriz.com/stats/football/2024/pdf/cume.pdf", "postseason_urls": ["https://gogriz.com/sports/football/stats/2024/tennessee-state/boxscore/6142", "https://gogriz.com/sports/football/stats/2024/south-dakota-state/boxscore/6143"], "active_team_yards": 2485, "active_team_att": 377, "dnp_url": "https://gogriz.com/sports/football/stats/2024/missouri-state/boxscore/4254"}
+    ]
+  },
+  {
+    "id": "wr-kaden-prather",
+    "name": "Kaden Prather",
+    "first_year": 2021,
+    "bio_url": "https://umterps.com/sports/football/roster/kaden-prather/12637",
+    "note": "Kaden Prather played two seasons at West Virginia and two at Maryland.",
+    "history": [
+      {"year": 2021, "school": "West Virginia", "games": 10, "team_games": 12, "rec": 12, "yards": 175, "td": 0, "team_yards": 3083, "team_att": 416, "active_team_yards": 2560, "active_team_att": 354, "player_url": "https://cfbstats.com/2021/player/768/1122905/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/768/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "West Virginia", "games": 11, "team_games": 12, "rec": 52, "yards": 501, "td": 3, "team_yards": 2730, "team_att": 425, "active_team_yards": 2514, "active_team_att": 397, "player_url": "https://cfbstats.com/2022/player/768/1122905/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/768/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Maryland", "games": 12, "team_games": 12, "rec": 41, "yards": 609, "td": 5, "team_yards": 3418, "team_att": 451, "player_url": "https://cfbstats.com/2023/player/392/1122905/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/392/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Maryland", "games": 12, "team_games": 12, "rec": 56, "yards": 624, "td": 4, "team_yards": 3308, "team_att": 494, "active_team_yards": 3308, "active_team_att": 494, "player_url": "https://cfbstats.com/2024/player/392/1122905/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/392/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-keandre-lambert-smith",
+    "name": "KeAndre Lambert-Smith",
+    "first_year": 2020,
+    "bio_url": "https://auburntigers.com/sports/football/roster/player/keandre-lambert-smith",
+    "note": "KeAndre Lambert-Smith played four seasons at Penn State before transferring to Auburn in 2024.",
+    "age_at_milestone": {"year": 2023, "age": 21, "source": "https://www.pro-football-reference.com/players/L/LambKe01.htm"},
+    "history": [
+      {"year": 2020, "school": "Penn State", "games": 9, "team_games": 9, "rec": 15, "yards": 138, "td": 0, "team_yards": 2304, "team_att": 307, "player_url": "https://cfbstats.com/2020/player/539/1112895/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/539/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Penn State", "games": 12, "team_games": 12, "rec": 31, "yards": 447, "td": 2, "team_yards": 3293, "team_att": 451, "player_url": "https://cfbstats.com/2021/player/539/1112895/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/539/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Penn State", "games": 12, "team_games": 12, "rec": 21, "yards": 265, "td": 3, "team_yards": 3004, "team_att": 400, "player_url": "https://cfbstats.com/2022/player/539/1112895/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/539/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Penn State", "games": 12, "team_games": 12, "rec": 53, "yards": 673, "td": 4, "team_yards": 2452, "team_att": 373, "player_url": "https://cfbstats.com/2023/player/539/1112895/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/539/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Auburn", "games": 12, "team_games": 12, "rec": 50, "yards": 981, "td": 8, "team_yards": 3167, "team_att": 369, "active_team_yards": 3167, "active_team_att": 369, "player_url": "https://cfbstats.com/2024/player/37/1112895/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/37/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-konata-mumpfield",
+    "name": "Konata Mumpfield",
+    "first_year": 2021,
+    "bio_url": "https://pittsburghpanthers.com/sports/football/roster/konata-mumpfield/13459",
+    "note": "Konata Mumpfield started at Akron in 2021 before transferring to Pittsburgh.",
+    "age_at_milestone": {"year": 2021, "age": 18, "source": "https://www.pro-football-reference.com/players/M/MumpKo00.htm"},
+    "history": [
+      {"year": 2021, "school": "Akron", "games": 12, "team_games": 12, "rec": 63, "yards": 751, "td": 8, "team_yards": 2610, "team_att": 353, "player_url": "https://cfbstats.com/2021/player/5/1121360/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/5/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Pittsburgh", "games": 11, "team_games": 12, "rec": 51, "yards": 473, "td": 1, "team_yards": 2649, "team_att": 348, "active_team_yards": 2479, "active_team_att": 320, "player_url": "https://cfbstats.com/2022/player/545/1121360/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/545/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Pittsburgh", "games": 12, "team_games": 12, "rec": 44, "yards": 576, "td": 5, "team_yards": 2592, "team_att": 360, "player_url": "https://cfbstats.com/2023/player/545/1121360/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/545/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Pittsburgh", "games": 12, "team_games": 12, "rec": 52, "yards": 813, "td": 5, "team_yards": 3333, "team_att": 468, "active_team_yards": 3333, "active_team_att": 468, "player_url": "https://cfbstats.com/2024/player/545/1121360/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/545/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-kyle-williams",
+    "name": "Kyle Williams",
+    "first_year": 2020,
+    "bio_url": "https://wsucougars.com/sports/football/roster/season/2024/player/kyle-williams",
+    "note": "Kyle Williams started at UNLV in 2020 and transferred to Washington State in 2023.",
+    "age_at_milestone": {"year": 2020, "age": 17, "source": "https://www.pro-football-reference.com/players/W/WillKy03.htm"},
+    "history": [
+      {"year": 2020, "school": "UNLV", "games": 6, "team_games": 6, "rec": 35, "yards": 426, "td": 2, "team_yards": 1115, "team_att": 196, "player_url": "https://cfbstats.com/2020/player/465/1112430/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/465/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "UNLV", "games": 10, "team_games": 12, "rec": 42, "yards": 601, "td": 2, "team_yards": 2434, "team_att": 332, "active_team_yards": 2022, "active_team_att": 285, "player_url": "https://cfbstats.com/2021/player/465/1112430/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/465/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "UNLV", "games": 9, "team_games": 12, "rec": 40, "yards": 541, "td": 5, "team_yards": 2580, "team_att": 361, "active_team_yards": 2068, "active_team_att": 285, "player_url": "https://cfbstats.com/2022/player/465/1112430/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/465/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Washington State", "games": 12, "team_games": 12, "rec": 61, "yards": 843, "td": 6, "team_yards": 4042, "team_att": 510, "player_url": "https://cfbstats.com/2023/player/754/1112430/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/754/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Washington State", "games": 12, "team_games": 12, "rec": 60, "yards": 1026, "td": 13, "team_yards": 3226, "team_att": 356, "active_team_yards": 3226, "active_team_att": 356, "player_url": "https://cfbstats.com/2024/player/754/1112430/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/754/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-lajohntay-wester",
+    "name": "LaJohntay Wester",
+    "first_year": 2020,
+    "bio_url": "https://cubuffs.com/sports/football/roster/wester-lajohntay/17282?path=football",
+    "note": "LaJohntay Wester played four seasons at Florida Atlantic before transferring to Colorado in 2024.",
+    "age_at_milestone": {"year": 2022, "age": 20, "source": "https://www.pro-football-reference.com/players/W/WestLa01.htm"},
+    "history": [
+      {"year": 2020, "school": "Florida Atlantic", "games": 8, "team_games": 8, "rec": 14, "yards": 95, "td": 1, "team_yards": 1149, "team_att": 197, "player_url": "https://cfbstats.com/2020/player/229/1111213/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/229/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Florida Atlantic", "games": 12, "team_games": 12, "rec": 65, "yards": 702, "td": 4, "team_yards": 2975, "team_att": 386, "player_url": "https://cfbstats.com/2021/player/229/1111213/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/229/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Florida Atlantic", "games": 12, "team_games": 12, "rec": 62, "yards": 719, "td": 8, "team_yards": 2725, "team_att": 379, "player_url": "https://cfbstats.com/2022/player/229/1111213/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/229/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Florida Atlantic", "games": 12, "team_games": 12, "rec": 108, "yards": 1168, "td": 8, "team_yards": 2586, "team_att": 412, "player_url": "https://cfbstats.com/2023/player/229/1111213/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/229/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Colorado", "games": 12, "team_games": 12, "rec": 70, "yards": 880, "td": 10, "team_yards": 3926, "team_att": 459, "active_team_yards": 3926, "active_team_att": 459, "player_url": "https://cfbstats.com/2024/player/157/1111213/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/157/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-luther-burden-iii",
+    "name": "Luther Burden III",
+    "first_year": 2022,
+    "bio_url": "https://mutigers.com/sports/football/roster/season/2024/player/luther-burden-iii",
+    "note": "",
+    "age_at_milestone": {"year": 2023, "age": 19, "source": "https://www.pro-football-reference.com/players/B/BurdLu00.htm"},
+    "history": [
+      {"year": 2022, "school": "Missouri", "games": 12, "team_games": 12, "rec": 38, "yards": 329, "td": 6, "team_yards": 2553, "team_att": 347, "player_url": "https://cfbstats.com/2022/player/434/1174922/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/434/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Missouri", "games": 12, "team_games": 12, "rec": 83, "yards": 1197, "td": 8, "team_yards": 3282, "team_att": 360, "player_url": "https://cfbstats.com/2023/player/434/1174922/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/434/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Missouri", "games": 12, "team_games": 12, "rec": 61, "yards": 676, "td": 6, "team_yards": 2639, "team_att": 371, "active_team_yards": 2639, "active_team_att": 371, "player_url": "https://cfbstats.com/2024/player/434/1174922/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/434/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-matthew-golden",
+    "name": "Matthew Golden",
+    "first_year": 2022,
+    "bio_url": "https://texaslonghorns.com/sports/football/roster/matthew-golden/13662",
+    "note": "Matthew Golden played two seasons at Houston before transferring to Texas in 2024.",
+    "history": [
+      {"year": 2022, "school": "Houston", "games": 10, "team_games": 12, "rec": 36, "yards": 567, "td": 7, "team_yards": 3853, "team_att": 473, "active_team_yards": 3205, "active_team_att": 404, "player_url": "https://cfbstats.com/2022/player/288/1174477/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/288/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Houston", "games": 9, "team_games": 12, "rec": 38, "yards": 404, "td": 6, "team_yards": 2898, "team_att": 408, "active_team_yards": 2368, "active_team_att": 329, "player_url": "https://cfbstats.com/2023/player/288/1174477/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/288/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Texas", "games": 12, "team_games": 12, "rec": 39, "yards": 576, "td": 8, "team_yards": 3295, "team_att": 402, "active_team_yards": 3295, "active_team_att": 402, "player_url": "https://cfbstats.com/2024/player/703/1174477/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/703/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-pat-bryant",
+    "name": "Pat Bryant",
+    "first_year": 2021,
+    "bio_url": "https://fightingillini.com/sports/football/roster/pat-bryant/14377",
+    "note": "",
+    "age_at_milestone": {"year": 2024, "age": 21, "source": "https://www.pro-football-reference.com/players/B/BryaPa00.htm"},
+    "history": [
+      {"year": 2021, "school": "Illinois", "games": 10, "team_games": 12, "rec": 6, "yards": 98, "td": 0, "team_yards": 1874, "team_att": 322, "active_team_yards": 1449, "active_team_att": 260, "player_url": "https://cfbstats.com/2021/player/301/1124118/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/301/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Illinois", "games": 11, "team_games": 12, "rec": 34, "yards": 453, "td": 2, "team_yards": 2500, "team_att": 361, "active_team_yards": 2322, "active_team_att": 331, "player_url": "https://cfbstats.com/2022/player/301/1124118/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/301/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Illinois", "games": 12, "team_games": 12, "rec": 43, "yards": 560, "td": 7, "team_yards": 3175, "team_att": 415, "player_url": "https://cfbstats.com/2023/player/301/1124118/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/301/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Illinois", "games": 12, "team_games": 12, "rec": 54, "yards": 984, "td": 10, "team_yards": 2572, "team_att": 331, "active_team_yards": 2572, "active_team_att": 331, "player_url": "https://cfbstats.com/2024/player/301/1124118/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/301/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-ricky-white-iii",
+    "name": "Ricky White III",
+    "first_year": 2020,
+    "bio_url": "https://unlvrebels.com/sports/football/roster/ricky-white-iii/16196",
+    "note": "Ricky White III played at Michigan State in 2020 and redshirted in 2021. He transferred to UNLV in 2022.",
+    "age_at_milestone": {"year": 2023, "age": 21, "source": "https://www.pro-football-reference.com/players/W/WhitRi01.htm"},
+    "history": [
+      {"year": 2020, "school": "Michigan State", "games": 4, "team_games": 7, "rec": 10, "yards": 223, "td": 1, "team_yards": 1672, "team_att": 242, "active_team_yards": 1000, "active_team_att": 140, "player_url": "https://cfbstats.com/2020/player/416/1112100/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/416/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Michigan State", "games": 0, "team_games": 12, "rec": 0, "yards": 0, "td": 0, "team_yards": 2936, "team_att": 350, "player_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unlvrebels.com/documents/2024/7/9/Meet_The_Rebels_Pg_47-84-Online-1.pdf#page=35", "team_url": "https://cfbstats.com/2021/team/416/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "UNLV", "games": 12, "team_games": 12, "rec": 51, "yards": 619, "td": 4, "team_yards": 2580, "team_att": 361, "player_url": "https://cfbstats.com/2022/player/465/1112100/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/465/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "UNLV", "games": 12, "team_games": 12, "rec": 75, "yards": 1300, "td": 7, "team_yards": 2841, "team_att": 331, "player_url": "https://cfbstats.com/2023/player/465/1112100/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/465/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "UNLV", "games": 12, "team_games": 12, "rec": 75, "yards": 1020, "td": 11, "team_yards": 2159, "team_att": 262, "active_team_yards": 2159, "active_team_att": 262, "player_url": "https://cfbstats.com/2024/player/465/1112100/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/465/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-savion-williams",
+    "name": "Savion Williams",
+    "first_year": 2020,
+    "bio_url": "https://gofrogs.com/sports/football/roster/williams-savion/16383",
+    "note": "Savion Williams began at TCU in 2020 and stayed for five seasons.",
+    "history": [
+      {"year": 2020, "school": "TCU", "games": 7, "team_games": 10, "rec": 1, "yards": 8, "td": 0, "team_yards": 1963, "team_att": 273, "active_team_yards": 1193, "active_team_att": 192, "player_url": "https://cfbstats.com/2020/player/698/1113487/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/698/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "TCU", "games": 7, "team_games": 12, "rec": 6, "yards": 71, "td": 0, "team_yards": 2875, "team_att": 310, "active_team_yards": 1639, "active_team_att": 177, "player_url": "https://cfbstats.com/2021/player/698/1113487/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/698/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "TCU", "games": 12, "team_games": 12, "rec": 28, "yards": 386, "td": 4, "team_yards": 3298, "team_att": 366, "player_url": "https://cfbstats.com/2022/player/698/1113487/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/698/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "TCU", "games": 11, "team_games": 12, "rec": 41, "yards": 573, "td": 4, "team_yards": 3746, "team_att": 503, "active_team_yards": 3433, "active_team_att": 470, "player_url": "https://cfbstats.com/2023/player/698/1113487/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/698/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "TCU", "games": 12, "team_games": 12, "rec": 60, "yards": 611, "td": 6, "team_yards": 3811, "team_att": 454, "active_team_yards": 3811, "active_team_att": 454, "player_url": "https://cfbstats.com/2024/player/698/1113487/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/698/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-tai-felton",
+    "name": "Tai Felton",
+    "first_year": 2021,
+    "bio_url": "https://umterps.com/sports/football/roster/tai-felton/12590",
+    "note": "",
+    "age_at_milestone": {"year": 2024, "age": 21, "source": "https://www.pro-football-reference.com/players/F/FeltTa00.htm"},
+    "history": [
+      {"year": 2021, "school": "Maryland", "games": 7, "team_games": 12, "rec": 5, "yards": 51, "td": 0, "team_yards": 3685, "team_att": 464, "active_team_yards": 1957, "active_team_att": 266, "player_url": "https://cfbstats.com/2021/player/392/1122087/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/392/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Maryland", "games": 12, "team_games": 12, "rec": 19, "yards": 240, "td": 2, "team_yards": 3112, "team_att": 408, "player_url": "https://cfbstats.com/2022/player/392/1122087/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/392/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Maryland", "games": 12, "team_games": 12, "rec": 48, "yards": 723, "td": 6, "team_yards": 3418, "team_att": 451, "player_url": "https://cfbstats.com/2023/player/392/1122087/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/392/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Maryland", "games": 12, "team_games": 12, "rec": 96, "yards": 1124, "td": 9, "team_yards": 3308, "team_att": 494, "active_team_yards": 3308, "active_team_att": 494, "player_url": "https://cfbstats.com/2024/player/392/1122087/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/392/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-tetairoa-mcmillan",
+    "name": "Tetairoa McMillan",
+    "first_year": 2022,
+    "bio_url": "https://arizonawildcats.com/sports/football/roster/tetairoa-mcmillan/16516",
+    "note": "",
+    "age_at_milestone": {"year": 2023, "age": 20, "source": "https://www.pro-football-reference.com/players/M/McMiTe00.htm"},
+    "history": [
+      {"year": 2022, "school": "Arizona", "games": 12, "team_games": 12, "rec": 39, "yards": 702, "td": 8, "team_yards": 3821, "team_att": 459, "player_url": "https://cfbstats.com/2022/player/29/1173989/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/29/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Arizona", "games": 12, "team_games": 12, "rec": 80, "yards": 1242, "td": 10, "team_yards": 3654, "team_att": 426, "player_url": "https://cfbstats.com/2023/player/29/1173989/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/29/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Arizona", "games": 12, "team_games": 12, "rec": 84, "yards": 1319, "td": 8, "team_yards": 2975, "team_att": 437, "active_team_yards": 2975, "active_team_att": 437, "player_url": "https://cfbstats.com/2024/player/29/1173989/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/29/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-tez-johnson",
+    "name": "Tez Johnson",
+    "first_year": 2020,
+    "bio_url": "https://goducks.com/sports/football/roster/johnson-tez/16691",
+    "note": "Tez Johnson played three seasons at Troy before transferring to Oregon in 2023.",
+    "age_at_milestone": {"year": 2021, "age": 19, "source": "https://www.pro-football-reference.com/players/J/JohnTe03.htm"},
+    "history": [
+      {"year": 2020, "school": "Troy", "games": 11, "team_games": 11, "rec": 18, "yards": 211, "td": 0, "team_yards": 3192, "team_att": 456, "player_url": "https://cfbstats.com/2020/player/716/1113700/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/716/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Troy", "games": 12, "team_games": 12, "rec": 67, "yards": 735, "td": 4, "team_yards": 2850, "team_att": 418, "player_url": "https://cfbstats.com/2021/player/716/1113700/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/716/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Troy", "games": 11, "team_games": 12, "rec": 49, "yards": 764, "td": 4, "team_yards": 2969, "team_att": 360, "active_team_yards": 2505, "active_team_att": 315, "player_url": "https://cfbstats.com/2022/player/716/1113700/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/716/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Oregon", "games": 12, "team_games": 12, "rec": 70, "yards": 942, "td": 9, "team_yards": 4217, "team_att": 438, "player_url": "https://cfbstats.com/2023/player/529/1113700/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/529/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Oregon", "games": 10, "team_games": 12, "rec": 67, "yards": 685, "td": 9, "team_yards": 3331, "team_att": 386, "active_team_yards": 2930, "active_team_att": 321, "player_url": "https://cfbstats.com/2024/player/529/1113700/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/529/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-tory-horton",
+    "name": "Tory Horton",
+    "first_year": 2020,
+    "bio_url": "https://csurams.com/sports/football/roster/tory-horton/13111",
+    "note": "Tory Horton spent two seasons at Nevada before transferring to Colorado State in 2022.",
+    "age_at_milestone": {"year": 2022, "age": 19, "source": "https://www.pro-football-reference.com/players/H/HortTo00.htm"},
+    "history": [
+      {"year": 2020, "school": "Nevada", "games": 7, "team_games": 8, "rec": 18, "yards": 306, "td": 5, "team_yards": 2601, "team_att": 331, "active_team_yards": 2261, "active_team_att": 292, "player_url": "https://cfbstats.com/2020/player/466/1112489/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/466/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Nevada", "games": 12, "team_games": 12, "rec": 52, "yards": 659, "td": 5, "team_yards": 4390, "team_att": 549, "player_url": "https://cfbstats.com/2021/player/466/1112489/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/466/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Colorado State", "games": 12, "team_games": 12, "rec": 71, "yards": 1131, "td": 8, "team_yards": 2361, "team_att": 322, "player_url": "https://cfbstats.com/2022/player/156/1112489/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/156/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Colorado State", "games": 12, "team_games": 12, "rec": 96, "yards": 1136, "td": 8, "team_yards": 3678, "team_att": 501, "player_url": "https://cfbstats.com/2023/player/156/1112489/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/156/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Colorado State", "games": 6, "team_games": 12, "rec": 26, "yards": 353, "td": 1, "team_yards": 2532, "team_att": 345, "active_team_yards": 1387, "active_team_att": 196, "player_url": "https://cfbstats.com/2024/player/156/1112489/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/156/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-travis-hunter",
+    "name": "Travis Hunter",
+    "first_year": 2022,
+    "bio_url": "https://cubuffs.com/sports/football/roster/Travis-Hunter/17201",
+    "note": "Travis Hunter played both receiver and cornerback at Jackson State in 2022 and at Colorado in 2023 and 2024. Only his receiving production is counted here.",
+    "age_at_milestone": {"year": 2024, "age": 21, "source": "https://www.pro-football-reference.com/players/H/HuntTr00.htm"},
+    "history": [
+      {"year": 2022, "school": "Jackson State", "division": "FCS", "games": 6, "team_games": 11, "rec": 13, "yards": 140, "td": 2, "team_yards": 3196, "team_att": 427, "player_url": "https://gojsutigers.com/sports/football/stats/2022", "team_url": "https://gojsutigers.com/sports/football/stats/2022", "postseason_urls": ["https://gojsutigers.com/sports/football/stats/2022/southern/boxscore/3060", "https://nccueaglepride.com/sports/football/stats/2022/jackson-state/boxscore/7333"]},
+      {"year": 2023, "school": "Colorado", "games": 9, "team_games": 12, "rec": 57, "yards": 721, "td": 5, "team_yards": 3536, "team_att": 474, "active_team_yards": 2767, "active_team_att": 354, "player_url": "https://cfbstats.com/2023/player/157/1178743/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/157/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Colorado", "games": 12, "team_games": 12, "rec": 92, "yards": 1152, "td": 14, "team_yards": 3926, "team_att": 459, "active_team_yards": 3926, "active_team_att": 459, "player_url": "https://cfbstats.com/2024/player/157/1178743/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/157/passing/offense/gamelog.html"}
+    ]
+  },
+  {
+    "id": "wr-tre-harris",
+    "name": "Tre Harris",
+    "first_year": 2020,
+    "bio_url": "https://olemisssports.com/sports/football/roster/harristre/4655",
+    "note": "Tre Harris played three seasons at Louisiana Tech before transferring to Ole Miss in 2023.",
+    "age_at_milestone": {"year": 2022, "age": 20, "source": "https://www.pro-football-reference.com/players/H/HarrTr03.htm"},
+    "history": [
+      {"year": 2020, "school": "Louisiana Tech", "games": 6, "team_games": 9, "rec": 0, "yards": 0, "td": 0, "team_yards": 2047, "team_att": 320, "active_team_yards": 1311, "active_team_att": 216, "player_url": "https://cfbstats.com/2020/player/366/1111824/receiving/gamelog.html", "team_url": "https://cfbstats.com/2020/team/366/passing/offense/gamelog.html"},
+      {"year": 2021, "school": "Louisiana Tech", "games": 12, "team_games": 12, "rec": 41, "yards": 600, "td": 4, "team_yards": 3141, "team_att": 411, "player_url": "https://cfbstats.com/2021/player/366/1111824/receiving/gamelog.html", "team_url": "https://cfbstats.com/2021/team/366/passing/offense/gamelog.html"},
+      {"year": 2022, "school": "Louisiana Tech", "games": 12, "team_games": 12, "rec": 65, "yards": 935, "td": 10, "team_yards": 3207, "team_att": 434, "player_url": "https://cfbstats.com/2022/player/366/1111824/receiving/gamelog.html", "team_url": "https://cfbstats.com/2022/team/366/passing/offense/gamelog.html"},
+      {"year": 2023, "school": "Ole Miss", "games": 11, "team_games": 12, "rec": 47, "yards": 851, "td": 8, "team_yards": 3319, "team_att": 353, "active_team_yards": 3068, "active_team_att": 334, "player_url": "https://cfbstats.com/2023/player/433/1111824/receiving/gamelog.html", "team_url": "https://cfbstats.com/2023/team/433/passing/offense/gamelog.html"},
+      {"year": 2024, "school": "Ole Miss", "games": 8, "team_games": 12, "rec": 60, "yards": 1030, "td": 7, "team_yards": 4123, "team_att": 397, "active_team_yards": 2844, "active_team_att": 281, "player_url": "https://cfbstats.com/2024/player/433/1111824/receiving/gamelog.html", "team_url": "https://cfbstats.com/2024/team/433/passing/offense/gamelog.html"}
+    ]
+  }
+]
