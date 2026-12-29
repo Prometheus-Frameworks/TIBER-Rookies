@@ -21,7 +21,7 @@ python3 scripts/build_wr_college.py
 python3 scripts/build_wr_college.py --javascript > alpha-data.js
 ```
 
-The default output is JSON. The last command wraps the same snapshot in a browser constant for a static consumer. Its UTF-8 SHA-256 including the trailing newline is `943564d1cbc0daf42ce83595e56085f1044e1abaafd8af7800e36c2185ff565a`. Regenerate after any reviewed revision. Do not hand-edit the generated data or route it into promoted exports. This build leaves all existing grades, manifests, runtime routes and model jobs alone.
+The default output is JSON. The last command wraps the same snapshot in a browser constant for a static consumer. Its UTF-8 SHA-256 including the trailing newline is `f0bc95f2c73fad8e6d4d44af850210cbd407a47b32e659910d3fd2b05f2bec44`. Regenerate after any reviewed revision. Do not hand-edit the generated data or route it into promoted exports. This build leaves all existing grades, manifests, runtime routes and model jobs alone.
 
 ## Inputs and definitions
 
@@ -39,6 +39,10 @@ The default output is JSON. The last command wraps the same snapshot in a browse
 - Duff had 774 receiving yards out of 2,381 team yards. The denominator falls to 1,818 in his eight appearances. Use the whole schedule for the milestone.
 - Douglas earned 823 of 3,547 yards on 421 Texas Tech pass attempts in 2025. His missing legacy auxiliary profile cannot cut that production. His actual pick was 75. The older [input audit](../reports/2026-10-24-wr-te-target-evidence-contract-and-impact.md) gives background.
 - The [combine table](https://www.cbssports.com/nfl/draft/news/2026-nfl-combine-results-full-list-measurements-40-times/) assigns the 40-inch vertical and 129-inch broad jump to Ja'Kobi Lane. Lemon has no verified drill here. The original 2026 release stays reproducible.
+
+## Write-up review
+
+The December 28 copy review names each receiver in the college notes. [Indiana’s biography](https://iuhoosiers.com/sports/football/roster/charlie-becker/20909) confirms Charlie Becker’s first catch against Old Dominion in 2025. For Jackson Harris, [Stanford’s 2024 biography](https://gostanford.com/sports/football/roster/season/2024/player/jackson-harris) and receiving logs place his first touchdown against TCU in 2024. These revisions leave all inputs to the calculations unchanged.
 
 ## Next editions and validation
 
