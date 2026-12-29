@@ -1,9 +1,12 @@
 """Regression checks for the WR evidence edition. No network access required."""
 
+import contextlib
 import copy
+import io
 import json
 import unittest
 
+from scripts import build_wr_inputs as bt
 from scripts import build_wr_college as wr
 
 
@@ -15,14 +18,65 @@ class CollegeTests(unittest.TestCase):
         cls.raw = {r["id"]: r for y in wr.CLASS_SIZES for r in wr.read(f"wr_{y}.json")}
 
     def test_scope(self):
-        self.assertEqual(len(self.players), 39)
-        self.assertEqual(sum(len(p["history"]) for p in self.players.values()), 145)
+        self.assertEqual(sum(p["draft_class"] >= 2026 for p in self.players.values()), 39)
+        self.assertEqual(sum(len(p["history"]) for p in self.players.values()
+                             if p["draft_class"] >= 2026), 145)
         for p in self.players.values():
+            if p["draft_class"] < 2026:
+                continue
             self.assertEqual(p["gaps"], [])
             self.assertEqual("postdraft" in p, p["draft_class"] == 2026)
             self.assertEqual(p["history"][-1]["team_games"], 12)
             self.assertIsNotNone(p["history"][-1]["active_share"])
             self.assertFalse({"grade", "score", "rank", "percentile", "adp"} & set(p))
+
+    def test_historical_population(self):
+        self.assertEqual(len(self.players), 138)
+        for year, size, tested in [(2023, 33, 31), (2024, 35, 30), (2025, 31, 27)]:
+            archive = [p for p in self.players.values() if p["draft_class"] == year]
+            self.assertEqual(len(archive), size)
+            self.assertEqual(sum(any(p["postdraft"]["drills"].values()) for p in archive), tested)
+            for p in archive:
+                self.assertEqual(p["history"][-1]["year"], year - 1)
+                self.assertIsNotNone(p["history"][-1]["share"])
+                self.assertIsNotNone(p["history"][-1]["ypta"])
+                self.assertEqual(p["first25"]["status"] == "first", bool(p["age_at_milestone"]))
+                self.assertEqual(p["gaps"], [])
+                self.assertIsNotNone(p["history"][-1]["active_share"])
+                self.assertIsNotNone(p["history"][-1]["active_ypta"])
+                self.assertTrue(all(s["team_att"] and s["team_yards"] for s in p["history"]))
+                raw = self.raw[p["id"]]
+                self.assertTrue(not raw["note"] or raw["note"].startswith(p["name"]))
+                self.assertEqual({k: v for k, v in p.items() if k != "postdraft"},
+                                 wr.college(raw, year))
+                self.assertFalse({"score", "rank", "adp", "outcome", "ppr_points"} & set(p))
+
+    def test_historical_draft_and_testing(self):
+        for key, team, pick in [("wr-tank-dell", "HOU", 69), ("wr-jalin-hyatt", "NYG", 73),
+                                ("wr-arian-smith", "NYJ", 110), ("wr-konata-mumpfield", "LAR", 242),
+                                ("wr-travis-hunter", "JAX", 2), ("wr-elijah-higgins", "MIA", 197)]:
+            event = self.players[key]["postdraft"]
+            self.assertEqual((event["team"], event["pick"]), (team, pick))
+        self.assertEqual(self.players["wr-xavier-worthy"]["postdraft"]["drills"]["forty"], 4.21)
+        self.assertIsNone(self.players["wr-malik-nabers"]["postdraft"]["drills"]["forty"])
+
+    def test_no_season_vs_missing_data(self):
+        player = copy.deepcopy(self.raw["jeremiah-smith"])
+        player["first_year"] -= 1
+        player.pop("age_at_milestone")
+        self.assertEqual(wr.college(player, 2027)["first25"]["status"], "first_observed")
+        player["cancelled"] = [dict(year=2023, school="Fixture", source="https://example.org/")]
+        p = wr.college(player, 2027)
+        self.assertEqual(p["gaps"], [])
+        self.assertEqual(p["first25"]["college_year"], 2)
+        player["cancelled"][0]["year"] = 2024
+        with self.assertRaises(ValueError):
+            wr.college(player, 2027)
+
+    def test_negative_yards(self):
+        row = self.raw["wr-cedric-tillman"]["history"][0]
+        self.assertEqual(row["yards"], -3)
+        self.assertLess(wr.season(row, 2018)["share"], 0)
 
     def test_regular_season_snapshot(self):
         # GP, catches, yards, TD, team yards and attempts as of November 28.
@@ -112,7 +166,7 @@ class CollegeTests(unittest.TestCase):
         self.assertEqual(self.players["wr-jakobi-lane"]["postdraft"]["drills"]["broad"], 129)
         self.assertTrue(all(v is None for v in self.players["wr-makai-lemon"]["postdraft"]["drills"].values()))
         self.assertEqual(sum(any(p.get("postdraft", {}).get("drills", {}).values())
-                             for p in self.players.values()), 19)
+                             for p in self.players.values() if p["draft_class"] == 2026), 19)
 
     def test_no_fake_age(self):
         raw = self.raw["jeremiah-smith"].copy()
@@ -148,6 +202,27 @@ class CollegeTests(unittest.TestCase):
 
     def test_reproducible(self):
         self.assertEqual(json.dumps(wr.build(), sort_keys=True), json.dumps(self.payload, sort_keys=True))
+
+    def test_historical_inputs_only(self):
+        rows = {row["id"]: row for row in bt.inputs(self.players)}
+        self.assertEqual(len(rows), 99)
+        self.assertFalse({"jeremiah-smith", "wr-caleb-douglas"} & rows.keys())
+        self.assertTrue(all(not row["missing_years"] for row in rows.values()))
+        self.assertTrue(all(row["draft_class"] in wr.ARCHIVE_PICKS for row in rows.values()))
+        self.assertEqual(rows["wr-jalen-royals"]["first_25"], 3)
+        self.assertEqual(self.players["wr-jalen-royals"]["history"][0]["active_team_yards"], 1632)
+        self.assertEqual(self.players["wr-tank-dell"]["history"][1]["team_att"], 212)
+        puka = rows["wr-puka-nacua"]
+        self.assertEqual((puka["status_25"], puka["first_20"]), ("below", 3))
+        self.assertIsNone(puka["first_25"])
+        self.assertIsNone(puka["age_at_25"])
+        self.assertIsNone(puka["forty"])
+
+    def test_input_snapshot(self):
+        stream = io.StringIO()
+        with contextlib.redirect_stdout(stream):
+            bt.main()
+        self.assertEqual(stream.getvalue().encode("utf-8"), (bt.D / "wr_inputs.csv").read_bytes())
 
 
 if __name__ == "__main__":

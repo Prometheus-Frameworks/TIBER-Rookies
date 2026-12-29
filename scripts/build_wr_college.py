@@ -17,7 +17,15 @@ DATA = Path(__file__).resolve().parents[1] / "data" / "college"
 DRILLS = {"forty", "vertical", "broad", "bench", "shuttle", "three_cone"}
 EDITION = "2026-12-28"
 FORMULA = "wr-college-v1"
-CLASS_SIZES = {2026: 23, 2027: 16}
+ARCHIVE_PICKS = {
+    2023: (20, 21, 22, 23, 39, 50, 55, 63, 69, 73, 74, 79, 94, 100, 125, 131,
+           133, 150, 159, 177, 185, 187, 191, 195, 197, 205, 206, 210, 219, 228, 244, 253, 256),
+    2024: (4, 6, 9, 23, 28, 31, 32, 33, 34, 37, 52, 65, 80, 84, 92, 100,
+           102, 110, 113, 135, 142, 152, 156, 170, 182, 184, 185, 187, 191, 213, 216, 225, 235, 241, 253),
+    2025: (2, 8, 19, 23, 34, 39, 55, 58, 69, 70, 74, 79, 87, 102, 103, 108,
+           110, 128, 133, 136, 138, 158, 166, 203, 208, 235, 238, 240, 242, 244, 252),
+}
+CLASS_SIZES = {**{year: len(picks) for year, picks in ARCHIVE_PICKS.items()}, 2026: 23, 2027: 16}
 
 
 def require(condition, message):
@@ -37,15 +45,19 @@ def ratio(yards, total):
 def season(row, start):
     """Missing denominators suppress only their dependent measures."""
     s = dict(row)
-    for field in ("year", "team_games", "games", "rec", "yards", "td"):
+    for field in ("year", "team_games", "games", "rec", "td"):
         require(type(s[field]) is int and s[field] >= 0, field)
+    # A completed pass can lose yards. Preserve negative season totals.
+    require(type(s["yards"]) is int, "yards")
     require(0 <= s["games"] <= s["team_games"] and s["team_games"] > 0, "games")
     require(s["td"] <= s["rec"] and (s["rec"] or not s["yards"]), "receiving line")
     require(s["games"] or not s["rec"], "no appearance with receptions")
-    require(s["school"].strip() and s.get("division", "FBS") in ("FBS", "FCS", "DII"),
+    require(s["school"].strip() and s.get("division", "FBS") in ("FBS", "FCS", "DII", "DIII", "JUCO"),
             "school or division")
     source(s["player_url"])
     source(s["team_url"])
+    if "dnp_url" in s:
+        source(s["dnp_url"])
     for url in s.get("postseason_urls", []):
         source(url)
     for key in ("team_yards", "team_att"):
@@ -95,7 +107,18 @@ def college(player, draft_class):
     years = [r["year"] for r in rows]
     require(len(set(years)) == len(rows), "duplicate season")
     require(years and years[0] >= start and years[-1] == draft_class - 1, "season range")
-    gaps = sorted(set(range(start, draft_class)) - {s["year"] for s in rows if s["team_yards"]})
+    # A verified cancellation advances the entry-year clock but cannot hide a breakout.
+    cancelled = set()
+    for item in player.get("cancelled", []):
+        year = item["year"]
+        require(type(year) is int and start <= year < draft_class and year not in years
+                and year not in cancelled and item["school"].strip(), "cancelled season")
+        source(item["source"])
+        cancelled.add(year)
+    if cancelled:
+        p["cancelled"] = sorted(player["cancelled"], key=lambda item: item["year"])
+    gaps = sorted(set(range(start, draft_class)) - cancelled
+                  - {s["year"] for s in rows if s["team_yards"]})
     first = milestone(rows, gaps, 25)
     age = player.get("age_at_milestone")
     if age:
@@ -150,9 +173,13 @@ def build():
                 key = (s["year"], s["school"])
                 totals = (s["team_games"], s["team_yards"], s["team_att"])
                 require(team_seasons.setdefault(key, totals) == totals, "team season mismatch")
-    evidence = read("wr_2026_postdraft.json")
-    require(len(evidence) == CLASS_SIZES[2026], "2026 draft coverage")
-    attach_postdraft(players, evidence, 2026)
+    for year in (*ARCHIVE_PICKS, 2026):
+        evidence = read(f"wr_{year}_postdraft.json")
+        require(len(evidence) == CLASS_SIZES[year], f"{year} draft coverage")
+        if year in ARCHIVE_PICKS:
+            require(tuple(sorted(e["pick"] for e in evidence)) == ARCHIVE_PICKS[year],
+                    f"{year} pick set")
+        attach_postdraft(players, evidence, year)
     return dict(version=FORMULA, as_of=EDITION, position="WR", window="regular_season",
                 combine_schedule="https://www.nfl.com/_amp/2026-nfl-scouting-combine-dates-times-how-to-watch-and-more",
                 players=players)

@@ -1,0 +1,11 @@
+{
+  "scripts/build_wr_college.py": "d1a49424e241883e99a20d26d009e5885ea95a38738bcafb3ec8934c491f01c4",
+  "scripts/build_wr_inputs.py": "2c39d9abd26d980e407d870aaf503d27d627d571fb3b03a6b1930082d73afbd8",
+  "docs/college/wr-college-v1.md": "c6cb0f3c05e4e8d18e898a884f1e451da63ac7bbec0b3490a3df4de47259fc1f",
+  "data/college/wr_2023.json": "2d95caf8804cbef0350402010d57cf79fec53692d069974f7713a1eab00c210d",
+  "data/college/wr_2023_postdraft.json": "0ad043efcb980f82e77c7bb3714246512df1416394cc2e301afabf5d41f35934",
+  "data/college/wr_2024.json": "de44dbecbe80bfadcda6420e5aa894bc2404182561585cc8fc9d7fb01a119600",
+  "data/college/wr_2024_postdraft.json": "dc70bd3db5c8e0306055aee0fc00f8d567cec58e6a92862870729708490d90fb",
+  "data/college/wr_2025.json": "4915fb61ca793246f12512513ac363a2d9fa69c1d07ef5b0c95ebe86cc622f2c",
+  "data/college/wr_2025_postdraft.json": "3b0c68e37cebde86c08ad3e265497c0dfc4a2b4db7addeeb2fe9d519311f446e"
+}
